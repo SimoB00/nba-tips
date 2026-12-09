@@ -7,8 +7,14 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 import numpy as np
 import pandas as pd
-import plotly.graph_objects as go
 import streamlit as st
+
+try:
+    import plotly.graph_objects as go
+    HAS_PLOTLY = True
+except ModuleNotFoundError:
+    go = None
+    HAS_PLOTLY = False
 
 # -----------------------------
 # CONFIGURAZIONE PAGINA
@@ -20,7 +26,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Stile CSS identico ad app_5.py
 st.markdown("""
 <style>
     .metric-card {
@@ -71,9 +76,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# -----------------------------
-# NORMALIZZAZIONE NOMI SQUADRE NBA
-# -----------------------------
 TEAM_NAME_MAP = {
     "Atlanta Hawks": "Atlanta Hawks", "Hawks": "Atlanta Hawks",
     "Boston Celtics": "Boston Celtics", "Celtics": "Boston Celtics",
@@ -137,9 +139,6 @@ def calcola_stagione_nba_corrente():
     return f"{anno_inizio}-{anno_inizio + 1}"
 
 
-# -----------------------------
-# CARICAMENTO DATI LOCALI
-# -----------------------------
 @st.cache_data(ttl=3600, show_spinner=False)
 def carica_dati_nba():
     g_candidates = ["nba_games.csv", "nba_games_snello.csv", "Games.csv"]
@@ -193,9 +192,6 @@ def carica_dati_nba():
     return df_g, df_p
 
 
-# -----------------------------
-# FEED AUTOMATICO PARTITE NBA (ESPN)
-# -----------------------------
 def _estrai_eventi_nba_espn(data_json, includi_giocate=True):
     partite = []
     for ev in data_json.get("events", []):
@@ -287,9 +283,6 @@ def scarica_prossime_partite_nba(giorni_indietro=3, giorni_avanti=7):
     return partite
 
 
-# -----------------------------
-# FUNZIONI STATISTICHE & PROBABILITÀ
-# -----------------------------
 def norm_cdf(x, mu, sigma):
     if sigma <= 1e-6:
         return 1.0 if x >= mu else 0.0
@@ -334,7 +327,6 @@ def _costruisci_bet_builder_nba(sq_casa, sq_trasf, pt_c, pt_t, pt_tot, diff_att,
         candidati.append(("totale", f"Over {line:.1f} Punti", vals["Over"], f"ov_{line}"))
         candidati.append(("totale", f"Under {line:.1f} Punti", vals["Under"], f"un_{line}"))
 
-    # Punti squadra casa / trasferta
     soglia_c = np.floor(pt_c - 6.0) + 0.5
     soglia_t = np.floor(pt_t - 6.0) + 0.5
     p_c_ov = (1.0 - norm_cdf(soglia_c, pt_c, 11.5)) * 100.0
@@ -353,7 +345,6 @@ def _costruisci_bet_builder_nba(sq_casa, sq_trasf, pt_c, pt_t, pt_tot, diff_att,
         prima = scelte[0]
         if cand[0] == prima[0]:
             continue
-        # Evita combinazioni incompatibili tra esito e handicap
         if {prima[0], cand[0]} == {"esito", "handicap"}:
             continue
         scelte.append(cand)
@@ -430,7 +421,6 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
     for hcp in hcp_list:
         hcp_dict[hcp] = (1.0 - norm_cdf(-hcp, diff_att, sigma_diff)) * 100.0
 
-    # Tip consigliati tra le 2 squadre
     tips = []
     if p1 >= 60.0:
         tips.append(f"1 {sq_casa} ({p1:.0f}%)")
@@ -441,7 +431,6 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
     else:
         tips.append(f"2 Handicap +4.5 {sq_trasf} ({100.0 - hcp_dict.get(-3.5, p1):.0f}%)")
 
-    # Miglior Over / Under totale
     ln_low = base_line - 4.0
     ln_high = base_line + 4.0
     p_ov_safe = (1.0 - norm_cdf(ln_low, pt_tot, sigma_tot)) * 100.0
@@ -451,7 +440,6 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
     else:
         tips.append(f"Under {ln_high:.1f} Punti ({p_un_safe:.0f}%, attesi {pt_tot:.1f})")
 
-    # Punti squadra casa e trasferta
     ln_c = np.floor(pt_c - 4.0) + 0.5
     p_c_ov = (1.0 - norm_cdf(ln_c, pt_c, 11.5)) * 100.0
     if p_c_ov >= 60.0:
@@ -462,7 +450,6 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
     if p_t_ov >= 60.0:
         tips.append(f"{sq_trasf} Over {ln_t:.1f} Pt ({p_t_ov:.0f}%, attesi {pt_t:.1f})")
 
-    # Handicap interessante se c'è favorita netta
     if diff_att >= 6.5:
         p_h = hcp_dict[-3.5]
         if p_h >= 58.0:
@@ -494,10 +481,6 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
 
 
 def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, min_minuti=22.0):
-    """
-    Analizza i giocatori attivi delle due squadre (es. rotazione principale >= min_minuti)
-    e restituisce i migliori consigli su Punti, Rimbalzi, Assist, Triple (3PM), Tiri da 2 (2PM) e PRA.
-    """
     if df_players.empty:
         return pd.DataFrame(), []
 
@@ -506,7 +489,6 @@ def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, 
     if recent_p.empty:
         recent_p = df_players.tail(15000).copy()
 
-    # Trova l'ultima squadra di ciascun giocatore
     latest_team = recent_p.sort_values("Data_dt").groupby("playerName")["Team_Full"].last()
     giocatori_match = latest_team[latest_team.isin([sq_casa, sq_trasf])].index.tolist()
 
@@ -537,7 +519,6 @@ def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, 
                 continue
             std_v = float(np.std(vals, ddof=1)) if len(vals) > 1 else 1.0
 
-            # Linea prudente "Over" leggermente sotto la media per alta probabilita
             linea_ov = max(0.5, np.floor(media_v - margin_safe) + 0.5)
             hit_emp = float(np.mean(vals > linea_ov)) * 100.0
             prob_mod = (1.0 - norm_cdf(linea_ov, media_v, max(std_v, 0.7))) * 100.0
@@ -561,7 +542,6 @@ def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, 
         return pd.DataFrame(), []
 
     df_out = pd.DataFrame(righe_prop).sort_values(["Prob. Stimata %", "Hit Rate %"], ascending=False).reset_index(drop=True)
-    # Per la fascia badge superiore prendiamo max 1-2 giocate migliori per giocatore
     top_badges = (
         df_out.drop_duplicates(subset=["Giocatore"])
         .head(8)
@@ -721,9 +701,6 @@ def calcola_backtest_nba(df_g_json, stagione_target, lambda_val, max_match=100, 
     return pd.DataFrame(righe_esito), tot_tip, tip_presi, win_rate, brier_score, pd.DataFrame(righe_mercati)
 
 
-# -----------------------------
-# SIDEBAR: CONTROLLI MOTORE
-# -----------------------------
 with st.sidebar:
     st.title("⚙️ Controlli Motore NBA")
     st.write("Aggiorna il calendario e i risultati live dal feed:")
@@ -772,9 +749,6 @@ with st.sidebar:
     )
 
 
-# -----------------------------
-# CARICAMENTO DATI E HEADER
-# -----------------------------
 df_all, df_players = carica_dati_nba()
 
 if df_all.empty:
@@ -791,9 +765,6 @@ df["Peso"] = np.exp(-lambda_decay * np.maximum(giorni_passati, 0))
 st.title("🏀 Analizzatore Match & Tip NBA")
 st.caption(f"Database storico: {len(df_all):,} partite | Ultimo risultato registrato: {data_max.strftime('%d/%m/%Y')} | Giocatori: {len(df_players):,} righe")
 
-# -----------------------------
-# 3 SCHEDE COME APP_5.PY
-# -----------------------------
 sezione_prossime, sezione_singola, sezione_verifica = st.tabs([
     "📅 Prossime Partite NBA (Automatico)",
     "🔍 Confronto Dettagliato 2 Squadre & Giocatori",
@@ -806,9 +777,6 @@ partite_giocate_recenti = [p for p in prossime_auto if p.get("Stato_raw") == "po
 
 tutte_squadre = sorted(df_all["Squadra_Casa"].unique().tolist())
 
-# =============================
-# SCHEDA 1: PROSSIME PARTITE NBA (AUTOMATICO)
-# =============================
 with sezione_prossime:
     st.subheader("🗓️ Partite in Programma & Turno NBA")
     if partite_combinate:
@@ -837,9 +805,6 @@ with sezione_prossime:
     else:
         st.info("Nessuna partita trovata al momento nel feed automatico NBA. Usa la seconda scheda per confrontare due squadre.")
 
-# =============================
-# SCHEDA 2: CONFRONTO DETTAGLIATO 2 SQUADRE + GIOCATORI
-# =============================
 with sezione_singola:
     default_casa = "Boston Celtics" if "Boston Celtics" in tutte_squadre else tutte_squadre[0]
     default_trasf = "Los Angeles Lakers" if "Los Angeles Lakers" in tutte_squadre else tutte_squadre[1]
@@ -884,29 +849,30 @@ with sezione_singola:
     c4.metric("Totale Punti Atteso", f"{pt_tot:.1f}")
     c5.metric("Margine Atteso", f"{diff_att:+.1f} pt")
 
-    fig_12 = go.Figure()
-    fig_12.add_trace(go.Bar(
-        y=["Esito"], x=[p1], name=f"1 - {sq_casa} ({p1:.1f}%)", orientation="h",
-        marker_color="#2CEAA3", text=f"1: {p1:.1f}%", textposition="inside"
-    ))
-    fig_12.add_trace(go.Bar(
-        y=["Esito"], x=[p2], name=f"2 - {sq_trasf} ({p2:.1f}%)", orientation="h",
-        marker_color="#EF476F", text=f"2: {p2:.1f}%", textposition="inside"
-    ))
-    fig_12.update_layout(
-        barmode="stack", height=110, margin=dict(l=0, r=0, t=10, b=10),
-        xaxis=dict(showticklabels=False, range=[0, 100]), yaxis=dict(showticklabels=False),
-        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5)
-    )
-    st.plotly_chart(fig_12, use_container_width=True)
+    if HAS_PLOTLY:
+        fig_12 = go.Figure()
+        fig_12.add_trace(go.Bar(
+            y=["Esito"], x=[p1], name=f"1 - {sq_casa} ({p1:.1f}%)", orientation="h",
+            marker_color="#2CEAA3", text=f"1: {p1:.1f}%", textposition="inside"
+        ))
+        fig_12.add_trace(go.Bar(
+            y=["Esito"], x=[p2], name=f"2 - {sq_trasf} ({p2:.1f}%)", orientation="h",
+            marker_color="#EF476F", text=f"2: {p2:.1f}%", textposition="inside"
+        ))
+        fig_12.update_layout(
+            barmode="stack", height=110, margin=dict(l=0, r=0, t=10, b=10),
+            xaxis=dict(showticklabels=False, range=[0, 100]), yaxis=dict(showticklabels=False),
+            paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5)
+        )
+        st.plotly_chart(fig_12, use_container_width=True)
+    else:
+        st.progress(min(max(p1 / 100.0, 0.0), 1.0), text=f"1 ({sq_casa}): {p1:.1f}%  |  2 ({sq_trasf}): {p2:.1f}%")
 
-    # 1) TIP CONSIGLIATI TRA LE 2 SQUADRE
     st.subheader("🎯 Tip Suggeriti dal Modello (Squadre)")
     html_tips = "".join([f'<span class="tip-badge">✅ {t}</span>' for t in res["tips"]])
     st.markdown(html_tips, unsafe_allow_html=True)
 
-    # 2) BET BUILDER
     st.subheader("🧩 Bet Builder (2 Giocate ad Alta Probabilità)")
     bb_data = res.get("bet_builder", {})
     bb_legs = bb_data.get("legs", [])
@@ -930,7 +896,6 @@ with sezione_singola:
 
     st.divider()
 
-    # 3) SEZIONE CONSIGLI GIOCATORI DEL MATCH
     st.subheader(f"⛹️ Consigli Giocatori (Player Props: {sq_casa} vs {sq_trasf})")
     if df_players.empty:
         st.info("File `nba_players.csv` non trovato nella repository.")
@@ -978,7 +943,6 @@ with sezione_singola:
 
     st.divider()
 
-    # 4) CONFRONTO STATISTICO E LINEA OVER/UNDER
     col_g1, col_g2 = st.columns([3, 2])
     with col_g1:
         st.subheader("📈 Linee Over / Under Punti Totali")
@@ -1039,9 +1003,6 @@ with sezione_singola:
         last_t = df_all[df_all["Squadra_Trasferta"] == sq_trasf].tail(5).iloc[::-1]
         st.dataframe(last_t[cols_v], hide_index=True, use_container_width=True)
 
-# =============================
-# SCHEDA 3: VERIFICA TIP PASSATI
-# =============================
 with sezione_verifica:
     st.subheader("📈 Verifica Storica dei Tip Suggeriti")
     st.caption("Calcolo point-in-time: per ogni partita già conclusa il modello usa solo i dati disponibili fino a quel momento, includendo anche i risultati appena conclusi del turno.")
