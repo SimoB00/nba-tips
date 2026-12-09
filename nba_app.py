@@ -1,72 +1,294 @@
+import io
 import os
+import re
+import json
 import math
-from datetime import datetime, timedelta
+import urllib.request
+from datetime import datetime, timedelta, timezone
 import numpy as np
 import pandas as pd
+import plotly.graph_objects as go
 import streamlit as st
 
+# -----------------------------
+# CONFIGURAZIONE PAGINA
+# -----------------------------
 st.set_page_config(
-    page_title="Analizzatore Match & Tip NBA",
+    page_title="NBA Tip & Stats Analyzer",
     page_icon="🏀",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
 
+# Stile CSS identico ad app_5.py
+st.markdown("""
+<style>
+    .metric-card {
+        background-color: #1E2129;
+        border-radius: 10px;
+        padding: 16px;
+        border: 1px solid #2E3340;
+        text-align: center;
+    }
+    .tip-badge {
+        background-color: #133929;
+        color: #2CEAA3;
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-weight: bold;
+        border: 1px solid #2CEAA3;
+        display: inline-block;
+        margin: 4px;
+    }
+    .player-badge {
+        background-color: #271E38;
+        color: #D8B4FE;
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-weight: bold;
+        border: 1px solid #A855F7;
+        display: inline-block;
+        margin: 4px;
+    }
+    .bet-builder-box {
+        background: linear-gradient(135deg, #182232 0%, #1E293B 100%);
+        border: 1px solid #38BDF8;
+        border-radius: 12px;
+        padding: 16px 20px;
+        margin-top: 8px;
+        margin-bottom: 12px;
+    }
+    .bb-leg {
+        background-color: #0F172A;
+        color: #7DD3FC;
+        padding: 7px 13px;
+        border-radius: 8px;
+        font-weight: 600;
+        border: 1px solid #0284C7;
+        display: inline-block;
+        margin: 4px 6px 4px 0;
+    }
+</style>
+""", unsafe_allow_html=True)
+
 # -----------------------------
-# CARICAMENTO DATI
+# NORMALIZZAZIONE NOMI SQUADRE NBA
 # -----------------------------
-@st.cache_data(show_spinner=False)
-def load_games():
-    candidates = ["nba_games.csv", "nba_games_snello.csv", "Games.csv"]
-    path = next((p for p in candidates if os.path.exists(p)), None)
-    if path is None:
-        return pd.DataFrame(), None
-    df = pd.read_csv(path, low_memory=False)
-    df["dt"] = pd.to_datetime(df["gameDate"], errors="coerce")
-    df = df.dropna(subset=["dt"]).copy()
-    if "gameType" in df.columns:
-        df = df[~df["gameType"].isin(["Preseason", "Pre Season", "All-Star Game"])].copy()
-    df["homeTeam"] = (df["hometeamCity"].fillna("") + " " + df["hometeamName"].fillna("")).str.strip()
-    df["awayTeam"] = (df["awayteamCity"].fillna("") + " " + df["awayteamName"].fillna("")).str.strip()
-    df["homeScore"] = pd.to_numeric(df["homeScore"], errors="coerce")
-    df["awayScore"] = pd.to_numeric(df["awayScore"], errors="coerce")
-    df = df.dropna(subset=["homeScore", "awayScore"]).copy()
-    df["totalPoints"] = df["homeScore"] + df["awayScore"]
-    df["pointDiff"] = df["homeScore"] - df["awayScore"]
-    # Stagione NBA (es. ott 2026 -> 2026-2027)
-    df["season"] = np.where(
-        df["dt"].dt.month >= 8,
-        df["dt"].dt.year.astype(str) + "-" + (df["dt"].dt.year + 1).astype(str),
-        (df["dt"].dt.year - 1).astype(str) + "-" + df["dt"].dt.year.astype(str),
+TEAM_NAME_MAP = {
+    "Atlanta Hawks": "Atlanta Hawks", "Hawks": "Atlanta Hawks",
+    "Boston Celtics": "Boston Celtics", "Celtics": "Boston Celtics",
+    "Brooklyn Nets": "Brooklyn Nets", "Nets": "Brooklyn Nets",
+    "Charlotte Hornets": "Charlotte Hornets", "Hornets": "Charlotte Hornets",
+    "Chicago Bulls": "Chicago Bulls", "Bulls": "Chicago Bulls",
+    "Cleveland Cavaliers": "Cleveland Cavaliers", "Cavaliers": "Cleveland Cavaliers",
+    "Dallas Mavericks": "Dallas Mavericks", "Mavericks": "Dallas Mavericks",
+    "Denver Nuggets": "Denver Nuggets", "Nuggets": "Denver Nuggets",
+    "Detroit Pistons": "Detroit Pistons", "Pistons": "Detroit Pistons",
+    "Golden State Warriors": "Golden State Warriors", "Warriors": "Golden State Warriors",
+    "Houston Rockets": "Houston Rockets", "Rockets": "Houston Rockets",
+    "Indiana Pacers": "Indiana Pacers", "Pacers": "Indiana Pacers",
+    "LA Clippers": "Los Angeles Clippers", "Los Angeles Clippers": "Los Angeles Clippers", "Clippers": "Los Angeles Clippers",
+    "Los Angeles Lakers": "Los Angeles Lakers", "Lakers": "Los Angeles Lakers",
+    "Memphis Grizzlies": "Memphis Grizzlies", "Grizzlies": "Memphis Grizzlies",
+    "Miami Heat": "Miami Heat", "Heat": "Miami Heat",
+    "Milwaukee Bucks": "Milwaukee Bucks", "Bucks": "Milwaukee Bucks",
+    "Minnesota Timberwolves": "Minnesota Timberwolves", "Timberwolves": "Minnesota Timberwolves",
+    "New Orleans Pelicans": "New Orleans Pelicans", "Pelicans": "New Orleans Pelicans",
+    "New York Knicks": "New York Knicks", "Knicks": "New York Knicks",
+    "Oklahoma City Thunder": "Oklahoma City Thunder", "Thunder": "Oklahoma City Thunder",
+    "Orlando Magic": "Orlando Magic", "Magic": "Orlando Magic",
+    "Philadelphia 76ers": "Philadelphia 76ers", "76ers": "Philadelphia 76ers",
+    "Phoenix Suns": "Phoenix Suns", "Suns": "Phoenix Suns",
+    "Portland Trail Blazers": "Portland Trail Blazers", "Trail Blazers": "Portland Trail Blazers",
+    "Sacramento Kings": "Sacramento Kings", "Kings": "Sacramento Kings",
+    "San Antonio Spurs": "San Antonio Spurs", "Spurs": "San Antonio Spurs",
+    "Toronto Raptors": "Toronto Raptors", "Raptors": "Toronto Raptors",
+    "Utah Jazz": "Utah Jazz", "Jazz": "Utah Jazz",
+    "Washington Wizards": "Washington Wizards", "Wizards": "Washington Wizards",
+}
+
+SHORT_TO_FULL = {
+    "Hawks": "Atlanta Hawks", "Celtics": "Boston Celtics", "Nets": "Brooklyn Nets",
+    "Hornets": "Charlotte Hornets", "Bulls": "Chicago Bulls", "Cavaliers": "Cleveland Cavaliers",
+    "Mavericks": "Dallas Mavericks", "Nuggets": "Denver Nuggets", "Pistons": "Detroit Pistons",
+    "Warriors": "Golden State Warriors", "Rockets": "Houston Rockets", "Pacers": "Indiana Pacers",
+    "Clippers": "Los Angeles Clippers", "Lakers": "Los Angeles Lakers", "Grizzlies": "Memphis Grizzlies",
+    "Heat": "Miami Heat", "Bucks": "Milwaukee Bucks", "Timberwolves": "Minnesota Timberwolves",
+    "Pelicans": "New Orleans Pelicans", "Knicks": "New York Knicks", "Thunder": "Oklahoma City Thunder",
+    "Magic": "Orlando Magic", "76ers": "Philadelphia 76ers", "Suns": "Phoenix Suns",
+    "Trail Blazers": "Portland Trail Blazers", "Kings": "Sacramento Kings", "Spurs": "San Antonio Spurs",
+    "Raptors": "Toronto Raptors", "Jazz": "Utah Jazz", "Wizards": "Washington Wizards",
+}
+
+
+def normalizza_squadra_nba(nome):
+    s = str(nome).strip()
+    if s in TEAM_NAME_MAP:
+        return TEAM_NAME_MAP[s]
+    for k, v in TEAM_NAME_MAP.items():
+        if k.lower() == s.lower():
+            return v
+    return s
+
+
+def calcola_stagione_nba_corrente():
+    oggi = datetime.now()
+    anno_inizio = oggi.year if oggi.month >= 8 else oggi.year - 1
+    return f"{anno_inizio}-{anno_inizio + 1}"
+
+
+# -----------------------------
+# CARICAMENTO DATI LOCALI
+# -----------------------------
+@st.cache_data(ttl=3600, show_spinner=False)
+def carica_dati_nba():
+    g_candidates = ["nba_games.csv", "nba_games_snello.csv", "Games.csv"]
+    g_path = next((p for p in g_candidates if os.path.exists(p)), None)
+    if g_path is None:
+        return pd.DataFrame(), pd.DataFrame()
+
+    df_g = pd.read_csv(g_path, low_memory=False)
+    df_g["Data_dt"] = pd.to_datetime(df_g["gameDate"], errors="coerce")
+    df_g = df_g.dropna(subset=["Data_dt"]).copy()
+    if "gameType" in df_g.columns:
+        df_g = df_g[~df_g["gameType"].isin(["Preseason", "Pre Season", "All-Star Game"])].copy()
+
+    df_g["Squadra_Casa"] = (df_g["hometeamCity"].fillna("") + " " + df_g["hometeamName"].fillna("")).str.strip().apply(normalizza_squadra_nba)
+    df_g["Squadra_Trasferta"] = (df_g["awayteamCity"].fillna("") + " " + df_g["awayteamName"].fillna("")).str.strip().apply(normalizza_squadra_nba)
+    df_g["Punti_Casa"] = pd.to_numeric(df_g["homeScore"], errors="coerce")
+    df_g["Punti_Trasferta"] = pd.to_numeric(df_g["awayScore"], errors="coerce")
+    df_g = df_g.dropna(subset=["Punti_Casa", "Punti_Trasferta"]).copy()
+    df_g["Totale_Punti"] = df_g["Punti_Casa"] + df_g["Punti_Trasferta"]
+    df_g["Diff_Punti"] = df_g["Punti_Casa"] - df_g["Punti_Trasferta"]
+    df_g["Data"] = df_g["Data_dt"].dt.strftime("%d/%m/%Y")
+    df_g["Stagione"] = np.where(
+        df_g["Data_dt"].dt.month >= 8,
+        df_g["Data_dt"].dt.year.astype(str) + "-" + (df_g["Data_dt"].dt.year + 1).astype(str),
+        (df_g["Data_dt"].dt.year - 1).astype(str) + "-" + df_g["Data_dt"].dt.year.astype(str),
     )
-    df = df.sort_values(["dt", "gameId"]).reset_index(drop=True)
-    return df, path
+    df_g = df_g.sort_values(["Data_dt", "gameId"]).reset_index(drop=True)
 
+    p_candidates = ["nba_players.csv", "nba_players_snello.csv"]
+    p_path = next((p for p in p_candidates if os.path.exists(p)), None)
+    if p_path is None:
+        return df_g, pd.DataFrame()
 
-@st.cache_data(show_spinner=False)
-def load_players():
-    candidates = ["nba_players.csv", "nba_players_snello.csv"]
-    path = next((p for p in candidates if os.path.exists(p)), None)
-    if path is None:
-        return pd.DataFrame(), None
-    df = pd.read_csv(path, low_memory=False)
-    df["dt"] = pd.to_datetime(df["gameDate"], errors="coerce")
-    df = df.dropna(subset=["dt"]).copy()
-    df["numMinutes"] = pd.to_numeric(df["numMinutes"], errors="coerce").fillna(0)
-    df = df[df["numMinutes"] > 0].copy()
-    if "twoPointersMade" not in df.columns and {"fieldGoalsMade", "threePointersMade"}.issubset(df.columns):
-        df["twoPointersMade"] = df["fieldGoalsMade"] - df["threePointersMade"]
-    if "twoPointersAttempted" not in df.columns and {"fieldGoalsAttempted", "threePointersAttempted"}.issubset(df.columns):
-        df["twoPointersAttempted"] = df["fieldGoalsAttempted"] - df["threePointersAttempted"]
-    df["PRA"] = df["points"] + df["reboundsTotal"] + df["assists"]
-    df["PR"] = df["points"] + df["reboundsTotal"]
-    df["PA"] = df["points"] + df["assists"]
-    df["RA"] = df["reboundsTotal"] + df["assists"]
-    df = df.sort_values(["dt", "gameId"]).reset_index(drop=True)
-    return df, path
+    df_p = pd.read_csv(p_path, low_memory=False)
+    df_p["Data_dt"] = pd.to_datetime(df_p["gameDate"], errors="coerce")
+    df_p = df_p.dropna(subset=["Data_dt"]).copy()
+    df_p["numMinutes"] = pd.to_numeric(df_p["numMinutes"], errors="coerce").fillna(0)
+    df_p = df_p[df_p["numMinutes"] > 0].copy()
+
+    if "twoPointersMade" not in df_p.columns and {"fieldGoalsMade", "threePointersMade"}.issubset(df_p.columns):
+        df_p["twoPointersMade"] = df_p["fieldGoalsMade"] - df_p["threePointersMade"]
+    if "twoPointersAttempted" not in df_p.columns and {"fieldGoalsAttempted", "threePointersAttempted"}.issubset(df_p.columns):
+        df_p["twoPointersAttempted"] = df_p["fieldGoalsAttempted"] - df_p["threePointersAttempted"]
+
+    df_p["Team_Full"] = df_p["playerteamName"].astype(str).str.strip().map(SHORT_TO_FULL).fillna(df_p["playerteamName"].astype(str).str.strip().apply(normalizza_squadra_nba))
+    df_p["Opp_Full"] = df_p["opponentteamName"].astype(str).str.strip().map(SHORT_TO_FULL).fillna(df_p["opponentteamName"].astype(str).str.strip().apply(normalizza_squadra_nba))
+    df_p["PRA"] = df_p["points"] + df_p["reboundsTotal"] + df_p["assists"]
+    df_p["Data"] = df_p["Data_dt"].dt.strftime("%d/%m/%Y")
+    df_p = df_p.sort_values(["Data_dt", "gameId"]).reset_index(drop=True)
+
+    return df_g, df_p
 
 
 # -----------------------------
-# FUNZIONI PROBABILISTICA & MODELLO SQUADRE
+# FEED AUTOMATICO PARTITE NBA (ESPN)
+# -----------------------------
+def _estrai_eventi_nba_espn(data_json, includi_giocate=True):
+    partite = []
+    for ev in data_json.get("events", []):
+        event_id = str(ev.get("id", "")).strip()
+        status_state = ev.get("status", {}).get("type", {}).get("state", "")
+        if status_state in ["pre", "in"] or (includi_giocate and status_state == "post"):
+            dt_str = ev.get("date", "")
+            try:
+                dt_utc = datetime.fromisoformat(dt_str.replace("Z", "+00:00"))
+                dt_it = dt_utc + timedelta(hours=1)
+                data_fmt = dt_it.strftime("%d/%m/%Y")
+                ora_fmt = dt_it.strftime("%H:%M")
+            except Exception:
+                dt_utc = datetime.now(timezone.utc)
+                data_fmt, ora_fmt = dt_str[:10], ""
+
+            comps = ev.get("competitions", [{}])[0].get("competitors", [])
+            home_raw, away_raw = "", ""
+            home_score, away_score = None, None
+            for c in comps:
+                if c.get("homeAway") == "home":
+                    home_raw = c.get("team", {}).get("displayName", "")
+                    if status_state in ["post", "in"]:
+                        try:
+                            home_score = int(str(c.get("score", "")).strip())
+                        except Exception:
+                            home_score = None
+                elif c.get("homeAway") == "away":
+                    away_raw = c.get("team", {}).get("displayName", "")
+                    if status_state in ["post", "in"]:
+                        try:
+                            away_score = int(str(c.get("score", "")).strip())
+                        except Exception:
+                            away_score = None
+
+            stato_label = "⏳ In programma"
+            if status_state == "in":
+                stato_label = f"🔴 Live ({home_score or 0}-{away_score or 0})"
+            elif status_state == "post":
+                stato_label = f"✅ Giocata ({home_score or 0}-{away_score or 0})"
+
+            if home_raw and away_raw:
+                partite.append({
+                    "event_id": event_id,
+                    "Data_dt": dt_utc,
+                    "Data": data_fmt,
+                    "Ora": ora_fmt,
+                    "Casa": normalizza_squadra_nba(home_raw),
+                    "Trasferta": normalizza_squadra_nba(away_raw),
+                    "Stato": stato_label,
+                    "Stato_raw": status_state,
+                    "Punti_Casa_live": home_score,
+                    "Punti_Trasferta_live": away_score,
+                })
+    return partite
+
+
+@st.cache_data(ttl=1800, show_spinner=False)
+def scarica_prossime_partite_nba(giorni_indietro=3, giorni_avanti=7):
+    oggi = datetime.now(timezone.utc)
+    partite_map = {}
+
+    try:
+        req = urllib.request.Request(
+            "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        for p in _estrai_eventi_nba_espn(data, includi_giocate=True):
+            partite_map[(p["Data"], p["Casa"], p["Trasferta"])] = p
+    except Exception:
+        pass
+
+    for offset in range(-giorni_indietro, giorni_avanti + 1):
+        giorno_str = (oggi + timedelta(days=offset)).strftime("%Y%m%d")
+        url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={giorno_str}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=5) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            for p in _estrai_eventi_nba_espn(data, includi_giocate=True):
+                partite_map[(p["Data"], p["Casa"], p["Trasferta"])] = p
+        except Exception:
+            continue
+
+    partite = list(partite_map.values())
+    partite.sort(key=lambda x: x["Data_dt"])
+    return partite
+
+
+# -----------------------------
+# FUNZIONI STATISTICHE & PROBABILITÀ
 # -----------------------------
 def norm_cdf(x, mu, sigma):
     if sigma <= 1e-6:
@@ -75,484 +297,789 @@ def norm_cdf(x, mu, sigma):
     return 0.5 * (1.0 + math.erf(z))
 
 
-def weighted_mean(vals, decay=0.96):
-    n = len(vals)
-    if n == 0:
-        return np.nan
-    weights = np.array([decay ** (n - 1 - i) for i in range(n)], dtype=float)
-    return float(np.sum(vals * weights) / np.sum(weights))
+def media_pesata(valori, pesi):
+    mask = ~np.isnan(valori) & ~np.isnan(pesi)
+    if np.sum(pesi[mask]) == 0:
+        return 0.0
+    return float(np.sum(valori[mask] * pesi[mask]) / np.sum(pesi[mask]))
 
 
-def predict_matchup(df_hist, home_team, away_team, n_recent=25):
-    """
-    Calcola punti attesi casa/trasferta, probabilita Moneyline (1 / 2),
-    probabilita Over/Under su varie linee e margini attesi.
-    Usa solo i dati passati presenti in df_hist (point-in-time).
-    """
-    if df_hist.empty:
-        return None
+def _forma_ruolo_nba(df_sub, squadra, ruolo, ultimi_n=8):
+    if ruolo == "casa":
+        sub = df_sub[df_sub["Squadra_Casa"] == squadra].tail(ultimi_n)
+        if sub.empty:
+            return 50.0, 0
+        wins = (sub["Punti_Casa"] > sub["Punti_Trasferta"]).astype(float).values
+    else:
+        sub = df_sub[df_sub["Squadra_Trasferta"] == squadra].tail(ultimi_n)
+        if sub.empty:
+            return 50.0, 0
+        wins = (sub["Punti_Trasferta"] > sub["Punti_Casa"]).astype(float).values
+    w = np.linspace(0.6, 1.0, len(wins))
+    return float(np.sum(wins * w) / np.sum(w) * 100.0), int(len(wins))
 
-    recent_league = df_hist.tail(400)
-    lg_home_avg = float(recent_league["homeScore"].mean())
-    lg_away_avg = float(recent_league["awayScore"].mean())
-    lg_tot_std = float(recent_league["totalPoints"].std()) if len(recent_league) > 10 else 18.0
-    lg_diff_std = float(recent_league["pointDiff"].std()) if len(recent_league) > 10 else 13.5
 
-    h_all = df_hist[(df_hist["homeTeam"] == home_team) | (df_hist["awayTeam"] == home_team)].tail(n_recent)
-    a_all = df_hist[(df_hist["homeTeam"] == away_team) | (df_hist["awayTeam"] == away_team)].tail(n_recent)
-    h_home = df_hist[df_hist["homeTeam"] == home_team].tail(max(10, n_recent // 2))
-    a_away = df_hist[df_hist["awayTeam"] == away_team].tail(max(10, n_recent // 2))
-
-    if len(h_all) < 3 or len(a_all) < 3:
-        return None
-
-    def team_pf_pa(sub, team):
-        pf = np.where(sub["homeTeam"] == team, sub["homeScore"], sub["awayScore"])
-        pa = np.where(sub["homeTeam"] == team, sub["awayScore"], sub["homeScore"])
-        return weighted_mean(pf), weighted_mean(pa)
-
-    h_pf_all, h_pa_all = team_pf_pa(h_all, home_team)
-    a_pf_all, a_pa_all = team_pf_pa(a_all, away_team)
-
-    h_pf_loc = weighted_mean(h_home["homeScore"].values) if len(h_home) >= 3 else h_pf_all
-    h_pa_loc = weighted_mean(h_home["awayScore"].values) if len(h_home) >= 3 else h_pa_all
-    a_pf_loc = weighted_mean(a_away["awayScore"].values) if len(a_away) >= 3 else a_pf_all
-    a_pa_loc = weighted_mean(a_away["homeScore"].values) if len(a_away) >= 3 else a_pa_all
-
-    # Blend 55% split casa/trasferta + 45% forma generale recente
-    h_off = 0.55 * h_pf_loc + 0.45 * h_pf_all
-    h_def = 0.55 * h_pa_loc + 0.45 * h_pa_all
-    a_off = 0.55 * a_pf_loc + 0.45 * a_pf_all
-    a_def = 0.55 * a_pa_loc + 0.45 * a_pa_all
-
-    # Punti attesi normalizzati sulla media lega
-    exp_home = ((h_off / max(lg_home_avg, 80)) * (a_def / max(lg_home_avg, 80))) * lg_home_avg
-    exp_away = ((a_off / max(lg_away_avg, 80)) * (h_def / max(lg_away_avg, 80))) * lg_away_avg
-
-    exp_total = exp_home + exp_away
-    exp_diff = exp_home - exp_away
-
-    p_home_win = 1.0 - norm_cdf(0.0, exp_diff, lg_diff_std)
-    p_away_win = 1.0 - p_home_win
-
-    # Linee Over/Under centrate attorno al totale atteso
-    base_line = round(exp_total * 2) / 2.0 - 0.5
-    ou_lines = [base_line - 6.0, base_line - 3.0, base_line, base_line + 3.0, base_line + 6.0]
-    ou_probs = {}
-    for line in ou_lines:
-        p_over = 1.0 - norm_cdf(line, exp_total, lg_tot_std)
-        ou_probs[line] = {"Over": p_over, "Under": 1.0 - p_over}
-
-    # Spread (handicap)
-    spread_lines = [-7.5, -5.5, -3.5, -1.5, +1.5, +3.5, +5.5, +7.5]
-    spread_probs = {}
-    for hcp in spread_lines:
-        # Home copre handicap hcp se pointDiff + hcp > 0 => pointDiff > -hcp
-        p_cov = 1.0 - norm_cdf(-hcp, exp_diff, lg_diff_std)
-        spread_probs[hcp] = p_cov
-
-    # Genera i migliori Tip della partita
-    candidates = [
-        {"Mercato": "1 (Casa)", "Pick": f"1 ({home_team})", "Prob": p_home_win, "Tipo": "1", "Linea": 0.0},
-        {"Mercato": "2 (Ospite)", "Pick": f"2 ({away_team})", "Prob": p_away_win, "Tipo": "2", "Linea": 0.0},
+def _costruisci_bet_builder_nba(sq_casa, sq_trasf, pt_c, pt_t, pt_tot, diff_att, p1, p2,
+                               ou_dict, hcp_dict, min_prob_leg=70.0):
+    candidati = [
+        ("esito", f"1 ({sq_casa})", p1, "1"),
+        ("esito", f"2 ({sq_trasf})", p2, "2"),
     ]
-    for line in [base_line - 3.0, base_line, base_line + 3.0]:
-        p_ov = ou_probs[line]["Over"]
-        p_un = ou_probs[line]["Under"]
-        candidates.append({"Mercato": f"Over {line:.1f}", "Pick": f"Over {line:.1f}", "Prob": p_ov, "Tipo": "OVER", "Linea": line})
-        candidates.append({"Mercato": f"Under {line:.1f}", "Pick": f"Under {line:.1f}", "Prob": p_un, "Tipo": "UNDER", "Linea": line})
+    for hcp, prob_h in hcp_dict.items():
+        if hcp > 0:
+            candidati.append(("handicap", f"1 ({sq_casa} +{hcp:.1f})", prob_h, f"hcp_c_{hcp}"))
+            candidati.append(("handicap", f"2 ({sq_trasf} +{hcp:.1f})", hcp_dict.get(-hcp, 0.0), f"hcp_t_{hcp}"))
 
-    for hcp in [-5.5, -2.5, +2.5, +5.5]:
-        p_c = 1.0 - norm_cdf(-hcp, exp_diff, lg_diff_std)
-        lbl = f"1 ({hcp:+.1f})"
-        candidates.append({"Mercato": lbl, "Pick": lbl, "Prob": p_c, "Tipo": "HCP_HOME", "Linea": hcp})
+    for line, vals in ou_dict.items():
+        candidati.append(("totale", f"Over {line:.1f} Punti", vals["Over"], f"ov_{line}"))
+        candidati.append(("totale", f"Under {line:.1f} Punti", vals["Under"], f"un_{line}"))
 
-    candidates = sorted(candidates, key=lambda x: x["Prob"], reverse=True)
+    # Punti squadra casa / trasferta
+    soglia_c = np.floor(pt_c - 6.0) + 0.5
+    soglia_t = np.floor(pt_t - 6.0) + 0.5
+    p_c_ov = (1.0 - norm_cdf(soglia_c, pt_c, 11.5)) * 100.0
+    p_t_ov = (1.0 - norm_cdf(soglia_t, pt_t, 11.5)) * 100.0
+    candidati.append(("punti_sq", f"{sq_casa} Over {soglia_c:.1f} Pt", p_c_ov, "c_ov_pt"))
+    candidati.append(("punti_sq", f"{sq_trasf} Over {soglia_t:.1f} Pt", p_t_ov, "t_ov_pt"))
+
+    candidati = [c for c in candidati if c[2] >= float(min_prob_leg)]
+    candidati.sort(key=lambda x: x[2], reverse=True)
+
+    scelte = []
+    for cand in candidati:
+        if not scelte:
+            scelte.append(cand)
+            continue
+        prima = scelte[0]
+        if cand[0] == prima[0]:
+            continue
+        # Evita combinazioni incompatibili tra esito e handicap
+        if {prima[0], cand[0]} == {"esito", "handicap"}:
+            continue
+        scelte.append(cand)
+        if len(scelte) == 2:
+            break
+
+    if len(scelte) == 2:
+        p_comb = (scelte[0][2] / 100.0) * (scelte[1][2] / 100.0) * 100.0
+    elif len(scelte) == 1:
+        p_comb = scelte[0][2]
+    else:
+        p_comb = 0.0
 
     return {
-        "homeTeam": home_team,
-        "awayTeam": away_team,
-        "exp_home": exp_home,
-        "exp_away": exp_away,
-        "exp_total": exp_total,
-        "exp_diff": exp_diff,
-        "p_home": p_home_win,
-        "p_away": p_away_win,
-        "ou_probs": ou_probs,
-        "spread_probs": spread_probs,
-        "tips": candidates,
-        "h_recent": h_all.tail(10),
-        "a_recent": a_all.tail(10),
+        "legs": [{"mercato": s[0], "label": s[1], "prob": s[2]} for s in scelte],
+        "prob_combinata": p_comb
     }
 
 
-def evaluate_tip_outcome(tip, home_score, away_score):
-    tot = home_score + away_score
-    diff = home_score - away_score
-    t = tip["Tipo"]
-    line = tip["Linea"]
-    if t == "1":
-        return 1 if home_score > away_score else 0
-    if t == "2":
-        return 1 if away_score > home_score else 0
-    if t == "OVER":
-        return 1 if tot > line else 0
-    if t == "UNDER":
-        return 1 if tot < line else 0
-    if t == "HCP_HOME":
-        return 1 if (diff + line) > 0 else 0
-    return 0
+def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
+    forma_c_pct, n_fc = _forma_ruolo_nba(df_sub, sq_casa, "casa", ultimi_n=8)
+    forma_t_pct, n_ft = _forma_ruolo_nba(df_sub, sq_trasf, "trasferta", ultimi_n=8)
+    fatt_c = 1.0 + (((forma_c_pct - 50.0) / 100.0) * 0.04) if n_fc >= 3 else 1.0
+    fatt_t = 1.0 + (((forma_t_pct - 50.0) / 100.0) * 0.04) if n_ft >= 3 else 1.0
+
+    m_c = media_pesata(df_sub["Punti_Casa"].values, df_sub["Peso"].values)
+    m_t = media_pesata(df_sub["Punti_Trasferta"].values, df_sub["Peso"].values)
+
+    c_home = df_sub[df_sub["Squadra_Casa"] == sq_casa]
+    t_away = df_sub[df_sub["Squadra_Trasferta"] == sq_trasf]
+    c_all = df_sub[(df_sub["Squadra_Casa"] == sq_casa) | (df_sub["Squadra_Trasferta"] == sq_casa)]
+    t_all = df_sub[(df_sub["Squadra_Casa"] == sq_trasf) | (df_sub["Squadra_Trasferta"] == sq_trasf)]
+
+    if len(c_all) == 0 or len(t_all) == 0 or m_c == 0 or m_t == 0:
+        pt_c, pt_t = 112.0, 109.0
+    else:
+        prior = 5.0
+        w_ch = float(np.sum(c_home["Peso"].values)) if len(c_home) > 0 else 0.0
+        w_ta = float(np.sum(t_away["Peso"].values)) if len(t_away) > 0 else 0.0
+
+        att_c_loc = (media_pesata(c_home["Punti_Casa"].values, c_home["Peso"].values) / m_c) if len(c_home) > 0 else 1.0
+        dif_c_loc = (media_pesata(c_home["Punti_Trasferta"].values, c_home["Peso"].values) / m_t) if len(c_home) > 0 else 1.0
+
+        att_t_loc = (media_pesata(t_away["Punti_Trasferta"].values, t_away["Peso"].values) / m_t) if len(t_away) > 0 else 1.0
+        dif_t_loc = (media_pesata(t_away["Punti_Casa"].values, t_away["Peso"].values) / m_c) if len(t_away) > 0 else 1.0
+
+        att_c = (w_ch * att_c_loc + prior * 1.0) / (w_ch + prior)
+        dif_c = (w_ch * dif_c_loc + prior * 1.0) / (w_ch + prior)
+        att_t = (w_ta * att_t_loc + prior * 1.0) / (w_ta + prior)
+        dif_t = (w_ta * dif_t_loc + prior * 1.0) / (w_ta + prior)
+
+        pt_c = max(85.0, att_c * dif_t * m_c * fatt_c)
+        pt_t = max(85.0, att_t * dif_c * m_t * fatt_t)
+
+    pt_tot = pt_c + pt_t
+    diff_att = pt_c - pt_t
+
+    recent_lg = df_sub.tail(350)
+    sigma_diff = float(recent_lg["Diff_Punti"].std()) if len(recent_lg) > 20 else 13.5
+    sigma_tot = float(recent_lg["Totale_Punti"].std()) if len(recent_lg) > 20 else 18.5
+
+    p1 = (1.0 - norm_cdf(0.0, diff_att, sigma_diff)) * 100.0
+    p2 = 100.0 - p1
+
+    base_line = round(pt_tot * 2) / 2.0 - 0.5
+    lines = [base_line - 6.0, base_line - 3.0, base_line, base_line + 3.0, base_line + 6.0]
+    ou_dict = {}
+    for ln in lines:
+        p_ov = (1.0 - norm_cdf(ln, pt_tot, sigma_tot)) * 100.0
+        ou_dict[ln] = {"Over": p_ov, "Under": 100.0 - p_ov}
+
+    hcp_list = [-8.5, -5.5, -3.5, +3.5, +5.5, +8.5]
+    hcp_dict = {}
+    for hcp in hcp_list:
+        hcp_dict[hcp] = (1.0 - norm_cdf(-hcp, diff_att, sigma_diff)) * 100.0
+
+    # Tip consigliati tra le 2 squadre
+    tips = []
+    if p1 >= 60.0:
+        tips.append(f"1 {sq_casa} ({p1:.0f}%)")
+    elif p2 >= 60.0:
+        tips.append(f"2 {sq_trasf} ({p2:.0f}%)")
+    elif p1 >= 52.0:
+        tips.append(f"1 Handicap +4.5 {sq_casa} ({hcp_dict.get(+3.5, p1):.0f}%)")
+    else:
+        tips.append(f"2 Handicap +4.5 {sq_trasf} ({100.0 - hcp_dict.get(-3.5, p1):.0f}%)")
+
+    # Miglior Over / Under totale
+    ln_low = base_line - 4.0
+    ln_high = base_line + 4.0
+    p_ov_safe = (1.0 - norm_cdf(ln_low, pt_tot, sigma_tot)) * 100.0
+    p_un_safe = norm_cdf(ln_high, pt_tot, sigma_tot) * 100.0
+    if p_ov_safe >= p_un_safe:
+        tips.append(f"Over {ln_low:.1f} Punti ({p_ov_safe:.0f}%, attesi {pt_tot:.1f})")
+    else:
+        tips.append(f"Under {ln_high:.1f} Punti ({p_un_safe:.0f}%, attesi {pt_tot:.1f})")
+
+    # Punti squadra casa e trasferta
+    ln_c = np.floor(pt_c - 4.0) + 0.5
+    p_c_ov = (1.0 - norm_cdf(ln_c, pt_c, 11.5)) * 100.0
+    if p_c_ov >= 60.0:
+        tips.append(f"{sq_casa} Over {ln_c:.1f} Pt ({p_c_ov:.0f}%, attesi {pt_c:.1f})")
+
+    ln_t = np.floor(pt_t - 4.0) + 0.5
+    p_t_ov = (1.0 - norm_cdf(ln_t, pt_t, 11.5)) * 100.0
+    if p_t_ov >= 60.0:
+        tips.append(f"{sq_trasf} Over {ln_t:.1f} Pt ({p_t_ov:.0f}%, attesi {pt_t:.1f})")
+
+    # Handicap interessante se c'è favorita netta
+    if diff_att >= 6.5:
+        p_h = hcp_dict[-3.5]
+        if p_h >= 58.0:
+            tips.append(f"{sq_casa} -3.5 Handicap ({p_h:.0f}%)")
+    elif diff_att <= -6.5:
+        p_h2 = 100.0 - hcp_dict[+3.5]
+        if p_h2 >= 58.0:
+            tips.append(f"{sq_trasf} -3.5 Handicap ({p_h2:.0f}%)")
+
+    bet_builder = _costruisci_bet_builder_nba(
+        sq_casa, sq_trasf, pt_c, pt_t, pt_tot, diff_att, p1, p2,
+        ou_dict, hcp_dict, min_prob_leg=min_prob_bb
+    )
+
+    return {
+        "pt_c": pt_c,
+        "pt_t": pt_t,
+        "pt_tot": pt_tot,
+        "diff_att": diff_att,
+        "forma_c_pct": forma_c_pct,
+        "forma_t_pct": forma_t_pct,
+        "p1": p1,
+        "p2": p2,
+        "ou_dict": ou_dict,
+        "hcp_dict": hcp_dict,
+        "tips": tips,
+        "bet_builder": bet_builder,
+    }
+
+
+def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, min_minuti=22.0):
+    """
+    Analizza i giocatori attivi delle due squadre (es. rotazione principale >= min_minuti)
+    e restituisce i migliori consigli su Punti, Rimbalzi, Assist, Triple (3PM), Tiri da 2 (2PM) e PRA.
+    """
+    if df_players.empty:
+        return pd.DataFrame(), []
+
+    cutoff_dt = df_players["Data_dt"].max() - timedelta(days=90)
+    recent_p = df_players[df_players["Data_dt"] >= cutoff_dt].copy()
+    if recent_p.empty:
+        recent_p = df_players.tail(15000).copy()
+
+    # Trova l'ultima squadra di ciascun giocatore
+    latest_team = recent_p.sort_values("Data_dt").groupby("playerName")["Team_Full"].last()
+    giocatori_match = latest_team[latest_team.isin([sq_casa, sq_trasf])].index.tolist()
+
+    mercati_prop = [
+        ("Punti", "points", 1.0),
+        ("Rimbalzi", "reboundsTotal", 1.0),
+        ("Assist", "assists", 0.5),
+        ("Triple (3PM)", "threePointersMade", 0.5),
+        ("Tiri da 2 (2PM)", "twoPointersMade", 0.5),
+        ("P+R+A (PRA)", "PRA", 1.5),
+    ]
+
+    righe_prop = []
+    for pl in giocatori_match:
+        sub = df_players[(df_players["playerName"] == pl) & (df_players["Team_Full"].isin([sq_casa, sq_trasf]))].tail(n_ultime)
+        if len(sub) < 5:
+            continue
+        avg_min = float(sub["numMinutes"].mean())
+        if avg_min < min_minuti:
+            continue
+
+        sq_pl = str(sub["Team_Full"].iloc[-1])
+
+        for label_m, col_m, margin_safe in mercati_prop:
+            vals = sub[col_m].astype(float).values
+            media_v = float(np.mean(vals))
+            if media_v < 1.8:
+                continue
+            std_v = float(np.std(vals, ddof=1)) if len(vals) > 1 else 1.0
+
+            # Linea prudente "Over" leggermente sotto la media per alta probabilita
+            linea_ov = max(0.5, np.floor(media_v - margin_safe) + 0.5)
+            hit_emp = float(np.mean(vals > linea_ov)) * 100.0
+            prob_mod = (1.0 - norm_cdf(linea_ov, media_v, max(std_v, 0.7))) * 100.0
+            prob_stim = 0.65 * hit_emp + 0.35 * prob_mod
+
+            if prob_stim >= 66.0 and hit_emp >= 60.0:
+                righe_prop.append({
+                    "Giocatore": pl,
+                    "Squadra": sq_pl,
+                    "Min. Medi": round(avg_min, 1),
+                    "Giocata Consigliata": f"{pl} Over {linea_ov:.1f} {label_m}",
+                    "Mercato": label_m,
+                    "Linea": linea_ov,
+                    "Media Ult. N": round(media_v, 1),
+                    "Hit Rate %": round(hit_emp, 1),
+                    "Prob. Stimata %": round(prob_stim, 1),
+                    "Quota Equa": round(100.0 / max(prob_stim, 1.0), 2),
+                })
+
+    if not righe_prop:
+        return pd.DataFrame(), []
+
+    df_out = pd.DataFrame(righe_prop).sort_values(["Prob. Stimata %", "Hit Rate %"], ascending=False).reset_index(drop=True)
+    # Per la fascia badge superiore prendiamo max 1-2 giocate migliori per giocatore
+    top_badges = (
+        df_out.drop_duplicates(subset=["Giocatore"])
+        .head(8)
+        .apply(lambda r: f"{r['Giocata Consigliata']} ({r['Prob. Stimata %']:.0f}% | media {r['Media Ult. N']})", axis=1)
+        .tolist()
+    )
+    return df_out, top_badges
+
+
+def valuta_tip_nba_su_match(tip_str, pt_c, pt_t, sq_casa, sq_trasf):
+    t = str(tip_str).strip()
+    tot = pt_c + pt_t
+    diff = pt_c - pt_t
+
+    m_1 = re.match(r"^1\s+(.+?)\s*\(", t)
+    if m_1 and "Handicap" not in t:
+        return bool(pt_c > pt_t)
+
+    m_2 = re.match(r"^2\s+(.+?)\s*\(", t)
+    if m_2 and "Handicap" not in t:
+        return bool(pt_t > pt_c)
+
+    m_hcp = re.search(r"([+-][0-9]+(?:\.[0-9]+)?)\s+Handicap", t)
+    if m_hcp:
+        val_hcp = float(m_hcp.group(1))
+        if t.startswith(sq_casa) or t.startswith("1 "):
+            return bool((diff + val_hcp) > 0)
+        if t.startswith(sq_trasf) or t.startswith("2 "):
+            return bool((-diff + val_hcp) > 0)
+
+    m_ov_tot = re.match(r"^Over\s+([0-9]+(?:\.[0-9]+)?)\s+Punti", t)
+    if m_ov_tot:
+        return bool(tot > float(m_ov_tot.group(1)))
+
+    m_un_tot = re.match(r"^Under\s+([0-9]+(?:\.[0-9]+)?)\s+Punti", t)
+    if m_un_tot:
+        return bool(tot < float(m_un_tot.group(1)))
+
+    m_sq_ov = re.match(r"^(.+?)\s+Over\s+([0-9]+(?:\.[0-9]+)?)\s+Pt", t)
+    if m_sq_ov:
+        sq_lbl = m_sq_ov.group(1).strip()
+        soglia = float(m_sq_ov.group(2))
+        if sq_lbl == sq_casa:
+            return bool(pt_c > soglia)
+        if sq_lbl == sq_trasf:
+            return bool(pt_t > soglia)
+
+    return None
+
+
+@st.cache_data(show_spinner=False)
+def calcola_backtest_nba(df_g_json, stagione_target, lambda_val, max_match=100, partite_recenti_json=None):
+    df_s = pd.read_json(io.StringIO(df_g_json))
+    df_s["Data_dt"] = pd.to_datetime(df_s["Data_dt"], errors="coerce")
+    df_s = df_s.dropna(subset=["Data_dt", "Punti_Casa", "Punti_Trasferta"]).sort_values("Data_dt").reset_index(drop=True)
+
+    if partite_recenti_json:
+        try:
+            df_rec = pd.read_json(io.StringIO(partite_recenti_json))
+            if not df_rec.empty:
+                df_rec["Data_dt"] = pd.to_datetime(df_rec["Data_dt"], errors="coerce")
+                esistenti = set(zip(df_s["Data"].astype(str), df_s["Squadra_Casa"].astype(str), df_s["Squadra_Trasferta"].astype(str)))
+                nuove = []
+                for _, r in df_rec.iterrows():
+                    chiave = (str(r.get("Data", "")), str(r.get("Casa", "")), str(r.get("Trasferta", "")))
+                    if chiave not in esistenti and pd.notna(r.get("Punti_Casa_live")) and pd.notna(r.get("Punti_Trasferta_live")):
+                        pc = float(r["Punti_Casa_live"])
+                        pt = float(r["Punti_Trasferta_live"])
+                        nuove.append({
+                            "Stagione": stagione_target,
+                            "Data": chiave[0],
+                            "Data_dt": r["Data_dt"],
+                            "Squadra_Casa": chiave[1],
+                            "Squadra_Trasferta": chiave[2],
+                            "Punti_Casa": pc,
+                            "Punti_Trasferta": pt,
+                            "Totale_Punti": pc + pt,
+                            "Diff_Punti": pc - pt,
+                        })
+                if nuove:
+                    df_s = pd.concat([df_s, pd.DataFrame(nuove)], ignore_index=True).sort_values("Data_dt").reset_index(drop=True)
+        except Exception:
+            pass
+
+    target_rows = df_s[df_s["Stagione"] == stagione_target].tail(max_match)
+    if target_rows.empty:
+        target_rows = df_s.tail(min(60, len(df_s)))
+
+    righe_esito = []
+    tot_tip = 0
+    tip_presi = 0
+    brier_terms = []
+    mercati_stats = {}
+
+    for idx_m in target_rows.index:
+        row = df_s.loc[idx_m]
+        hist_prima = df_s.iloc[:idx_m]
+        if len(hist_prima) < 80:
+            continue
+        rif_dt = row["Data_dt"]
+        gg_diff = (rif_dt - hist_prima["Data_dt"]).dt.days.values
+        df_sub = hist_prima.copy()
+        df_sub["Peso"] = np.exp(-lambda_val * np.maximum(gg_diff, 0))
+
+        sq_c = row["Squadra_Casa"]
+        sq_t = row["Squadra_Trasferta"]
+        res_m = analizza_match_nba(df_sub, sq_c, sq_t)
+
+        pc = float(row["Punti_Casa"])
+        pt = float(row["Punti_Trasferta"])
+        y1 = 1.0 if pc > pt else 0.0
+        brier_terms.append(((res_m["p1"] / 100.0) - y1) ** 2)
+
+        valutazioni = []
+        for t in res_m["tips"]:
+            ok = valuta_tip_nba_su_match(t, pc, pt, sq_c, sq_t)
+            if "Handicap" in t:
+                cat = "Handicap"
+            elif "Punti" in t:
+                cat = "Over/Under Totale"
+            elif " Pt " in t:
+                cat = "Punti Squadra"
+            else:
+                cat = "Esito 1/2"
+
+            if ok is not None:
+                mercati_stats.setdefault(cat, [0, 0])
+                mercati_stats[cat][1] += 1
+                tot_tip += 1
+                if ok:
+                    mercati_stats[cat][0] += 1
+                    tip_presi += 1
+                    valutazioni.append(f"✅ {t}")
+                else:
+                    valutazioni.append(f"❌ {t}")
+            else:
+                valutazioni.append(f"➖ {t}")
+
+        righe_esito.append({
+            "Stagione": row["Stagione"],
+            "Data": row["Data"],
+            "Casa": sq_c,
+            "Trasferta": sq_t,
+            "Risultato": f"{int(pc)}-{int(pt)} ({int(pc+pt)})",
+            "1 / 2 (%)": f"{res_m['p1']:.0f}% / {res_m['p2']:.0f}%",
+            "Attesi": f"{res_m['pt_c']:.0f}-{res_m['pt_t']:.0f}",
+            "Verifica Tip": " | ".join(valutazioni),
+        })
+
+    righe_esito.reverse()
+    win_rate = (tip_presi / tot_tip * 100.0) if tot_tip > 0 else 0.0
+    brier_score = float(np.mean(brier_terms)) if brier_terms else np.nan
+    righe_mercati = [
+        {"Mercato": k, "Presi": v[0], "Valutati": v[1], "% Successo": f"{(v[0]/v[1]*100.0):.1f}%" if v[1] > 0 else "-"}
+        for k, v in sorted(mercati_stats.items(), key=lambda x: x[1][1], reverse=True)
+    ]
+    return pd.DataFrame(righe_esito), tot_tip, tip_presi, win_rate, brier_score, pd.DataFrame(righe_mercati)
 
 
 # -----------------------------
-# CARICAMENTO E HEADER
+# SIDEBAR: CONTROLLI MOTORE
 # -----------------------------
-df_games, games_file = load_games()
-df_players, players_file = load_players()
+with st.sidebar:
+    st.title("⚙️ Controlli Motore NBA")
+    st.write("Aggiorna il calendario e i risultati live dal feed:")
+    if st.button("🔄 Aggiorna Calendario & Risultati", use_container_width=True):
+        st.cache_data.clear()
+        st.success("Cache aggiornata! Ricaricamento feed NBA...")
 
-st.title("🏀 Analizzatore Match & Tip NBA")
+    st.divider()
+    anni_storico = st.slider(
+        "Finestra storica (anni)",
+        min_value=1,
+        max_value=8,
+        value=5,
+        help="Quanti anni passati includere nel calcolo (le gare recenti pesano sempre di più)."
+    )
+    decadimento = st.select_slider(
+        "Peso forma recente vs storico",
+        options=["Bilanciato", "Forma Recente ( consigliato )", "Solo Ultimi Mesi"],
+        value="Forma Recente ( consigliato )"
+    )
+    decay_map = {
+        "Bilanciato": 0.0025,
+        "Forma Recente ( consigliato )": 0.0050,
+        "Solo Ultimi Mesi": 0.0100,
+    }
+    lambda_decay = decay_map[decadimento]
 
-if df_games.empty:
-    st.error("File `nba_games.csv` non trovato nella repository. Assicurati di averlo caricato su GitHub.")
+    st.divider()
+    min_prob_bb = st.slider(
+        "🧩 Soglia min. singola Bet Builder (%)",
+        min_value=55,
+        max_value=85,
+        value=70,
+        step=5,
+        help="Probabilità minima richiesta per ciascuna delle 2 giocate del Bet Builder."
+    )
+
+    st.divider()
+    min_minuti_pl = st.slider(
+        "⛹️ Minuti medi min. giocatori",
+        min_value=12,
+        max_value=32,
+        value=22,
+        step=2,
+        help="Filtra solo i giocatori con almeno questi minuti medi per i consigli Prop."
+    )
+
+
+# -----------------------------
+# CARICAMENTO DATI E HEADER
+# -----------------------------
+df_all, df_players = carica_dati_nba()
+
+if df_all.empty:
+    st.error("File `nba_games.csv` non trovato nella repository GitHub.")
     st.stop()
 
-last_dt_str = df_games["dt"].max().strftime("%d/%m/%Y")
-players_info = f" | Giocatori: {len(df_players):,} righe" if not df_players.empty else " | Giocatori: file non trovato"
-st.caption(f"Database storico: {len(df_games):,} partite | Ultimo risultato registrato: {last_dt_str}{players_info}")
+data_max = df_all["Data_dt"].max()
+data_min = data_max - pd.DateOffset(years=anni_storico)
+df = df_all[df_all["Data_dt"] >= data_min].copy()
+
+giorni_passati = (data_max - df["Data_dt"]).dt.days.values
+df["Peso"] = np.exp(-lambda_decay * np.maximum(giorni_passati, 0))
+
+st.title("🏀 Analizzatore Match & Tip NBA")
+st.caption(f"Database storico: {len(df_all):,} partite | Ultimo risultato registrato: {data_max.strftime('%d/%m/%Y')} | Giocatori: {len(df_players):,} righe")
 
 # -----------------------------
-# TABS PRINCIPALI (STESSA STRUTTURA DI SERIE A E TENNIS)
+# 3 SCHEDE COME APP_5.PY
 # -----------------------------
-tab1, tab2, tab3, tab4 = st.tabs([
-    "📅 Prossime Partite NBA",
-    "🔍 Confronto Dettagliato 2 Squadre",
-    "📈 Verifica Tip Passati",
-    "⛹️ Statistiche & Prop Giocatori"
+sezione_prossime, sezione_singola, sezione_verifica = st.tabs([
+    "📅 Prossime Partite NBA (Automatico)",
+    "🔍 Confronto Dettagliato 2 Squadre & Giocatori",
+    "📈 Verifica Tip Passati"
 ])
 
-teams_list = sorted(df_games["homeTeam"].unique().tolist())
+prossime_auto = scarica_prossime_partite_nba(giorni_indietro=3, giorni_avanti=7)
+partite_combinate = list(prossime_auto)
+partite_giocate_recenti = [p for p in prossime_auto if p.get("Stato_raw") == "post"]
+
+tutte_squadre = sorted(df_all["Squadra_Casa"].unique().tolist())
 
 # =============================
-# TAB 1: PROSSIME PARTITE NBA
+# SCHEDA 1: PROSSIME PARTITE NBA (AUTOMATICO)
 # =============================
-with tab1:
-    st.subheader("📅 Simulatore Turno / Prossime Partite NBA")
-    st.caption("Seleziona gli incontri in programma (o usa l'ultima giornata disponibile) per ottenere subito probabilità 1/2, Totale Punti atteso e Top Tip.")
-
-    c_set1, c_set2, c_set3 = st.columns([1, 1, 1])
-    with c_set1:
-        n_hist = st.slider("Finestra forma squadra (ultime N partite)", 10, 50, 25, key="t1_nhist")
-    with c_set2:
-        min_prob_t1 = st.slider("Probabilità minima Tip consigliato (%)", 50, 85, 62, key="t1_minp")
-    with c_set3:
-        num_matches = st.number_input("Numero partite da analizzare", min_value=1, max_value=15, value=5, step=1)
-
-    # Precompila con le ultime partite dell'ultima data presente come esempio pratico
-    last_date = df_games["dt"].max().date()
-    sample_day = df_games[df_games["dt"].dt.date == last_date].head(int(num_matches))
-
-    match_inputs = []
-    for i in range(int(num_matches)):
-        def_h = sample_day.iloc[i]["homeTeam"] if i < len(sample_day) else teams_list[i % len(teams_list)]
-        def_a = sample_day.iloc[i]["awayTeam"] if i < len(sample_day) else teams_list[(i + 1) % len(teams_list)]
-        col_a, col_b = st.columns(2)
-        with col_a:
-            h_sel = st.selectbox(f"Casa #{i+1}", teams_list, index=teams_list.index(def_h), key=f"t1_h_{i}")
-        with col_b:
-            a_sel = st.selectbox(f"Trasferta #{i+1}", teams_list, index=teams_list.index(def_a), key=f"t1_a_{i}")
-        if h_sel != a_sel:
-            match_inputs.append((h_sel, a_sel))
-
-    if match_inputs:
-        rows_out = []
-        for h_t, a_t in match_inputs:
-            res = predict_matchup(df_games, h_t, a_t, n_recent=n_hist)
-            if res is None:
-                continue
-            best_tip = res["tips"][0]
-            rows_out.append({
-                "Match": f"{h_t} vs {a_t}",
-                "1 (Casa) %": round(res["p_home"] * 100, 1),
-                "2 (Ospite) %": round(res["p_away"] * 100, 1),
-                "Punti Attesi": f"{res['exp_home']:.1f} - {res['exp_away']:.1f}",
-                "Totale Atteso": round(res["exp_total"], 1),
-                "Tip Principale": best_tip["Pick"],
-                "Prob. Tip %": round(best_tip["Prob"] * 100, 1),
-                "Quota Equa": round(1.0 / max(best_tip["Prob"], 0.01), 2),
-                "Semaforo": "🟢" if best_tip["Prob"] * 100 >= min_prob_t1 else "🟡"
+with sezione_prossime:
+    st.subheader("🗓️ Partite in Programma & Turno NBA")
+    if partite_combinate:
+        righe_tab = []
+        for m in partite_combinate:
+            res = analizza_match_nba(df, m["Casa"], m["Trasferta"], min_prob_bb=min_prob_bb)
+            righe_tab.append({
+                "Stato": m.get("Stato", "⏳ In programma"),
+                "Data": m["Data"],
+                "Ora": m["Ora"],
+                "Casa": m["Casa"],
+                "Trasferta": m["Trasferta"],
+                "1 (%)": f"{res['p1']:.1f}%",
+                "2 (%)": f"{res['p2']:.1f}%",
+                "Punti Attesi": f"{res['pt_c']:.1f} - {res['pt_t']:.1f}",
+                "Totale Atteso": f"{res['pt_tot']:.1f}",
+                "Bet Builder (2 Giocate)": (
+                    " + ".join([f"{l['label']} ({l['prob']:.0f}%)" for l in res["bet_builder"]["legs"]])
+                    + f" [Comb: {res['bet_builder']['prob_combinata']:.0f}%]"
+                ) if len(res["bet_builder"]["legs"]) >= 2 else f"Nessuna doppia >= {min_prob_bb}%",
+                "Tip Consigliati": " | ".join(res["tips"])
             })
-        if rows_out:
-            st.markdown("---")
-            st.dataframe(pd.DataFrame(rows_out), use_container_width=True, hide_index=True)
-
-# =============================
-# TAB 2: CONFRONTO DETTAGLIATO 2 SQUADRE
-# =============================
-with tab2:
-    st.subheader("🔍 Confronto Dettagliato 2 Squadre")
-    col1, col2, col3 = st.columns([2, 2, 1])
-    with col1:
-        home_sel = st.selectbox("Squadra di Casa", teams_list, index=0, key="t2_home")
-    with col2:
-        away_idx = 1 if len(teams_list) > 1 else 0
-        away_sel = st.selectbox("Squadra in Trasferta", teams_list, index=away_idx, key="t2_away")
-    with col3:
-        n_form = st.slider("Ultime N gare", 10, 50, 25, key="t2_nform")
-
-    if home_sel == away_sel:
-        st.warning("Seleziona due squadre diverse.")
+        df_prossime = pd.DataFrame(righe_tab)
+        st.dataframe(df_prossime, hide_index=True, use_container_width=True)
+        st.caption("💡 Puoi selezionare qualsiasi match nella seconda scheda ('Confronto Dettagliato 2 Squadre & Giocatori') per vedere i Tip delle squadre, il Bet Builder e i consigli sui singoli giocatori.")
     else:
-        pred = predict_matchup(df_games, home_sel, away_sel, n_recent=n_form)
-        if pred is None:
-            st.warning("Dati storici insufficienti per una delle due squadre.")
-        else:
-            m1, m2, m3, m4 = st.columns(4)
-            m1.metric(f"Vittoria {home_sel} (1)", f"{pred['p_home']*100:.1f}%", f"Quota equa {1/max(pred['p_home'],0.01):.2f}")
-            m2.metric(f"Vittoria {away_sel} (2)", f"{pred['p_away']*100:.1f}%", f"Quota equa {1/max(pred['p_away'],0.01):.2f}")
-            m3.metric("Punteggio Atteso", f"{pred['exp_home']:.1f} - {pred['exp_away']:.1f}", f"Diff {pred['exp_diff']:+.1f}")
-            m4.metric("Totale Punti Atteso", f"{pred['exp_total']:.1f} pt")
-
-            st.markdown("---")
-            c_left, c_right = st.columns(2)
-            with c_left:
-                st.markdown("**🎯 Migliori Giocate Consigliate**")
-                df_tips = pd.DataFrame([
-                    {
-                        "Giocata": t["Pick"],
-                        "Probabilità": f"{t['Prob']*100:.1f}%",
-                        "Quota Equa": f"{1/max(t['Prob'],0.01):.2f}"
-                    }
-                    for t in pred["tips"][:6]
-                ])
-                st.dataframe(df_tips, use_container_width=True, hide_index=True)
-
-            with c_right:
-                st.markdown("**📊 Linee Over / Under Punti Totali**")
-                df_ou = pd.DataFrame([
-                    {
-                        "Linea": f"{line:.1f}",
-                        "Over %": f"{vals['Over']*100:.1f}%",
-                        "Under %": f"{vals['Under']*100:.1f}%",
-                        "Quota Equa Over": f"{1/max(vals['Over'],0.01):.2f}",
-                        "Quota Equa Under": f"{1/max(vals['Under'],0.01):.2f}",
-                    }
-                    for line, vals in pred["ou_probs"].items()
-                ])
-                st.dataframe(df_ou, use_container_width=True, hide_index=True)
-
-            # Scontri diretti recenti
-            h2h = df_games[
-                ((df_games["homeTeam"] == home_sel) & (df_games["awayTeam"] == away_sel)) |
-                ((df_games["homeTeam"] == away_sel) & (df_games["awayTeam"] == home_sel))
-            ].tail(8).sort_values("dt", ascending=False)
-
-            if not h2h.empty:
-                st.markdown("**🤝 Ultimi Scontri Diretti**")
-                h2h_disp = h2h[["gameDate", "homeTeam", "awayTeam", "homeScore", "awayScore", "totalPoints"]].copy()
-                h2h_disp.columns = ["Data", "Casa", "Ospite", "Pt Casa", "Pt Ospite", "Totale"]
-                st.dataframe(h2h_disp, use_container_width=True, hide_index=True)
+        st.info("Nessuna partita trovata al momento nel feed automatico NBA. Usa la seconda scheda per confrontare due squadre.")
 
 # =============================
-# TAB 3: VERIFICA TIP PASSATI (POINT-IN-TIME) & SCHEDINA
+# SCHEDA 2: CONFRONTO DETTAGLIATO 2 SQUADRE + GIOCATORI
 # =============================
-with tab3:
-    st.subheader("📈 Verifica Storica dei Tip Suggeriti")
-    st.caption("Calcolo point-in-time: per ogni partita già conclusa il modello usa solo i dati disponibili fino a quel momento.")
+with sezione_singola:
+    default_casa = "Boston Celtics" if "Boston Celtics" in tutte_squadre else tutte_squadre[0]
+    default_trasf = "Los Angeles Lakers" if "Los Angeles Lakers" in tutte_squadre else tutte_squadre[1]
 
-    seasons = sorted(df_games["season"].unique().tolist(), reverse=True)
-    col_s1, col_s2 = st.columns([2, 2])
+    if partite_combinate:
+        opzioni_cal = ["-- Selezione manuale --"] + [
+            f"{m['Data']} ({m['Ora']}) - {m['Casa']} vs {m['Trasferta']} [{m.get('Stato', '')}]"
+            for m in partite_combinate
+        ]
+        scelta_calendario = st.selectbox(
+            "⚡ Selezione rapida dalle partite in programma (oppure scegli manualmente sotto):",
+            opzioni_cal
+        )
+        if scelta_calendario != "-- Selezione manuale --":
+            idx_p = opzioni_cal.index(scelta_calendario) - 1
+            if partite_combinate[idx_p]["Casa"] in tutte_squadre:
+                default_casa = partite_combinate[idx_p]["Casa"]
+            if partite_combinate[idx_p]["Trasferta"] in tutte_squadre:
+                default_trasf = partite_combinate[idx_p]["Trasferta"]
+
+    col_s1, col_s2 = st.columns(2)
     with col_s1:
-        sel_season = st.selectbox("Seleziona stagione da verificare", seasons, index=0)
+        sq_casa = st.selectbox("🏠 Squadra di Casa", tutte_squadre, index=tutte_squadre.index(default_casa))
     with col_s2:
-        n_eval = st.slider("Ultime partite analizzate", 20, 200, 80, step=10)
+        sq_trasf = st.selectbox("✈️ Squadra in Trasferta", tutte_squadre, index=tutte_squadre.index(default_trasf))
 
-    df_season = df_games[df_games["season"] == sel_season].tail(n_eval).copy()
+    if sq_casa == sq_trasf:
+        st.warning("Seleziona due squadre diverse per avviare il confronto.")
+        st.stop()
 
-    eval_records = []
-    for _, row in df_season.iterrows():
-        past_df = df_games[df_games["dt"] < row["dt"]]
-        res = predict_matchup(past_df, row["homeTeam"], row["awayTeam"], n_recent=25)
-        if res is None:
-            continue
-        # Valuta i primi 3 tip con probabilita piu alta per partita
-        for tip in res["tips"][:3]:
-            hit = evaluate_tip_outcome(tip, row["homeScore"], row["awayScore"])
-            brier = (tip["Prob"] - hit) ** 2
-            eval_records.append({
-                "Data": row["gameDate"],
-                "Match": f"{row['homeTeam']} vs {row['awayTeam']}",
-                "Risultato": f"{int(row['homeScore'])}-{int(row['awayScore'])} ({int(row['totalPoints'])})",
-                "Tip": tip["Pick"],
-                "Prob": tip["Prob"],
-                "QuotaEqua": round(1.0 / max(tip["Prob"], 0.01), 2),
-                "Preso": hit,
-                "Brier": brier
-            })
+    res = analizza_match_nba(df, sq_casa, sq_trasf, min_prob_bb=min_prob_bb)
+    p1, p2 = res["p1"], res["p2"]
+    pt_c, pt_t, pt_tot, diff_att = res["pt_c"], res["pt_t"], res["pt_tot"], res["diff_att"]
 
-    df_eval = pd.DataFrame(eval_records)
+    st.divider()
+    st.subheader(f"📊 Probabilità Esito Finale: {sq_casa} vs {sq_trasf}")
 
-    st.markdown("---")
-    st.subheader("🎟️ Schedina del Giorno & 📋 Tip Passati")
+    c1, c2, c3, c4, c5 = st.columns(5)
+    c1.metric(f"1 ({sq_casa})", f"{p1:.1f}%")
+    c2.metric(f"2 ({sq_trasf})", f"{p2:.1f}%")
+    c3.metric("Punti Attesi", f"{pt_c:.1f} - {pt_t:.1f}")
+    c4.metric("Totale Punti Atteso", f"{pt_tot:.1f}")
+    c5.metric("Margine Atteso", f"{diff_att:+.1f} pt")
 
-    left_sched, right_stats = st.columns([1.15, 1])
+    fig_12 = go.Figure()
+    fig_12.add_trace(go.Bar(
+        y=["Esito"], x=[p1], name=f"1 - {sq_casa} ({p1:.1f}%)", orientation="h",
+        marker_color="#2CEAA3", text=f"1: {p1:.1f}%", textposition="inside"
+    ))
+    fig_12.add_trace(go.Bar(
+        y=["Esito"], x=[p2], name=f"2 - {sq_trasf} ({p2:.1f}%)", orientation="h",
+        marker_color="#EF476F", text=f"2: {p2:.1f}%", textposition="inside"
+    ))
+    fig_12.update_layout(
+        barmode="stack", height=110, margin=dict(l=0, r=0, t=10, b=10),
+        xaxis=dict(showticklabels=False, range=[0, 100]), yaxis=dict(showticklabels=False),
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5)
+    )
+    st.plotly_chart(fig_12, use_container_width=True)
 
-    with right_stats:
-        st.markdown(f"### 📋 Tip Passati ({sel_season})")
-        if not df_eval.empty:
-            tot_val = len(df_eval)
-            tot_presi = int(df_eval["Preso"].sum())
-            win_rate = (tot_presi / tot_val) * 100.0
-            brier_avg = float(df_eval["Brier"].mean())
-            k1, k2, k3, k4 = st.columns(4)
-            k1.metric("Valutati", f"{tot_val}")
-            k2.metric("Presi", f"{tot_presi}")
-            k3.metric("Successo", f"{win_rate:.1f}%")
-            k4.metric("Brier", f"{brier_avg:.3f}")
-        else:
-            st.info("Dati insufficienti per il backtest.")
+    # 1) TIP CONSIGLIATI TRA LE 2 SQUADRE
+    st.subheader("🎯 Tip Suggeriti dal Modello (Squadre)")
+    html_tips = "".join([f'<span class="tip-badge">✅ {t}</span>' for t in res["tips"]])
+    st.markdown(html_tips, unsafe_allow_html=True)
 
-    with left_sched:
-        st.markdown("### 🎟️ Schedina del Giorno")
-        if not df_eval.empty:
-            avail_dates = sorted(df_eval["Data"].unique().tolist(), reverse=True)
-            sc1, sc2, sc3 = st.columns(3)
-            with sc1:
-                sel_day = st.selectbox("Giorno schedina", avail_dates, index=0)
-            with sc2:
-                max_ev = st.selectbox("Max eventi", [2, 3, 4, 5, 6], index=2)
-            with sc3:
-                puntata = st.number_input("Puntata (€)", min_value=1.0, max_value=1000.0, value=10.0, step=1.0)
+    # 2) BET BUILDER
+    st.subheader("🧩 Bet Builder (2 Giocate ad Alta Probabilità)")
+    bb_data = res.get("bet_builder", {})
+    bb_legs = bb_data.get("legs", [])
+    bb_comb = bb_data.get("prob_combinata", 0.0)
+    if len(bb_legs) >= 2:
+        legs_html = "".join([
+            f'<span class="bb-leg">🎯 {idx+1}. {leg["label"]} — <b>{leg["prob"]:.1f}%</b></span>'
+            for idx, leg in enumerate(bb_legs)
+        ])
+        st.markdown(
+            f'<div class="bet-builder-box">'
+            f'<div style="color:#E2E8F0;font-size:0.95rem;margin-bottom:8px;">Combinazione consigliata su due mercati distinti (probabilità stimata combinata: <b style="color:#38BDF8;">{bb_comb:.1f}%</b>)</div>'
+            f'{legs_html}'
+            f'</div>',
+            unsafe_allow_html=True
+        )
+    elif len(bb_legs) == 1:
+        st.info(f"Solo 1 giocata supera la soglia del **{min_prob_bb}%**: **{bb_legs[0]['label']}** ({bb_legs[0]['prob']:.1f}%).")
+    else:
+        st.warning(f"Nessuna giocata supera la soglia minima del **{min_prob_bb}%** per questo match.")
 
-            min_p_sched = st.slider("Probabilità minima singola giocata (%)", 50, 85, 65)
+    st.divider()
 
-            day_picks = (
-                df_eval[(df_eval["Data"] == sel_day) & (df_eval["Prob"] * 100 >= min_p_sched)]
-                .sort_values("Prob", ascending=False)
-                .drop_duplicates(subset=["Match"])
-                .head(max_ev)
+    # 3) SEZIONE CONSIGLI GIOCATORI DEL MATCH
+    st.subheader(f"⛹️ Consigli Giocatori (Player Props: {sq_casa} vs {sq_trasf})")
+    if df_players.empty:
+        st.info("File `nba_players.csv` non trovato nella repository.")
+    else:
+        col_p_opt1, col_p_opt2 = st.columns([1.5, 2.5])
+        with col_p_opt1:
+            n_ultime_pl = st.selectbox("Campione partite recenti giocatore", [10, 15, 20, 30], index=1)
+        with col_p_opt2:
+            mercati_filtro = st.multiselect(
+                "Filtra mercati giocatori",
+                ["Punti", "Rimbalzi", "Assist", "Triple (3PM)", "Tiri da 2 (2PM)", "P+R+A (PRA)"],
+                default=["Punti", "Rimbalzi", "Assist", "Triple (3PM)", "Tiri da 2 (2PM)", "P+R+A (PRA)"]
             )
 
-            if not day_picks.empty:
-                quota_tot = float(np.prod(day_picks["QuotaEqua"].values))
-                vincita_pot = puntata * quota_tot
-                presa_tot = bool(day_picks["Preso"].all())
-                st.write(f"**Quota totale (equa):** `{quota_tot:.2f}` | **Vincita potenziale:** `€ {vincita_pot:.2f}` | **Esito schedina:** {'✅ PRESA' if presa_tot else '❌ PERSA'}")
-                disp_s = day_picks[["Match", "Tip", "Prob", "QuotaEqua", "Risultato", "Preso"]].copy()
-                disp_s["Prob"] = (disp_s["Prob"] * 100).round(1).astype(str) + "%"
-                disp_s["Esito"] = disp_s["Preso"].map({1: "✅", 0: "❌"})
-                st.dataframe(disp_s[["Match", "Tip", "Prob", "QuotaEqua", "Risultato", "Esito"]], use_container_width=True, hide_index=True)
-            else:
-                st.info("Nessun evento supera la soglia di probabilità selezionata in questa data.")
-
-    if not df_eval.empty:
-        st.markdown("---")
-        st.markdown("**Dettaglio Ultime Valutazioni**")
-        disp_all = df_eval.tail(30).iloc[::-1].copy()
-        disp_all["Prob %"] = (disp_all["Prob"] * 100).round(1)
-        disp_all["Esito"] = disp_all["Preso"].map({1: "✅ Preso", 0: "❌ Perso"})
-        st.dataframe(
-            disp_all[["Data", "Match", "Tip", "Prob %", "QuotaEqua", "Risultato", "Esito"]],
-            use_container_width=True,
-            hide_index=True
+        df_props, top_player_badges = genera_consigli_giocatori_match(
+            df_players, sq_casa, sq_trasf, n_ultime=n_ultime_pl, min_minuti=float(min_minuti_pl)
         )
 
-# =============================
-# TAB 4: STATISTICHE & PROP GIOCATORI
-# =============================
-with tab4:
-    st.subheader("⛹️ Analisi & Prop Giocatori NBA")
-    if df_players.empty:
-        st.warning("File `nba_players.csv` non trovato nella repository.")
-    else:
-        # Filtro sui giocatori attivi di recente per mantenere il menu rapido e pulito
-        cutoff_recent = df_players["dt"].max() - timedelta(days=365)
-        recent_players = sorted(df_players[df_players["dt"] >= cutoff_recent]["playerName"].dropna().unique().tolist())
-        if not recent_players:
-            recent_players = sorted(df_players["playerName"].dropna().unique().tolist())
-
-        stat_map = {
-            "Punti (PTS)": "points",
-            "Rimbalzi Totali (REB)": "reboundsTotal",
-            "Assist (AST)": "assists",
-            "Triple Segnate (3PM)": "threePointersMade",
-            "Tiri da 2 Segnati (2PM)": "twoPointersMade",
-            "Tiri da 2 Tentati (2PA)": "twoPointersAttempted",
-            "Triple Tentate (3PA)": "threePointersAttempted",
-            "Tiri dal Campo Segnati (FGM)": "fieldGoalsMade",
-            "Tiri Liberi Segnati (FTM)": "freeThrowsMade",
-            "Punti + Rimbalzi + Assist (PRA)": "PRA",
-            "Punti + Rimbalzi (PR)": "PR",
-            "Punti + Assist (PA)": "PA",
-            "Rimbalzi + Assist (RA)": "RA",
-            "Palle Rubate (STL)": "steals",
-            "Stoppate (BLK)": "blocks",
-            "Palle Perse (TOV)": "turnovers",
-        }
-
-        p_col1, p_col2, p_col3, p_col4 = st.columns([2, 2, 1.2, 1.2])
-        with p_col1:
-            sel_player = st.selectbox("Seleziona Giocatore", recent_players, index=0)
-        with p_col2:
-            sel_stat_lbl = st.selectbox("Voce Statistica (Prop)", list(stat_map.keys()), index=0)
-        with p_col3:
-            last_n_games = st.selectbox("Campione gare", [5, 10, 15, 20, 30, 50], index=2)
-        with p_col4:
-            split_loc = st.selectbox("Campo", ["Tutte", "Casa", "Trasferta"], index=0)
-
-        stat_col = stat_map[sel_stat_lbl]
-        p_df = df_players[df_players["playerName"] == sel_player].copy()
-        if split_loc == "Casa":
-            p_df = p_df[p_df["home"] == 1]
-        elif split_loc == "Trasferta":
-            p_df = p_df[p_df["home"] == 0]
-
-        p_sub = p_df.tail(last_n_games).copy()
-
-        if p_sub.empty:
-            st.info("Nessuna partita disponibile con i filtri selezionati.")
+        if not df_props.empty and mercati_filtro:
+            df_props_filt = df_props[df_props["Mercato"].isin(mercati_filtro)].copy()
         else:
-            vals = p_sub[stat_col].astype(float).values
-            mean_v = float(np.mean(vals))
-            med_v = float(np.median(vals))
-            std_v = float(np.std(vals, ddof=1)) if len(vals) > 1 else 1.0
-            min_v = float(np.min(vals))
-            max_v = float(np.max(vals))
-            avg_min = float(p_sub["numMinutes"].mean())
+            df_props_filt = df_props
 
-            default_line = max(0.5, round(mean_v * 2) / 2.0 - 0.5)
-            line_val = st.number_input(
-                f"Linea Bookmaker per {sel_stat_lbl} (es. 19.5)",
-                min_value=0.5,
-                max_value=100.0,
-                value=float(default_line),
-                step=1.0
+        if not df_props_filt.empty:
+            top_badges_filt = (
+                df_props_filt.drop_duplicates(subset=["Giocatore"])
+                .head(8)
+                .apply(lambda r: f"{r['Giocata Consigliata']} ({r['Prob. Stimata %']:.0f}% | media {r['Media Ult. N']})", axis=1)
+                .tolist()
             )
+            html_pl = "".join([f'<span class="player-badge">⛹️ {b}</span>' for b in top_badges_filt])
+            st.markdown(html_pl, unsafe_allow_html=True)
 
-            # Hit rate empirico + stima normale
-            emp_over = float(np.mean(vals > line_val))
-            emp_under = 1.0 - emp_over
-            mod_over = 1.0 - norm_cdf(line_val, mean_v, max(std_v, 0.5))
-            blend_over = 0.65 * emp_over + 0.35 * mod_over
-            blend_under = 1.0 - blend_over
+            with st.expander("📋 Tabella Completa Consigli Giocatori & Statistiche", expanded=True):
+                st.dataframe(
+                    df_props_filt[[
+                        "Giocatore", "Squadra", "Min. Medi", "Giocata Consigliata",
+                        "Media Ult. N", "Hit Rate %", "Prob. Stimata %", "Quota Equa"
+                    ]],
+                    hide_index=True,
+                    use_container_width=True
+                )
+        else:
+            st.info("Nessun giocatore supera le soglie selezionate per questo incontro. Prova ad abbassare i minuti medi nella barra laterale.")
 
-            pm1, pm2, pm3, pm4, pm5 = st.columns(5)
-            pm1.metric("Media / Mediana", f"{mean_v:.1f} / {med_v:.1f}", f"Min-Max: {int(min_v)}-{int(max_v)}")
-            pm2.metric("Minuti Medi", f"{avg_min:.1f} min")
-            pm3.metric(f"Hit Rate Storico Over {line_val}", f"{emp_over*100:.1f}%", f"{int(np.sum(vals > line_val))}/{len(vals)} gare")
-            pm4.metric(f"Prob. Stimata Over {line_val}", f"{blend_over*100:.1f}%", f"Quota equa {1/max(blend_over,0.01):.2f}")
-            pm5.metric(f"Prob. Stimata Under {line_val}", f"{blend_under*100:.1f}%", f"Quota equa {1/max(blend_under,0.01):.2f}")
+    st.divider()
 
-            st.markdown("---")
-            st.markdown(f"**📋 Ultime {len(p_sub)} Partite di {sel_player}**")
-            log_cols = [
-                "gameDate", "playerteamName", "opponentteamName", "home", "numMinutes",
-                "points", "reboundsTotal", "assists", "twoPointersMade", "threePointersMade", "PRA"
-            ]
-            log_disp = p_sub[log_cols].iloc[::-1].copy()
-            log_disp["home"] = log_disp["home"].map({1: "Casa", 0: "Trasf."})
-            log_disp["Esito Linea"] = np.where(log_disp[stat_col] > line_val, f"✅ Over {line_val}", f"❌ Under {line_val}")
-            log_disp.columns = [
-                "Data", "Squadra", "Avversario", "Dove", "Min",
-                "PTS", "REB", "AST", "2PM", "3PM", "PRA", "Esito Linea"
-            ]
-            st.dataframe(log_disp, use_container_width=True, hide_index=True)
+    # 4) CONFRONTO STATISTICO E LINEA OVER/UNDER
+    col_g1, col_g2 = st.columns([3, 2])
+    with col_g1:
+        st.subheader("📈 Linee Over / Under Punti Totali")
+        df_ou_tab = pd.DataFrame([
+            {
+                "Linea Punti": f"{ln:.1f}",
+                "Over (%)": f"{vals['Over']:.1f}%",
+                "Under (%)": f"{vals['Under']:.1f}%",
+                "Quota Equa Over": f"{100.0 / max(vals['Over'], 1.0):.2f}",
+                "Quota Equa Under": f"{100.0 / max(vals['Under'], 1.0):.2f}",
+            }
+            for ln, vals in res["ou_dict"].items()
+        ])
+        st.dataframe(df_ou_tab, hide_index=True, use_container_width=True)
+
+    with col_g2:
+        st.subheader("📋 Riepilogo Numerico")
+        df_riep = pd.DataFrame({
+            "Statistica": ["Punti Attesi", "Forma Ruolo (Ult. 8)", "Probabilità Vittoria", "Handicap -3.5", "Handicap +3.5"],
+            sq_casa: [
+                f"{pt_c:.1f}",
+                f"{res['forma_c_pct']:.0f}%",
+                f"{p1:.1f}%",
+                f"{res['hcp_dict'][-3.5]:.1f}%",
+                f"{res['hcp_dict'][+3.5]:.1f}%",
+            ],
+            sq_trasf: [
+                f"{pt_t:.1f}",
+                f"{res['forma_t_pct']:.0f}%",
+                f"{p2:.1f}%",
+                f"{100.0 - res['hcp_dict'][+3.5]:.1f}%",
+                f"{100.0 - res['hcp_dict'][-3.5]:.1f}%",
+            ],
+        })
+        st.dataframe(df_riep, hide_index=True, use_container_width=True)
+
+    st.divider()
+
+    tab_h2h, tab_hc, tab_at = st.tabs([
+        "⚔️ Ultimi Scontri Diretti",
+        f"🏠 Ultime 5 in Casa ({sq_casa})",
+        f"✈️ Ultime 5 in Trasferta ({sq_trasf})"
+    ])
+    cols_v = ["Stagione", "Data", "Squadra_Casa", "Punti_Casa", "Punti_Trasferta", "Squadra_Trasferta", "Totale_Punti"]
+
+    with tab_h2h:
+        h2h = df_all[
+            ((df_all["Squadra_Casa"] == sq_casa) & (df_all["Squadra_Trasferta"] == sq_trasf)) |
+            ((df_all["Squadra_Casa"] == sq_trasf) & (df_all["Squadra_Trasferta"] == sq_casa))
+        ].tail(10).iloc[::-1]
+        st.dataframe(h2h[cols_v], hide_index=True, use_container_width=True)
+
+    with tab_hc:
+        last_c = df_all[df_all["Squadra_Casa"] == sq_casa].tail(5).iloc[::-1]
+        st.dataframe(last_c[cols_v], hide_index=True, use_container_width=True)
+
+    with tab_at:
+        last_t = df_all[df_all["Squadra_Trasferta"] == sq_trasf].tail(5).iloc[::-1]
+        st.dataframe(last_t[cols_v], hide_index=True, use_container_width=True)
+
+# =============================
+# SCHEDA 3: VERIFICA TIP PASSATI
+# =============================
+with sezione_verifica:
+    st.subheader("📈 Verifica Storica dei Tip Suggeriti")
+    st.caption("Calcolo point-in-time: per ogni partita già conclusa il modello usa solo i dati disponibili fino a quel momento, includendo anche i risultati appena conclusi del turno.")
+
+    stagioni_disp = sorted(df_all["Stagione"].unique().tolist(), reverse=True)
+    st_corrente = calcola_stagione_nba_corrente()
+    default_st_idx = stagioni_disp.index(st_corrente) if st_corrente in stagioni_disp else 0
+
+    col_v1, col_v2 = st.columns([2, 1])
+    with col_v1:
+        st_scelta = st.selectbox("Seleziona stagione da verificare", stagioni_disp, index=default_st_idx)
+    with col_v2:
+        n_match_ver = st.slider("Ultime partite analizzate", min_value=20, max_value=150, value=80, step=10)
+
+    cols_bt = ["Stagione", "Data", "Data_dt", "Squadra_Casa", "Squadra_Trasferta", "Punti_Casa", "Punti_Trasferta", "Totale_Punti", "Diff_Punti"]
+    df_json_cache = df_all[cols_bt].to_json()
+    giocate_rec_json = pd.DataFrame(partite_giocate_recenti).to_json() if partite_giocate_recenti else None
+
+    with st.spinner("Calcolo verifica storica in corso..."):
+        df_ver, tot_t, presi_t, perc_t, brier_t, df_mercati = calcola_backtest_nba(
+            df_json_cache,
+            st_scelta,
+            lambda_decay,
+            max_match=n_match_ver,
+            partite_recenti_json=giocate_rec_json
+        )
+
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Tip Valutati", tot_t)
+    m2.metric("Tip Andati a Segno", presi_t)
+    m3.metric("Percentuale Successo", f"{perc_t:.1f}%")
+    m4.metric("Brier Score (più basso = meglio)", f"{brier_t:.3f}" if pd.notna(brier_t) else "-")
+
+    if not df_mercati.empty:
+        with st.expander("📊 Dettaglio Successo per Mercato", expanded=False):
+            st.dataframe(df_mercati, hide_index=True, use_container_width=True)
+
+    if not df_ver.empty:
+        st.dataframe(df_ver, hide_index=True, use_container_width=True)
+    else:
+        st.info("Nessun match valido trovato per la stagione selezionata.")
