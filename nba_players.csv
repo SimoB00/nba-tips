@@ -1,4 +1,1530 @@
 gameId,gameDate,gameType,personId,playerName,playerteamName,opponentteamName,home,win,numMinutes,points,reboundsTotal,assists,twoPointersMade,twoPointersAttempted,threePointersMade,threePointersAttempted,fieldGoalsMade,fieldGoalsAttempted,freeThrowsMade,freeThrowsAttempted,steals,blocks,turnovers
+22600380,2026-12-16,Regular Season,1629029.0,Luka Doncic,Lakers,Timberwolves,0,1,34.53333333333333,42,4,4,5,12,8,16,13,28,8,10,0,0,5
+22600380,2026-12-16,Regular Season,1630559.0,Austin Reaves,Lakers,Timberwolves,0,1,38.93333333333333,35,10,4,6,12,5,10,11,22,8,8,0,0,2
+22600380,2026-12-16,Regular Season,1630245.0,Ayo Dosunmu,Timberwolves,Lakers,1,0,42.43333333333333,28,10,3,11,15,1,4,12,19,3,4,2,1,2
+22600380,2026-12-16,Regular Season,1630163.0,LaMelo Ball,Timberwolves,Lakers,1,0,39.333333333333336,22,5,17,3,12,5,15,8,27,1,1,1,0,3
+22600380,2026-12-16,Regular Season,1626168.0,Trey Lyles,Timberwolves,Lakers,1,0,25.8,21,7,2,3,3,4,6,7,9,3,4,1,2,3
+22600380,2026-12-16,Regular Season,1630228.0,Jonathan Kuminga,Timberwolves,Lakers,1,0,34.083333333333336,18,5,2,3,5,3,6,6,11,3,6,0,0,3
+22600380,2026-12-16,Regular Season,1630183.0,Jaden McDaniels,Timberwolves,Lakers,1,0,39.3,15,5,4,6,10,1,4,7,14,0,0,1,2,2
+22600380,2026-12-16,Regular Season,1629656.0,Quentin Grimes,Lakers,Timberwolves,0,1,31.83333333333333,14,4,1,0,2,3,4,3,6,5,5,2,0,2
+22600380,2026-12-16,Regular Season,1631117.0,Walker Kessler,Lakers,Timberwolves,0,1,33.6,7,12,4,3,7,0,0,3,7,1,1,0,4,4
+22600380,2026-12-16,Regular Season,1631222.0,Jake LaRavia,Lakers,Timberwolves,0,1,27.883333333333333,6,4,4,3,4,0,2,3,6,0,0,1,0,1
+22600380,2026-12-16,Regular Season,1629012.0,Collin Sexton,Lakers,Timberwolves,0,1,11.133333333333333,6,1,1,3,4,0,3,3,7,0,0,0,0,1
+22600380,2026-12-16,Regular Season,1641740.0,Jaylen Clark,Timberwolves,Lakers,1,0,16.983333333333334,5,0,3,1,1,1,3,2,4,0,1,0,0,0
+22600380,2026-12-16,Regular Season,203497.0,Rudy Gobert,Timberwolves,Lakers,1,0,18.133333333333333,5,5,3,2,4,0,0,2,4,1,2,1,0,0
+22600380,2026-12-16,Regular Season,1642876.0,Adou Thiero,Lakers,Timberwolves,0,1,8.0,4,1,0,1,1,0,0,1,1,2,2,0,1,0
+22600380,2026-12-16,Regular Season,1630572.0,Sandro Mamukelashvili,Lakers,Timberwolves,0,1,16.75,4,0,3,2,5,0,2,2,7,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1630533.0,Ziaire Williams,Lakers,Timberwolves,0,1,12.5,3,3,0,0,0,1,1,1,1,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1641780.0,Johni Broome,Timberwolves,Lakers,1,0,5.483333333333333,2,3,0,1,1,0,1,1,2,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1642389.0,Zyon Pullin,Timberwolves,Lakers,1,0,18.45,2,2,2,1,3,0,0,1,3,0,0,1,1,0
+22600380,2026-12-16,Regular Season,1630538.0,Bones Hyland,Timberwolves,Lakers,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1626172.0,Kevon Looney,Lakers,Timberwolves,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1629680.0,Matisse Thybulle,Lakers,Timberwolves,0,1,24.83333333333333,0,4,2,0,0,0,2,0,2,0,0,2,0,0
+22600380,2026-12-16,Regular Season,1643721.0,Carson Cooper,Lakers,Timberwolves,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1629020.0,Jarred Vanderbilt,Lakers,Timberwolves,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1642262.0,Cody Williams,Timberwolves,Lakers,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1642912.0,Isaiah Evans,Timberwolves,Lakers,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600380,2026-12-16,Regular Season,1630702.0,Jaden Hardy,Lakers,Timberwolves,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600379,2026-12-16,Regular Season,201142.0,Kevin Durant,Rockets,Bucks,1,1,29.65,21,1,3,7,13,0,1,7,14,7,8,1,0,2
+22600379,2026-12-16,Regular Season,1643415.0,Brayden Burries,Bucks,Rockets,0,0,27.433333333333334,18,3,6,6,10,1,4,7,14,3,4,3,0,1
+22600379,2026-12-16,Regular Season,1631157.0,Ryan Rollins,Bucks,Rockets,0,0,22.75,16,3,5,5,7,1,3,6,10,3,3,1,1,5
+22600379,2026-12-16,Regular Season,1631106.0,Tari Eason,Rockets,Bucks,1,1,20.166666666666668,15,5,3,5,6,1,1,6,7,2,3,1,0,1
+22600379,2026-12-16,Regular Season,1629639.0,Tyler Herro,Bucks,Rockets,0,0,27.816666666666663,15,2,1,2,8,3,10,5,18,2,3,0,1,3
+22600379,2026-12-16,Regular Season,1630578.0,Alperen Sengun,Rockets,Bucks,1,1,25.716666666666665,15,6,5,6,7,0,2,6,9,3,6,3,1,2
+22600379,2026-12-16,Regular Season,1631095.0,Jabari Smith Jr.,Rockets,Bucks,1,1,24.23333333333333,14,10,2,6,10,0,1,6,11,2,2,0,1,0
+22600379,2026-12-16,Regular Season,1642263.0,Reed Sheppard,Rockets,Bucks,1,1,20.95,13,3,4,2,3,2,7,4,10,3,3,2,1,0
+22600379,2026-12-16,Regular Season,1629018.0,Gary Trent Jr.,Bucks,Rockets,0,0,11.583333333333334,12,0,2,1,2,3,5,4,7,1,1,0,0,1
+22600379,2026-12-16,Regular Season,1631172.0,Ousmane Dieng,Bucks,Rockets,0,0,27.35,12,5,4,2,5,2,5,4,10,2,2,1,1,2
+22600379,2026-12-16,Regular Season,1627832.0,Fred VanVleet,Rockets,Bucks,1,1,23.55,11,3,5,1,2,3,6,4,8,0,0,2,1,0
+22600379,2026-12-16,Regular Season,1643570.0,Bruce Thornton,Rockets,Bucks,1,1,8.666666666666666,10,0,0,2,2,1,2,3,4,3,4,0,1,1
+22600379,2026-12-16,Regular Season,1641708.0,Amen Thompson,Rockets,Bucks,1,1,20.65,10,4,5,3,4,1,3,4,7,1,4,1,0,1
+22600379,2026-12-16,Regular Season,1631260.0,AJ Green,Bucks,Rockets,0,0,16.383333333333333,8,5,1,0,1,2,4,2,5,2,2,1,0,0
+22600379,2026-12-16,Regular Season,1642504.0,Cormac Ryan,Bucks,Rockets,0,0,6.5,7,0,0,0,0,2,2,2,2,1,2,1,0,1
+22600379,2026-12-16,Regular Season,203935.0,Marcus Smart,Rockets,Bucks,1,1,18.666666666666668,7,1,5,0,1,2,4,2,5,1,2,1,2,1
+22600379,2026-12-16,Regular Season,1631250.0,Pete Nance,Bucks,Rockets,0,0,30.15,7,5,0,0,0,2,4,2,4,1,1,0,0,2
+22600379,2026-12-16,Regular Season,1642276.0,Kel'el Ware,Bucks,Rockets,0,0,27.5,7,9,3,3,8,0,5,3,13,1,1,1,1,1
+22600379,2026-12-16,Regular Season,1627747.0,Caris LeVert,Bucks,Rockets,0,0,21.25,5,3,1,0,3,0,2,0,5,5,6,2,1,1
+22600379,2026-12-16,Regular Season,1630579.0,Jericho Sims,Bucks,Rockets,0,0,21.28333333333333,4,7,3,1,4,0,0,1,4,2,2,1,0,0
+22600379,2026-12-16,Regular Season,203991.0,Clint Capela,Rockets,Bucks,1,1,13.7,4,6,0,2,5,0,0,2,5,0,0,0,0,1
+22600379,2026-12-16,Regular Season,203500.0,Steven Adams,Rockets,Bucks,1,1,8.616666666666667,2,5,1,1,1,0,0,1,1,0,0,0,1,2
+22600379,2026-12-16,Regular Season,203992.0,Bogdan Bogdanovic,Rockets,Bucks,1,1,10.433333333333334,0,0,0,0,0,0,1,0,1,0,0,1,0,2
+22600379,2026-12-16,Regular Season,1642384.0,Isaiah Crawford,Rockets,Bucks,1,1,9.0,0,1,0,0,2,0,0,0,2,0,0,0,0,0
+22600379,2026-12-16,Regular Season,1630256.0,Jae'Sean Tate,Rockets,Bucks,1,1,6.0,0,1,0,0,1,0,0,0,1,0,0,0,0,3
+22600378,2026-12-16,Regular Season,1628983.0,Shai Gilgeous-Alexander,Thunder,Kings,1,1,30.016666666666666,27,5,5,4,12,2,6,6,18,13,16,1,0,1
+22600378,2026-12-16,Regular Season,1643530.0,Aday Mara,Thunder,Kings,1,1,31.183333333333334,21,8,2,10,13,0,0,10,13,1,2,2,5,2
+22600378,2026-12-16,Regular Season,1642349.0,Ajay Mitchell,Thunder,Kings,1,1,26.0,16,3,5,6,10,1,3,7,13,1,2,0,0,3
+22600378,2026-12-16,Regular Season,1642272.0,Jared McCain,Thunder,Kings,1,1,29.33333333333333,16,1,1,4,4,2,5,6,9,2,2,1,0,2
+22600378,2026-12-16,Regular Season,1629631.0,De'Andre Hunter,Kings,Thunder,0,0,32.81666666666667,14,7,1,1,3,4,7,5,10,0,0,0,1,2
+22600378,2026-12-16,Regular Season,203897.0,Zach LaVine,Kings,Thunder,0,0,28.83333333333333,14,3,2,1,3,4,7,5,10,0,0,2,0,0
+22600378,2026-12-16,Regular Season,1628370.0,Malik Monk,Kings,Thunder,0,0,19.23333333333333,12,2,2,2,2,1,2,3,4,5,5,1,0,3
+22600378,2026-12-16,Regular Season,1627734.0,Domantas Sabonis,Kings,Thunder,0,0,21.016666666666666,12,10,2,4,9,0,0,4,9,4,4,0,0,3
+22600378,2026-12-16,Regular Season,1630173.0,Precious Achiuwa,Kings,Thunder,0,0,17.45,12,8,1,4,5,0,0,4,5,4,6,0,2,3
+22600378,2026-12-16,Regular Season,1642363.0,Nique Clifford,Thunder,Kings,1,1,22.966666666666665,11,7,1,4,7,1,3,5,10,0,0,1,0,0
+22600378,2026-12-16,Regular Season,1643411.0,Darius Acuff Jr.,Kings,Thunder,0,0,34.45,10,3,7,5,13,0,7,5,20,0,0,1,1,3
+22600378,2026-12-16,Regular Season,1642875.0,Maxime Raynaud,Kings,Thunder,0,0,22.7,10,9,0,5,8,0,0,5,8,0,0,0,0,4
+22600378,2026-12-16,Regular Season,1629216.0,Gabe Vincent,Kings,Thunder,0,0,15.683333333333334,8,0,2,2,5,1,3,3,8,1,2,0,0,1
+22600378,2026-12-16,Regular Season,1643567.0,Emanuel Sharp,Kings,Thunder,0,0,18.933333333333334,7,1,1,2,2,1,4,3,6,0,0,1,1,0
+22600378,2026-12-16,Regular Season,1642892.0,Bennett Stirtz,Thunder,Kings,1,1,24.433333333333334,6,3,4,0,0,2,5,2,5,0,0,0,0,1
+22600378,2026-12-16,Regular Season,1629026.0,Kenrich Williams,Thunder,Kings,1,1,28.5,6,3,3,2,3,0,7,2,10,2,4,1,0,0
+22600378,2026-12-16,Regular Season,1642260.0,Nikola Topic,Thunder,Kings,1,1,13.716666666666669,6,3,2,3,5,0,1,3,6,0,1,0,0,2
+22600378,2026-12-16,Regular Season,1627936.0,Alex Caruso,Thunder,Kings,1,1,7.583333333333333,4,3,1,2,3,0,2,2,5,0,0,1,0,0
+22600378,2026-12-16,Regular Season,1631342.0,Daeqwon Plowden,Kings,Thunder,0,0,6.916666666666667,3,0,1,0,0,1,3,1,3,0,0,2,0,0
+22600378,2026-12-16,Regular Season,1628392.0,Isaiah Hartenstein,Thunder,Kings,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1631119.0,Jaylin Williams,Thunder,Kings,1,1,20.933333333333334,0,8,2,0,0,0,3,0,3,0,0,1,1,1
+22600378,2026-12-16,Regular Season,1642964.0,Brooks Barnhizer,Thunder,Kings,1,1,2.6666666666666665,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1642928.0,Dylan Cardwell,Kings,Thunder,0,0,4.283333333333333,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1631099.0,Keegan Murray,Kings,Thunder,0,0,12.35,0,0,0,0,3,0,1,0,4,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1643717.0,Josh Dix,Thunder,Kings,1,1,2.6666666666666665,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1641778.0,Leaky Black,Kings,Thunder,0,0,2.6666666666666665,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+22600378,2026-12-16,Regular Season,1642284.0,Alex Karaban,Kings,Thunder,0,0,2.6666666666666665,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1629627.0,Zion Williamson,Pelicans,Knicks,1,0,36.36666666666667,28,5,2,9,14,0,2,9,16,10,12,0,1,4
+22600377,2026-12-16,Regular Season,1628973.0,Jalen Brunson,Knicks,Pelicans,0,1,39.11666666666667,25,1,12,7,12,1,4,8,16,8,9,0,0,4
+22600377,2026-12-16,Regular Season,1628384.0,OG Anunoby,Knicks,Pelicans,0,1,34.083333333333336,20,10,2,5,9,2,7,7,16,4,4,0,0,1
+22600377,2026-12-16,Regular Season,1628404.0,Josh Hart,Knicks,Pelicans,0,1,34.93333333333333,18,4,2,1,2,5,6,6,8,1,1,0,0,1
+22600377,2026-12-16,Regular Season,1630224.0,Jalen Green,Pelicans,Knicks,1,0,28.9,18,2,6,3,5,3,7,6,12,3,5,1,0,2
+22600377,2026-12-16,Regular Season,1629013.0,Landry Shamet,Knicks,Pelicans,0,1,29.416666666666668,17,3,1,1,1,4,9,5,10,3,4,1,1,0
+22600377,2026-12-16,Regular Season,1626157.0,Karl-Anthony Towns,Knicks,Pelicans,0,1,35.55,16,11,4,4,6,1,3,5,9,5,6,0,1,2
+22600377,2026-12-16,Regular Season,1630180.0,Saddiq Bey,Pelicans,Knicks,1,0,24.416666666666668,15,5,1,4,5,2,6,6,11,1,1,0,0,0
+22600377,2026-12-16,Regular Season,1629008.0,Michael Porter Jr.,Pelicans,Knicks,1,0,31.216666666666665,15,5,1,2,2,3,7,5,9,2,3,0,1,0
+22600377,2026-12-16,Regular Season,1642847.0,Jeremiah Fears,Pelicans,Knicks,1,0,29.066666666666663,12,5,5,3,7,1,3,4,10,3,4,1,0,2
+22600377,2026-12-16,Regular Season,1630529.0,Herbert Jones,Pelicans,Knicks,1,0,29.016666666666666,9,3,0,2,4,1,4,3,8,2,2,3,0,1
+22600377,2026-12-16,Regular Season,1642261.0,Dalton Knecht,Knicks,Pelicans,0,1,11.65,7,1,0,2,2,1,2,3,4,0,0,0,0,1
+22600377,2026-12-16,Regular Season,1630570.0,Trendon Watford,Pelicans,Knicks,1,0,15.283333333333331,6,3,1,0,0,2,4,2,4,0,0,1,0,1
+22600377,2026-12-16,Regular Season,1642852.0,Derik Queen,Pelicans,Knicks,1,0,18.23333333333333,6,5,1,2,7,0,0,2,7,2,2,1,2,1
+22600377,2026-12-16,Regular Season,1628969.0,Mikal Bridges,Knicks,Pelicans,0,1,31.8,5,1,3,1,4,1,9,2,13,0,0,1,0,2
+22600377,2026-12-16,Regular Season,1630164.0,James Wiseman,Knicks,Pelicans,0,1,11.7,4,6,0,2,3,0,0,2,3,0,4,1,1,3
+22600377,2026-12-16,Regular Season,1642274.0,Yves Missi,Pelicans,Knicks,1,0,20.383333333333333,4,1,0,1,2,0,0,1,2,2,2,1,1,0
+22600377,2026-12-16,Regular Season,1642278.0,Tyler Kolek,Knicks,Pelicans,0,1,8.883333333333333,2,0,3,1,1,0,1,1,2,0,0,0,0,1
+22600377,2026-12-16,Regular Season,201599.0,DeAndre Jordan,Pelicans,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1643589.0,Tyler Nickel,Knicks,Pelicans,0,1,1.45,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1630631.0,Jose Alvarado,Knicks,Pelicans,0,1,1.4166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1642359.0,Pacome Dadiet,Knicks,Pelicans,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,203083.0,Andre Drummond,Knicks,Pelicans,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1629611.0,Terance Mann,Pelicans,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600377,2026-12-16,Regular Season,1631121.0,Bryce McGowens,Pelicans,Knicks,1,0,7.133333333333334,0,1,2,0,0,0,1,0,1,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1628389.0,Bam Adebayo,Heat,Grizzlies,0,0,37.68333333333333,30,5,1,8,14,2,5,10,19,8,8,2,0,2
+22600376,2026-12-16,Regular Season,1642907.0,Cedric Coward,Grizzlies,Heat,1,1,33.38333333333333,27,10,4,10,13,2,9,12,22,1,2,0,0,3
+22600376,2026-12-16,Regular Season,1642285.0,Cam Spencer,Grizzlies,Heat,1,1,31.633333333333333,20,4,11,2,5,3,10,5,15,7,8,3,0,2
+22600376,2026-12-16,Regular Season,1630558.0,Davion Mitchell,Heat,Grizzlies,0,0,36.583333333333336,16,6,10,6,9,1,5,7,14,1,1,1,1,3
+22600376,2026-12-16,Regular Season,1643553.0,Ryan Conwell,Heat,Grizzlies,0,0,27.08333333333333,14,0,1,1,3,4,9,5,12,0,0,2,0,2
+22600376,2026-12-16,Regular Season,203507.0,Giannis Antetokounmpo,Heat,Grizzlies,0,0,34.45,12,20,3,6,11,0,0,6,11,0,4,1,2,1
+22600376,2026-12-16,Regular Season,1630191.0,Isaiah Stewart,Grizzlies,Heat,1,1,19.716666666666665,11,5,0,2,5,2,3,4,8,1,1,1,2,3
+22600376,2026-12-16,Regular Season,202691.0,Klay Thompson,Heat,Grizzlies,0,0,22.0,11,2,2,1,2,3,9,4,11,0,0,0,0,0
+22600376,2026-12-16,Regular Season,203924.0,Jerami Grant,Grizzlies,Heat,1,1,21.066666666666663,11,0,3,3,6,1,4,4,10,2,3,0,0,1
+22600376,2026-12-16,Regular Season,1642377.0,Jaylen Wells,Grizzlies,Heat,1,1,24.2,11,5,2,2,6,2,9,4,15,1,1,1,0,0
+22600376,2026-12-16,Regular Season,1642914.0,Javon Small,Grizzlies,Heat,1,1,16.816666666666666,11,1,6,1,4,3,3,4,7,0,0,0,0,3
+22600376,2026-12-16,Regular Season,1641796.0,Pelle Larsson,Heat,Grizzlies,0,0,30.28333333333333,8,4,5,0,3,2,6,2,9,2,2,0,0,4
+22600376,2026-12-16,Regular Season,1631200.0,Kris Murray,Grizzlies,Heat,1,1,31.1,7,6,2,2,2,1,2,3,4,0,0,1,0,1
+22600376,2026-12-16,Regular Season,1631107.0,Nikola Jovic,Heat,Grizzlies,0,0,9.416666666666666,6,0,1,0,0,2,2,2,2,0,0,0,0,2
+22600376,2026-12-16,Regular Season,1626171.0,Bobby Portis Jr.,Heat,Grizzlies,0,0,15.983333333333333,6,4,1,0,0,2,5,2,5,0,0,1,1,0
+22600376,2026-12-16,Regular Season,1641744.0,Zach Edey,Grizzlies,Heat,1,1,25.55,6,6,0,2,5,0,0,2,5,2,2,0,1,0
+22600376,2026-12-16,Regular Season,1642942.0,Jahmai Mashack,Grizzlies,Heat,1,1,12.216666666666669,4,2,1,2,2,0,0,2,2,0,1,1,1,0
+22600376,2026-12-16,Regular Season,203952.0,Andrew Wiggins,Heat,Grizzlies,0,0,16.183333333333334,3,2,0,0,3,1,4,1,7,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1630590.0,Scotty Pippen Jr.,Grizzlies,Heat,1,1,11.85,3,4,2,0,1,1,2,1,3,0,0,2,0,3
+22600376,2026-12-16,Regular Season,1641707.0,Taylor Hendricks,Grizzlies,Heat,1,1,12.466666666666669,2,2,0,1,2,0,1,1,3,0,0,0,1,0
+22600376,2026-12-16,Regular Season,1630208.0,Nick Richards,Heat,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1641765.0,Olivier-Maxence Prosper,Grizzlies,Heat,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1642066.0,Myron Gardner,Heat,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1631323.0,Simone Fontecchio,Heat,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1630696.0,Dru Smith,Heat,Grizzlies,0,0,10.333333333333334,0,1,4,0,0,0,0,0,0,0,0,0,0,2
+22600376,2026-12-16,Regular Season,203501.0,Tim Hardaway Jr.,Heat,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600376,2026-12-16,Regular Season,1643621.0,Tre Donaldson,Heat,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600375,2026-12-16,Regular Season,1641824.0,Matas Buzelis,Bulls,Jazz,1,1,27.65,19,3,4,3,5,3,7,6,12,4,4,0,2,1
+22600375,2026-12-16,Regular Season,1641718.0,Keyonte George,Jazz,Bulls,0,0,27.616666666666667,17,2,2,1,5,4,7,5,12,3,3,0,0,5
+22600375,2026-12-16,Regular Season,1627741.0,Buddy Hield,Bulls,Jazz,1,1,16.0,16,5,3,2,4,4,5,6,9,0,0,0,0,0
+22600375,2026-12-16,Regular Season,1630171.0,Isaac Okoro,Bulls,Jazz,1,1,26.35,15,2,1,4,4,2,3,6,7,1,2,4,0,2
+22600375,2026-12-16,Regular Season,1642846.0,Ace Bailey,Jazz,Bulls,0,0,29.616666666666667,14,1,1,5,7,1,5,6,12,1,3,1,0,1
+22600375,2026-12-16,Regular Season,1626181.0,Norman Powell,Bulls,Jazz,1,1,25.2,14,2,2,3,7,2,5,5,12,2,2,0,1,0
+22600375,2026-12-16,Regular Season,1641729.0,Brice Sensabaugh,Jazz,Bulls,0,0,24.933333333333334,13,13,0,4,9,1,4,5,13,2,2,0,0,0
+22600375,2026-12-16,Regular Season,1630200.0,Tre Jones,Bulls,Jazz,1,1,16.75,13,0,11,6,8,0,0,6,8,1,1,1,0,4
+22600375,2026-12-16,Regular Season,1630188.0,Jalen Smith,Bulls,Jazz,1,1,23.716666666666665,12,8,4,2,3,2,7,4,10,2,2,1,1,2
+22600375,2026-12-16,Regular Season,1628991.0,Jaren Jackson Jr.,Jazz,Bulls,0,0,15.883333333333333,12,1,1,4,11,1,2,5,13,1,1,4,3,2
+22600375,2026-12-16,Regular Season,1628374.0,Lauri Markkanen,Jazz,Bulls,0,0,26.05,11,6,2,0,3,3,9,3,12,2,5,0,0,2
+22600375,2026-12-16,Regular Season,1630172.0,Patrick Williams,Bulls,Jazz,1,1,21.3,11,3,0,2,3,2,3,4,6,1,1,2,1,1
+22600375,2026-12-16,Regular Season,1630581.0,Josh Giddey,Bulls,Jazz,1,1,26.116666666666667,9,10,6,3,4,1,2,4,6,0,0,1,0,2
+22600375,2026-12-16,Regular Season,1630560.0,Cam Thomas,Jazz,Bulls,0,0,16.25,7,2,7,3,5,0,2,3,7,1,2,0,0,0
+22600375,2026-12-16,Regular Season,1631159.0,Leonard Miller,Bulls,Jazz,1,1,7.233333333333333,7,3,0,2,2,0,2,2,4,3,4,0,0,1
+22600375,2026-12-16,Regular Season,1629651.0,Nic Claxton,Bulls,Jazz,1,1,18.266666666666666,6,5,1,3,4,0,0,3,4,0,0,0,1,1
+22600375,2026-12-16,Regular Season,203994.0,Jusuf Nurkic,Jazz,Bulls,0,0,21.566666666666663,6,5,2,3,5,0,0,3,5,0,1,2,0,4
+22600375,2026-12-16,Regular Season,1642268.0,Isaiah Collier,Jazz,Bulls,0,0,16.316666666666666,5,1,4,2,3,0,0,2,3,1,2,0,0,1
+22600375,2026-12-16,Regular Season,1629006.0,Josh Okogie,Jazz,Bulls,0,0,11.45,5,2,0,1,1,1,1,2,2,0,1,0,0,0
+22600375,2026-12-16,Regular Season,1642855.0,Noa Essengue,Bulls,Jazz,1,1,7.683333333333334,3,1,0,1,2,0,1,1,3,1,3,0,0,0
+22600375,2026-12-16,Regular Season,1629004.0,Svi Mykhailiuk,Jazz,Bulls,0,0,21.33333333333333,3,1,2,0,1,1,4,1,5,0,0,0,0,0
+22600375,2026-12-16,Regular Season,1641809.0,Drew Peterson,Bulls,Jazz,1,1,5.033333333333333,2,2,0,1,2,0,0,1,2,0,0,0,0,0
+22600375,2026-12-16,Regular Season,1643517.0,Dailyn Swain,Bulls,Jazz,1,1,12.683333333333334,2,3,5,1,4,0,2,1,6,0,0,0,1,0
+22600375,2026-12-16,Regular Season,1628380.0,Zach Collins,Bulls,Jazz,1,1,6.016666666666667,2,5,0,1,2,0,1,1,3,0,0,0,0,0
+22600375,2026-12-16,Regular Season,1629637.0,Jaxson Hayes,Jazz,Bulls,0,0,15.733333333333333,2,2,1,1,4,0,0,1,4,0,0,0,0,2
+22600375,2026-12-16,Regular Season,1642271.0,Kyle Filipowski,Jazz,Bulls,0,0,7.233333333333333,1,0,0,0,0,0,1,0,1,1,2,0,0,0
+22600375,2026-12-16,Regular Season,1628964.0,Mo Bamba,Jazz,Bulls,0,0,6.016666666666667,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22600374,2026-12-16,Regular Season,1641705.0,Victor Wembanyama,Spurs,Raptors,0,1,26.933333333333334,26,16,3,8,13,2,7,10,20,4,4,0,8,2
+22600374,2026-12-16,Regular Season,1627751.0,Jakob Poeltl,Raptors,Spurs,1,0,30.466666666666665,24,4,1,11,16,0,0,11,16,2,5,1,1,2
+22600374,2026-12-16,Regular Season,1642264.0,Stephon Castle,Spurs,Raptors,0,1,27.716666666666665,21,2,8,8,10,0,3,8,13,5,6,1,1,2
+22600374,2026-12-16,Regular Season,1642844.0,Dylan Harper,Spurs,Raptors,0,1,31.633333333333333,17,4,7,7,14,1,4,8,18,0,0,1,0,3
+22600374,2026-12-16,Regular Season,1629628.0,RJ Barrett,Raptors,Spurs,1,0,32.516666666666666,17,4,2,3,7,2,3,5,10,5,7,0,0,4
+22600374,2026-12-16,Regular Season,1630567.0,Scottie Barnes,Raptors,Spurs,1,0,27.1,15,4,3,5,11,0,0,5,11,5,6,0,1,2
+22600374,2026-12-16,Regular Season,1630170.0,Devin Vassell,Spurs,Raptors,0,1,26.83333333333333,13,2,3,2,4,2,4,4,8,3,3,2,0,1
+22600374,2026-12-16,Regular Season,1642266.0,Ja'Kobe Walter,Raptors,Spurs,1,0,31.716666666666665,12,2,4,0,2,3,8,3,10,3,3,1,1,2
+22600374,2026-12-16,Regular Season,1642868.0,Carter Bryant,Spurs,Raptors,0,1,28.183333333333334,10,2,0,1,1,2,5,3,6,2,2,2,0,2
+22600374,2026-12-16,Regular Season,1630193.0,Immanuel Quickley,Raptors,Spurs,1,0,27.633333333333333,9,5,6,3,9,1,3,4,12,0,0,0,0,1
+22600374,2026-12-16,Regular Season,1643542.0,Tarris Reed Jr.,Spurs,Raptors,0,1,19.866666666666667,6,8,0,3,6,0,0,3,6,0,0,0,1,4
+22600374,2026-12-16,Regular Season,1630577.0,Julian Champagnie,Spurs,Raptors,0,1,31.33333333333333,6,7,2,0,2,2,7,2,9,0,0,1,1,0
+22600374,2026-12-16,Regular Season,1641869.0,Malachi Smith,Raptors,Spurs,1,0,12.916666666666666,6,1,0,1,2,1,1,2,3,1,2,3,0,0
+22600374,2026-12-16,Regular Season,1643512.0,Allen Graves,Raptors,Spurs,1,0,32.06666666666667,4,7,0,2,7,0,1,2,8,0,0,0,0,0
+22600374,2026-12-16,Regular Season,1629162.0,Jordan McLaughlin,Spurs,Raptors,0,1,17.416666666666668,4,6,2,2,4,0,0,2,4,0,0,1,0,0
+22600374,2026-12-16,Regular Season,1643551.0,Ja'Kobi Gillespie,Spurs,Raptors,0,1,11.333333333333334,3,0,0,0,0,1,3,1,3,0,0,1,0,1
+22600374,2026-12-16,Regular Season,1642347.0,Jamal Shead,Raptors,Spurs,1,0,20.25,3,3,8,0,2,0,1,0,3,3,4,1,0,1
+22600374,2026-12-16,Regular Season,1642918.0,Alijah Martin,Raptors,Spurs,1,0,15.75,3,4,0,1,3,0,3,1,6,1,2,0,0,1
+22600374,2026-12-16,Regular Season,1642419.0,Jamison Battle,Raptors,Spurs,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600374,2026-12-16,Regular Season,1642357.0,David Jones Garcia,Spurs,Raptors,0,1,2.3166666666666664,0,1,0,0,0,0,1,0,1,0,0,0,0,0
+22600374,2026-12-16,Regular Season,1643576.0,Maliq Brown,Spurs,Raptors,0,1,2.3166666666666664,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600374,2026-12-16,Regular Season,203084.0,Harrison Barnes,Spurs,Raptors,0,1,14.116666666666667,0,0,0,0,0,0,3,0,3,0,0,0,0,0
+22600374,2026-12-16,Regular Season,1642927.0,Nate Bittle,Raptors,Spurs,1,0,7.266666666666667,0,3,1,0,0,0,2,0,2,0,0,1,0,0
+22600374,2026-12-16,Regular Season,203937.0,Kyle Anderson,Raptors,Spurs,1,0,2.3166666666666664,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1642843.0,Cooper Flagg,Mavericks,Nets,0,1,41.11666666666667,35,7,13,7,12,1,4,8,16,18,20,4,1,3
+22600373,2026-12-16,Regular Season,203944.0,Julius Randle,Nets,Mavericks,1,0,35.43333333333333,28,5,3,7,10,2,4,9,14,8,8,2,0,3
+22600373,2026-12-16,Regular Season,1630230.0,Naji Marshall,Mavericks,Nets,0,1,29.08333333333333,24,0,1,4,5,3,6,7,11,7,8,3,0,2
+22600373,2026-12-16,Regular Season,1643414.0,Mikel Brown Jr.,Nets,Mavericks,1,0,31.25,21,2,1,2,8,5,8,7,16,2,2,1,0,2
+22600373,2026-12-16,Regular Season,1630530.0,Trey Murphy III,Nets,Mavericks,1,0,33.166666666666664,19,5,3,2,3,4,11,6,14,3,3,0,1,4
+22600373,2026-12-16,Regular Season,1642856.0,Egor Demin,Nets,Mavericks,1,0,20.98333333333333,16,0,2,1,2,4,11,5,13,2,2,1,0,3
+22600373,2026-12-16,Regular Season,1642258.0,Zaccharie Risacher,Mavericks,Nets,0,1,26.45,13,3,1,4,4,1,2,5,6,2,3,1,0,0
+22600373,2026-12-16,Regular Season,1643516.0,Morez Johnson Jr.,Mavericks,Nets,0,1,30.166666666666668,12,9,1,6,10,0,2,6,12,0,0,2,2,1
+22600373,2026-12-16,Regular Season,1628997.0,Caleb Martin,Mavericks,Nets,0,1,35.81666666666667,11,4,2,2,3,2,4,4,7,1,2,1,0,1
+22600373,2026-12-16,Regular Season,1642874.0,Danny Wolf,Nets,Mavericks,1,0,31.916666666666668,10,4,2,2,3,2,3,4,6,0,0,0,0,3
+22600373,2026-12-16,Regular Season,1630583.0,Santi Aldama,Mavericks,Nets,0,1,15.066666666666666,10,1,0,3,3,1,1,4,4,1,1,0,1,0
+22600373,2026-12-16,Regular Season,1629655.0,Daniel Gafford,Mavericks,Nets,0,1,29.53333333333333,9,7,3,3,5,0,1,3,6,3,6,0,2,1
+22600373,2026-12-16,Regular Season,1630549.0,Day'Ron Sharpe,Nets,Mavericks,1,0,34.266666666666666,9,11,6,3,6,0,1,3,7,3,3,1,1,0
+22600373,2026-12-16,Regular Season,1629673.0,Jordan Poole,Nets,Mavericks,1,0,16.016666666666666,8,2,0,1,2,2,5,3,7,0,0,0,0,2
+22600373,2026-12-16,Regular Season,202681.0,Kyrie Irving,Mavericks,Nets,0,1,20.366666666666667,5,2,4,1,3,1,6,2,9,0,0,0,0,1
+22600373,2026-12-16,Regular Season,1642383.0,Walter Clayton Jr.,Mavericks,Nets,0,1,8.5,5,0,2,0,1,1,2,1,3,2,2,0,0,0
+22600373,2026-12-16,Regular Season,1641730.0,Noah Clowney,Nets,Mavericks,1,0,18.7,3,3,0,0,2,1,3,1,5,0,0,0,1,0
+22600373,2026-12-16,Regular Season,1631165.0,Keon Ellis,Nets,Mavericks,1,0,4.266666666666667,2,0,0,1,1,0,2,1,3,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1641761.0,Grant Nelson,Nets,Mavericks,1,0,13.733333333333333,2,6,4,1,2,0,0,1,2,0,0,1,1,1
+22600373,2026-12-16,Regular Season,1643052.0,Chaney Johnson,Nets,Mavericks,1,0,0.2666666666666666,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1643548.0,Tyler Bilodeau,Nets,Mavericks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1631108.0,Max Christie,Mavericks,Nets,0,1,3.9,0,1,0,0,0,0,1,0,1,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1630619.0,Moussa Cisse,Mavericks,Nets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1631169.0,Josh Minott,Nets,Mavericks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600373,2026-12-16,Regular Season,1631204.0,Marcus Sasser,Mavericks,Nets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600372,2026-12-16,Regular Season,201935.0,James Harden,Cavaliers,Magic,0,1,32.833333333333336,26,4,7,4,7,4,8,8,15,6,6,3,0,3
+22600372,2026-12-16,Regular Season,1630596.0,Evan Mobley,Cavaliers,Magic,0,1,35.266666666666666,24,12,2,7,13,3,4,10,17,1,2,0,1,0
+22600372,2026-12-16,Regular Season,1630217.0,Desmond Bane,Magic,Cavaliers,1,0,31.1,22,3,3,0,1,7,11,7,12,1,2,0,0,2
+22600372,2026-12-16,Regular Season,1628378.0,Donovan Mitchell,Cavaliers,Magic,0,1,33.61666666666667,18,3,7,3,8,3,7,6,15,3,4,1,0,1
+22600372,2026-12-16,Regular Season,1629645.0,Kevin Porter Jr.,Magic,Cavaliers,1,0,21.15,15,4,6,4,5,2,3,6,8,1,1,0,0,3
+22600372,2026-12-16,Regular Season,1628386.0,Jarrett Allen,Cavaliers,Magic,0,1,28.266666666666666,14,7,3,5,9,0,0,5,9,4,6,0,1,0
+22600372,2026-12-16,Regular Season,202696.0,Nikola Vucevic,Magic,Cavaliers,1,0,12.283333333333331,13,6,2,4,5,1,3,5,8,2,2,0,0,0
+22600372,2026-12-16,Regular Season,1630241.0,Sam Merrill,Cavaliers,Magic,0,1,29.78333333333333,12,3,2,0,0,4,7,4,7,0,0,2,1,0
+22600372,2026-12-16,Regular Season,1628976.0,Wendell Carter Jr.,Magic,Cavaliers,1,0,21.28333333333333,11,8,0,1,2,3,4,4,6,0,0,0,0,0
+22600372,2026-12-16,Regular Season,1630591.0,Jalen Suggs,Magic,Cavaliers,1,0,25.566666666666663,11,3,7,1,8,1,4,2,12,6,6,1,0,5
+22600372,2026-12-16,Regular Season,1641854.0,Craig Porter Jr.,Cavaliers,Magic,0,1,16.883333333333333,11,3,3,3,3,1,1,4,4,2,2,2,1,1
+22600372,2026-12-16,Regular Season,1629048.0,Goga Bitadze,Magic,Cavaliers,1,0,32.016666666666666,9,9,0,4,10,0,0,4,10,1,2,0,1,0
+22600372,2026-12-16,Regular Season,1628975.0,Jevon Carter,Magic,Cavaliers,1,0,19.366666666666667,9,0,3,1,1,2,5,3,6,1,2,3,0,2
+22600372,2026-12-16,Regular Season,1643509.0,Meleek Thomas,Cavaliers,Magic,0,1,18.33333333333333,8,2,0,1,1,2,4,3,5,0,0,0,0,3
+22600372,2026-12-16,Regular Season,1641710.0,Anthony Black,Magic,Cavaliers,1,0,30.666666666666668,7,3,1,1,5,0,2,1,7,5,7,2,1,0
+22600372,2026-12-16,Regular Season,1631212.0,Peyton Watson,Cavaliers,Magic,0,1,18.3,7,4,1,1,5,1,3,2,8,2,2,2,0,1
+22600372,2026-12-16,Regular Season,1641783.0,Tristan da Silva,Magic,Cavaliers,1,0,25.0,7,1,0,2,2,1,9,3,11,0,0,0,0,1
+22600372,2026-12-16,Regular Season,1628418.0,Thomas Bryant,Cavaliers,Magic,0,1,15.116666666666667,5,2,2,0,0,1,2,1,2,2,2,0,0,1
+22600372,2026-12-16,Regular Season,1642859.0,Jase Richardson,Magic,Cavaliers,1,0,8.4,4,2,2,2,2,0,0,2,2,0,0,1,0,1
+22600372,2026-12-16,Regular Season,1626209.0,Mario Hezonja,Cavaliers,Magic,0,1,2.9,3,0,0,1,2,0,1,1,3,1,1,0,0,0
+22600372,2026-12-16,Regular Season,1630658.0,Colin Castleton,Magic,Cavaliers,1,0,2.9,3,1,0,1,1,0,0,1,1,1,1,0,0,0
+22600372,2026-12-16,Regular Season,1641807.0,Norchad Omier,Cavaliers,Magic,0,1,2.9,2,0,1,1,1,0,0,1,1,0,0,0,0,2
+22600372,2026-12-16,Regular Season,1631288.0,Jamal Cain,Magic,Cavaliers,1,0,6.583333333333333,1,0,0,0,1,0,0,0,1,1,2,0,0,0
+22600372,2026-12-16,Regular Season,1642281.0,Jaylon Tyson,Cavaliers,Magic,0,1,2.9,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600372,2026-12-16,Regular Season,1631457.0,Alex Morales,Magic,Cavaliers,1,0,3.6833333333333336,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+22600372,2026-12-16,Regular Season,1642878.0,Tyrese Proctor,Cavaliers,Magic,0,1,2.9,0,2,0,0,1,0,0,0,1,0,0,0,0,0
+22600371,2026-12-16,Regular Season,1626162.0,Kelly Oubre Jr.,Pacers,Warriors,1,1,30.25,33,2,1,4,6,8,12,12,18,1,1,0,0,0
+22600371,2026-12-16,Regular Season,1641764.0,Brandin Podziemski,Warriors,Pacers,0,0,30.766666666666666,26,4,4,5,6,2,5,7,11,10,11,3,0,3
+22600371,2026-12-16,Regular Season,1630611.0,Gui Santos,Warriors,Pacers,0,0,24.58333333333333,16,2,2,4,5,2,7,6,12,2,2,0,0,0
+22600371,2026-12-16,Regular Season,1642865.0,Yaxel Lendeborg,Warriors,Pacers,0,0,28.95,15,5,4,5,12,1,4,6,16,2,4,0,0,5
+22600371,2026-12-16,Regular Season,1630167.0,Obi Toppin,Pacers,Warriors,1,1,23.95,15,4,2,3,3,3,4,6,7,0,0,1,1,1
+22600371,2026-12-16,Regular Season,1627783.0,Pascal Siakam,Pacers,Warriors,1,1,23.4,14,2,2,4,6,1,3,5,9,3,4,0,1,0
+22600371,2026-12-16,Regular Season,1630169.0,Tyrese Haliburton,Pacers,Warriors,1,1,18.866666666666667,13,2,7,3,6,2,4,5,10,1,2,0,1,3
+22600371,2026-12-16,Regular Season,1630174.0,Aaron Nesmith,Pacers,Warriors,1,1,22.78333333333333,13,1,2,2,2,3,5,5,7,0,0,0,0,4
+22600371,2026-12-16,Regular Season,1630314.0,Brandon Williams,Warriors,Pacers,0,0,16.766666666666666,11,3,1,2,3,1,3,3,6,4,4,1,0,1
+22600371,2026-12-16,Regular Season,1643018.0,LJ Cryer,Warriors,Pacers,0,0,14.783333333333331,10,4,0,1,2,2,4,3,6,2,2,0,0,1
+22600371,2026-12-16,Regular Season,204456.0,T.J. McConnell,Pacers,Warriors,1,1,15.95,8,3,7,4,7,0,0,4,7,0,0,1,0,2
+22600371,2026-12-16,Regular Season,1629614.0,Andrew Nembhard,Pacers,Warriors,1,1,29.2,8,2,6,4,4,0,1,4,5,0,0,1,0,2
+22600371,2026-12-16,Regular Season,1627826.0,Ivica Zubac,Pacers,Warriors,1,1,24.08333333333333,7,8,2,3,5,0,0,3,5,1,2,1,0,3
+22600371,2026-12-16,Regular Season,1642502.0,Malevy Leons,Warriors,Pacers,0,0,7.4,6,0,1,1,2,1,1,2,3,1,2,2,1,0
+22600371,2026-12-16,Regular Season,1641716.0,Jarace Walker,Pacers,Warriors,1,1,10.466666666666669,6,2,2,2,2,0,1,2,3,2,2,0,0,1
+22600371,2026-12-16,Regular Season,1642954.0,Will Richard,Warriors,Pacers,0,0,21.366666666666667,6,3,0,2,2,0,2,2,4,2,2,2,1,0
+22600371,2026-12-16,Regular Season,201143.0,Al Horford,Warriors,Pacers,0,0,15.466666666666669,5,0,1,1,1,1,3,2,4,0,0,1,0,1
+22600371,2026-12-16,Regular Season,1641771.0,Jalen Slawson,Pacers,Warriors,1,1,21.15,5,7,4,1,2,1,1,2,3,0,0,2,1,2
+22600371,2026-12-16,Regular Season,1630643.0,Jay Huff,Pacers,Warriors,1,1,9.883333333333333,5,3,0,1,2,0,1,1,3,3,3,0,0,1
+22600371,2026-12-16,Regular Season,1627780.0,Gary Payton II,Warriors,Pacers,0,0,17.216666666666665,4,4,1,2,3,0,2,2,5,0,0,0,0,1
+22600371,2026-12-16,Regular Season,1629646.0,Charles Bassey,Warriors,Pacers,0,0,18.516666666666666,4,6,2,2,7,0,0,2,7,0,0,0,0,0
+22600371,2026-12-16,Regular Season,1626204.0,Larry Nance Jr.,Pacers,Warriors,1,1,10.016666666666667,2,1,1,0,1,0,1,0,2,2,2,0,0,0
+22600371,2026-12-16,Regular Season,1627777.0,Georges Niang,Warriors,Pacers,0,0,13.7,2,3,0,1,2,0,4,1,6,0,0,0,0,1
+22600371,2026-12-16,Regular Season,1643633.0,Graham Ike,Warriors,Pacers,0,0,5.6,1,1,2,0,0,0,1,0,1,1,2,0,0,1
+22600371,2026-12-16,Regular Season,203110.0,Draymond Green,Warriors,Pacers,0,0,24.883333333333333,0,2,5,0,0,0,4,0,4,0,0,1,0,2
+22600371,2026-12-16,Regular Season,201939.0,Stephen Curry,Warriors,Pacers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600371,2026-12-16,Regular Season,1629001.0,De'Anthony Melton,Warriors,Pacers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1626164.0,Devin Booker,Suns,Pistons,0,1,35.9,40,4,4,11,22,2,7,13,29,12,13,2,0,2
+22600370,2026-12-16,Regular Season,1628415.0,Dillon Brooks,Suns,Pistons,0,1,33.43333333333333,28,3,1,7,13,2,8,9,21,8,8,1,0,1
+22600370,2026-12-16,Regular Season,1629130.0,Duncan Robinson,Pistons,Suns,1,0,29.766666666666666,17,3,4,1,2,3,8,4,10,6,8,0,0,1
+22600370,2026-12-16,Regular Season,1642863.0,Khaman Maluach,Suns,Pistons,0,1,20.966666666666665,15,7,0,6,6,0,0,6,6,3,4,0,0,0
+22600370,2026-12-16,Regular Season,1628381.0,John Collins,Pistons,Suns,1,0,30.216666666666665,15,5,2,2,4,3,5,5,9,2,2,0,1,3
+22600370,2026-12-16,Regular Season,1642404.0,Chaz Lanier,Pistons,Suns,1,0,22.916666666666668,14,1,3,1,1,4,6,5,7,0,0,1,0,0
+22600370,2026-12-16,Regular Season,1642450.0,Daniss Jenkins,Pistons,Suns,1,0,31.05,14,5,5,3,4,2,9,5,13,2,2,0,1,2
+22600370,2026-12-16,Regular Season,1641709.0,Ausar Thompson,Pistons,Suns,1,0,27.83333333333333,12,11,5,5,8,0,0,5,8,2,4,2,0,2
+22600370,2026-12-16,Regular Season,1628970.0,Miles Bridges,Suns,Pistons,0,1,25.35,12,5,3,1,5,3,5,4,10,1,2,0,0,1
+22600370,2026-12-16,Regular Season,1631105.0,Jalen Duren,Pistons,Suns,1,0,17.383333333333333,11,6,3,1,6,2,2,3,8,3,4,0,1,2
+22600370,2026-12-16,Regular Season,1641842.0,Ronald Holland II,Pistons,Suns,1,0,21.45,11,3,2,3,9,1,1,4,10,2,2,2,0,2
+22600370,2026-12-16,Regular Season,1628989.0,Kevin Huerter,Pistons,Suns,1,0,22.45,10,3,3,3,4,1,5,4,9,1,1,2,0,3
+22600370,2026-12-16,Regular Season,1627749.0,Dejounte Murray,Suns,Pistons,0,1,25.03333333333333,7,4,1,2,7,1,2,3,9,0,0,1,0,2
+22600370,2026-12-16,Regular Season,1631123.0,Jamaree Bouyea,Suns,Pistons,0,1,22.933333333333334,6,5,4,3,5,0,0,3,5,0,0,1,2,2
+22600370,2026-12-16,Regular Season,1630692.0,Jordan Goodwin,Suns,Pistons,0,1,30.1,6,8,7,0,1,2,2,2,3,0,0,1,0,1
+22600370,2026-12-16,Regular Season,1643536.0,Ebuka Okorie,Pistons,Suns,1,0,19.433333333333334,4,0,2,2,6,0,1,2,7,0,0,1,0,2
+22600370,2026-12-16,Regular Season,1642345.0,Oso Ighodaro,Suns,Pistons,0,1,25.23333333333333,4,4,5,2,2,0,0,2,2,0,0,4,1,2
+22600370,2026-12-16,Regular Season,1642346.0,Ryan Dunn,Suns,Pistons,0,1,16.183333333333334,2,4,2,1,1,0,0,1,1,0,0,1,0,0
+22600370,2026-12-16,Regular Season,1641989.0,Elijah Harkless,Pistons,Suns,1,0,1.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1642449.0,Tolu Smith,Pistons,Suns,1,0,15.883333333333333,0,6,1,0,4,0,0,0,4,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1642853.0,Rasheer Fleming,Suns,Pistons,0,1,1.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1630311.0,Pat Spencer,Suns,Pistons,0,1,1.6166666666666667,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1641871.0,Duop Reath,Suns,Pistons,0,1,1.6166666666666667,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22600370,2026-12-16,Regular Season,1642403.0,Isaac Jones,Pistons,Suns,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1641706.0,Brandon Miller,Hornets,Clippers,1,1,31.716666666666665,23,13,6,6,13,1,9,7,22,8,9,0,1,0
+22600369,2026-12-16,Regular Season,1629632.0,Coby White,Hornets,Clippers,1,1,27.95,21,5,2,5,8,3,5,8,13,2,2,0,0,3
+22600369,2026-12-16,Regular Season,1643413.0,Keaton Wagler,Clippers,Hornets,0,0,25.8,14,3,2,4,9,1,4,5,13,3,6,1,0,0
+22600369,2026-12-16,Regular Season,1643515.0,Christian Anderson,Hornets,Clippers,1,1,18.633333333333333,14,2,1,1,1,4,7,5,8,0,0,0,0,1
+22600369,2026-12-16,Regular Season,1627742.0,Brandon Ingram,Clippers,Hornets,0,0,25.98333333333333,12,4,1,3,7,1,2,4,9,3,4,0,0,4
+22600369,2026-12-16,Regular Season,1629636.0,Darius Garland,Clippers,Hornets,0,0,23.066666666666663,10,1,6,1,5,2,4,3,9,2,3,3,0,2
+22600369,2026-12-16,Regular Season,1631217.0,Moussa Diabate,Hornets,Clippers,1,1,25.08333333333333,10,10,0,5,9,0,0,5,9,0,0,0,0,1
+22600369,2026-12-16,Regular Season,1641711.0,Gradey Dick,Clippers,Hornets,0,0,9.35,9,2,0,2,3,1,1,3,4,2,2,1,0,0
+22600369,2026-12-16,Regular Season,1642275.0,Tidjane Salaun,Hornets,Clippers,1,1,14.45,9,5,0,0,0,3,4,3,4,0,0,0,1,2
+22600369,2026-12-16,Regular Season,1642920.0,Kobe Sanders,Clippers,Hornets,0,0,24.1,9,3,2,0,3,3,5,3,8,0,0,0,0,1
+22600369,2026-12-16,Regular Season,1627884.0,Derrick Jones Jr.,Clippers,Hornets,0,0,20.05,8,3,0,3,3,0,2,3,5,2,2,0,1,0
+22600369,2026-12-16,Regular Season,201572.0,Brook Lopez,Clippers,Hornets,0,0,22.08333333333333,7,3,0,2,4,1,8,3,12,0,0,0,2,1
+22600369,2026-12-16,Regular Season,1628960.0,Grayson Allen,Hornets,Clippers,1,1,27.73333333333333,7,3,5,1,4,1,3,2,7,2,2,2,0,2
+22600369,2026-12-16,Regular Season,1629675.0,Naz Reid,Hornets,Clippers,1,1,32.15,7,6,3,2,6,1,4,3,10,0,0,1,1,5
+22600369,2026-12-16,Regular Season,1641750.0,Ryan Kalkbrenner,Hornets,Clippers,1,1,21.0,7,10,0,3,4,0,0,3,4,1,2,0,1,0
+22600369,2026-12-16,Regular Season,1629684.0,Grant Williams,Hornets,Clippers,1,1,19.916666666666668,6,2,1,0,1,2,3,2,4,0,0,1,1,1
+22600369,2026-12-16,Regular Season,1629060.0,Rui Hachimura,Clippers,Hornets,0,0,18.966666666666665,6,6,0,0,3,2,4,2,7,0,0,0,0,1
+22600369,2026-12-16,Regular Season,203471.0,Dennis Schroder,Hornets,Clippers,1,1,18.416666666666668,5,2,2,1,2,0,1,1,3,3,4,0,0,0
+22600369,2026-12-16,Regular Season,1642394.0,Baba Miller,Clippers,Hornets,0,0,15.783333333333331,4,2,1,2,2,0,2,2,4,0,0,1,3,1
+22600369,2026-12-16,Regular Season,1630543.0,Isaiah Jackson,Clippers,Hornets,0,0,16.533333333333335,4,7,3,1,4,0,1,1,5,2,4,2,0,1
+22600369,2026-12-16,Regular Season,1629622.0,Max Strus,Clippers,Hornets,0,0,19.683333333333334,3,3,0,0,2,1,3,1,5,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1643568.0,Nick Martinelli,Clippers,Hornets,0,0,2.95,0,1,0,0,2,0,0,0,2,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1627739.0,Kris Dunn,Clippers,Hornets,0,0,15.65,0,2,3,0,1,0,2,0,3,0,0,1,0,0
+22600369,2026-12-16,Regular Season,1629618.0,Jalen Pickett,Clippers,Hornets,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1626220.0,Royce O'Neale,Hornets,Clippers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1642883.0,Sion James,Hornets,Clippers,1,1,2.95,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22600369,2026-12-16,Regular Season,1642353.0,Cam Christie,Clippers,Hornets,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1628369.0,Jayson Tatum,Celtics,Wizards,1,1,40.06666666666667,36,7,6,8,14,4,13,12,27,8,10,2,0,6
+22600368,2026-12-16,Regular Season,203076.0,Anthony Davis,Wizards,Celtics,0,0,38.11666666666667,31,19,3,11,23,1,3,12,26,6,7,1,1,2
+22600368,2026-12-16,Regular Season,1643407.0,AJ Dybantsa,Wizards,Celtics,0,0,31.8,19,5,4,6,14,1,2,7,16,4,5,0,0,2
+22600368,2026-12-16,Regular Season,1629674.0,Neemias Queta,Celtics,Wizards,1,1,28.416666666666668,18,11,6,6,11,0,1,6,12,6,8,2,4,1
+22600368,2026-12-16,Regular Season,1629027.0,Trae Young,Wizards,Celtics,0,0,35.95,17,2,12,5,8,0,4,5,12,7,9,1,0,6
+22600368,2026-12-16,Regular Season,1642860.0,Will Riley,Wizards,Celtics,0,0,28.23333333333333,15,1,0,6,10,1,2,7,12,0,0,2,0,0
+22600368,2026-12-16,Regular Season,1631248.0,Baylor Scheierman,Celtics,Wizards,1,1,29.816666666666663,14,7,2,2,3,2,5,4,8,4,4,1,0,3
+22600368,2026-12-16,Regular Season,1630573.0,Sam Hauser,Celtics,Wizards,1,1,34.11666666666667,13,4,1,2,4,3,8,5,12,0,0,0,0,2
+22600368,2026-12-16,Regular Season,1641775.0,Jordan Walsh,Celtics,Wizards,1,1,25.05,12,4,0,2,2,2,3,4,5,2,2,0,0,3
+22600368,2026-12-16,Regular Season,201144.0,Mike Conley,Celtics,Wizards,1,1,28.216666666666665,12,4,8,3,5,0,2,3,7,6,6,2,0,3
+22600368,2026-12-16,Regular Season,1642273.0,Kyshawn George,Wizards,Celtics,0,0,29.466666666666665,9,2,1,4,7,0,4,4,11,1,2,4,0,2
+22600368,2026-12-16,Regular Season,1642267.0,Bub Carrington,Wizards,Celtics,0,0,13.533333333333331,9,4,1,0,0,3,3,3,3,0,0,0,0,2
+22600368,2026-12-16,Regular Season,1629011.0,Mitchell Robinson,Celtics,Wizards,1,1,19.566666666666663,9,5,2,1,1,0,0,1,1,7,10,1,4,1
+22600368,2026-12-16,Regular Season,1641731.0,Bilal Coulibaly,Wizards,Celtics,0,0,24.4,6,3,1,3,3,0,4,3,7,0,0,3,0,1
+22600368,2026-12-16,Regular Season,1642259.0,Alex Sarr,Wizards,Celtics,0,0,18.216666666666665,5,8,1,2,7,0,2,2,9,1,1,0,1,1
+22600368,2026-12-16,Regular Season,1631199.0,Ron Harper Jr.,Celtics,Wizards,1,1,17.266666666666666,5,1,2,1,1,1,3,2,4,0,0,2,0,0
+22600368,2026-12-16,Regular Season,203114.0,Khris Middleton,Wizards,Celtics,0,0,13.45,3,0,1,0,1,1,1,1,2,0,0,1,0,0
+22600368,2026-12-16,Regular Season,1630264.0,Anthony Gill,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1643590.0,Felix Okpara,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1630544.0,Tre Mann,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1642269.0,Devin Carter,Celtics,Wizards,1,1,6.333333333333333,0,2,0,0,1,0,1,0,2,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1642864.0,Hugo Gonzalez,Celtics,Wizards,1,1,11.166666666666666,0,2,0,0,0,0,1,0,1,0,0,1,0,2
+22600368,2026-12-16,Regular Season,1642848.0,Tre Johnson,Wizards,Celtics,0,0,6.4,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+22600368,2026-12-16,Regular Season,1630202.0,Payton Pritchard,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1629028.0,Deandre Ayton,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1643416.0,Chris Cenac Jr.,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1642578.0,John Ukomadu,Wizards,Celtics,0,0,0.4333333333333333,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+22600368,2026-12-16,Regular Season,202331.0,Paul George,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600368,2026-12-16,Regular Season,1630568.0,Luka Garza,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,203999.0,Nikola Jokic,Nuggets,Trail Blazers,0,1,34.06666666666667,30,5,6,8,17,1,3,9,20,11,16,1,0,2
+22600367,2026-12-15,Regular Season,1630166.0,Deni Avdija,Trail Blazers,Nuggets,1,0,37.25,25,3,6,4,7,1,4,5,11,14,19,1,2,5
+22600367,2026-12-15,Regular Season,1629630.0,Ja Morant,Trail Blazers,Nuggets,1,0,34.266666666666666,21,7,4,8,13,1,5,9,18,2,2,2,0,4
+22600367,2026-12-15,Regular Season,1627750.0,Jamal Murray,Nuggets,Trail Blazers,0,1,33.166666666666664,20,2,2,3,6,2,5,5,11,8,8,1,1,3
+22600367,2026-12-15,Regular Season,201942.0,DeMar DeRozan,Nuggets,Trail Blazers,0,1,21.716666666666665,17,4,1,4,7,1,1,5,8,6,6,1,0,3
+22600367,2026-12-15,Regular Season,1641739.0,Toumani Camara,Trail Blazers,Nuggets,1,0,35.166666666666664,13,4,2,1,4,3,10,4,14,2,2,0,0,2
+22600367,2026-12-15,Regular Season,1642270.0,Donovan Clingan,Trail Blazers,Nuggets,1,0,26.95,13,8,3,6,6,0,1,6,7,1,1,0,0,0
+22600367,2026-12-15,Regular Season,1630703.0,Scoot Henderson,Trail Blazers,Nuggets,1,0,29.23333333333333,11,4,2,1,4,2,7,3,11,3,4,2,0,3
+22600367,2026-12-15,Regular Season,1643257.0,Jayson Kent,Trail Blazers,Nuggets,1,0,25.7,10,5,1,2,2,2,7,4,9,0,0,1,0,1
+22600367,2026-12-15,Regular Season,1631124.0,Julian Strawther,Nuggets,Trail Blazers,0,1,16.266666666666666,10,1,4,5,6,0,2,5,8,0,0,2,0,3
+22600367,2026-12-15,Regular Season,1628963.0,Marvin Bagley III,Nuggets,Trail Blazers,0,1,13.9,10,1,2,2,2,2,2,4,4,0,0,1,1,0
+22600367,2026-12-15,Regular Season,1631128.0,Christian Braun,Nuggets,Trail Blazers,0,1,31.766666666666666,9,7,1,2,2,1,4,3,6,2,4,2,0,3
+22600367,2026-12-15,Regular Season,1631321.0,Sidy Cissoko,Trail Blazers,Nuggets,1,0,24.03333333333333,9,5,0,0,1,1,3,1,4,6,6,2,0,1
+22600367,2026-12-15,Regular Season,1629661.0,Cameron Johnson,Nuggets,Trail Blazers,0,1,26.28333333333333,9,3,2,2,2,1,3,3,5,2,2,2,0,0
+22600367,2026-12-15,Regular Season,203932.0,Aaron Gordon,Nuggets,Trail Blazers,0,1,27.35,8,8,2,2,5,0,1,2,6,4,4,2,0,0
+22600367,2026-12-15,Regular Season,1642948.0,Ryan Nembhard,Nuggets,Trail Blazers,0,1,14.833333333333334,5,2,3,1,3,1,2,2,5,0,0,1,0,1
+22600367,2026-12-15,Regular Season,1642959.0,Chris Youngblood,Trail Blazers,Nuggets,1,0,1.4833333333333334,3,0,1,0,0,1,1,1,1,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1642382.0,Branden Carlson,Trail Blazers,Nuggets,1,0,7.533333333333333,3,1,1,0,1,1,2,1,3,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1642910.0,John Tonje,Trail Blazers,Nuggets,1,0,1.4833333333333334,3,1,0,0,0,1,1,1,1,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1642350.0,Trevon Brazile,Nuggets,Trail Blazers,0,1,20.65,2,5,0,0,1,0,1,0,2,2,2,1,0,1
+22600367,2026-12-15,Regular Season,1630695.0,Micah Potter,Trail Blazers,Nuggets,1,0,1.4833333333333334,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1643813.0,Alpha Diallo,Nuggets,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,201950.0,Jrue Holiday,Trail Blazers,Nuggets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1629057.0,Robert Williams III,Trail Blazers,Nuggets,1,0,15.416666666666666,0,7,0,0,4,0,0,0,4,0,0,0,0,2
+22600367,2026-12-15,Regular Season,203081.0,Damian Lillard,Trail Blazers,Nuggets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1630192.0,Zeke Nnaji,Nuggets,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600367,2026-12-15,Regular Season,1626145.0,Tyus Jones,Nuggets,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1641705.0,Victor Wembanyama,Spurs,Cavaliers,0,1,30.98333333333333,39,12,1,12,22,2,5,14,27,9,10,2,0,1
+22600366,2026-12-15,Regular Season,201935.0,James Harden,Cavaliers,Spurs,1,0,35.88333333333333,24,5,9,2,4,3,8,5,12,11,12,0,0,2
+22600366,2026-12-15,Regular Season,1642264.0,Stephon Castle,Spurs,Cavaliers,0,1,35.81666666666667,23,6,14,5,11,3,7,8,18,4,8,2,0,5
+22600366,2026-12-15,Regular Season,1628378.0,Donovan Mitchell,Cavaliers,Spurs,1,0,36.41666666666666,23,6,7,6,13,2,7,8,20,5,6,4,0,4
+22600366,2026-12-15,Regular Season,1630170.0,Devin Vassell,Spurs,Cavaliers,0,1,36.1,16,2,0,4,6,2,5,6,11,2,4,0,1,0
+22600366,2026-12-15,Regular Season,1628386.0,Jarrett Allen,Cavaliers,Spurs,1,0,31.916666666666668,15,12,2,7,10,0,0,7,10,1,3,0,1,2
+22600366,2026-12-15,Regular Season,1643509.0,Meleek Thomas,Cavaliers,Spurs,1,0,16.65,13,2,1,3,5,2,4,5,9,1,1,0,0,0
+22600366,2026-12-15,Regular Season,1630241.0,Sam Merrill,Cavaliers,Spurs,1,0,30.366666666666667,12,2,2,0,1,4,6,4,7,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1630596.0,Evan Mobley,Cavaliers,Spurs,1,0,35.266666666666666,12,8,4,1,2,2,2,3,4,4,6,0,1,3
+22600366,2026-12-15,Regular Season,202699.0,Tobias Harris,Spurs,Cavaliers,0,1,21.58333333333333,11,6,2,3,6,1,3,4,9,2,2,2,0,1
+22600366,2026-12-15,Regular Season,1631212.0,Peyton Watson,Cavaliers,Spurs,1,0,21.0,10,2,0,3,5,0,3,3,8,4,4,0,1,3
+22600366,2026-12-15,Regular Season,1643542.0,Tarris Reed Jr.,Spurs,Cavaliers,0,1,18.15,8,4,0,3,4,0,0,3,4,2,2,1,1,0
+22600366,2026-12-15,Regular Season,1630577.0,Julian Champagnie,Spurs,Cavaliers,0,1,32.1,6,4,2,0,1,1,5,1,6,3,3,0,0,0
+22600366,2026-12-15,Regular Season,1642868.0,Carter Bryant,Spurs,Cavaliers,0,1,26.28333333333333,5,3,3,1,2,1,4,2,6,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1629162.0,Jordan McLaughlin,Spurs,Cavaliers,0,1,15.366666666666667,5,1,4,1,2,1,1,2,3,0,0,3,0,1
+22600366,2026-12-15,Regular Season,1641807.0,Norchad Omier,Cavaliers,Spurs,1,0,14.833333333333334,4,5,0,1,3,0,0,1,3,2,2,0,0,1
+22600366,2026-12-15,Regular Season,203084.0,Harrison Barnes,Spurs,Cavaliers,0,1,13.083333333333334,4,2,1,0,2,1,2,1,4,1,2,0,0,0
+22600366,2026-12-15,Regular Season,1643551.0,Ja'Kobi Gillespie,Spurs,Cavaliers,0,1,10.533333333333331,0,1,2,0,1,0,1,0,2,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1626209.0,Mario Hezonja,Cavaliers,Spurs,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1643576.0,Maliq Brown,Spurs,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1642281.0,Jaylon Tyson,Cavaliers,Spurs,1,0,12.5,0,0,0,0,1,0,2,0,3,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1642878.0,Tyrese Proctor,Cavaliers,Spurs,1,0,5.166666666666667,0,1,0,0,1,0,0,0,1,0,0,0,1,1
+22600366,2026-12-15,Regular Season,1642357.0,David Jones Garcia,Spurs,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1628418.0,Thomas Bryant,Cavaliers,Spurs,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600366,2026-12-15,Regular Season,1641854.0,Craig Porter Jr.,Cavaliers,Spurs,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1630559.0,Austin Reaves,Lakers,Pelicans,1,1,36.333333333333336,31,3,10,10,15,1,9,11,24,8,10,0,0,4
+22600365,2026-12-14,Regular Season,1629627.0,Zion Williamson,Pelicans,Lakers,0,0,33.75,24,5,3,6,11,2,3,8,14,6,10,0,2,1
+22600365,2026-12-14,Regular Season,1630224.0,Jalen Green,Pelicans,Lakers,0,0,29.85,21,6,4,8,13,0,4,8,17,5,5,0,1,1
+22600365,2026-12-14,Regular Season,1629656.0,Quentin Grimes,Lakers,Pelicans,1,1,40.18333333333333,19,8,5,1,3,5,9,6,12,2,2,2,0,5
+22600365,2026-12-14,Regular Season,1631222.0,Jake LaRavia,Lakers,Pelicans,1,1,29.45,15,8,3,4,6,2,5,6,11,1,2,0,1,1
+22600365,2026-12-14,Regular Season,1642847.0,Jeremiah Fears,Pelicans,Lakers,0,0,29.65,14,1,5,3,6,2,3,5,9,2,2,0,1,4
+22600365,2026-12-14,Regular Season,1642852.0,Derik Queen,Pelicans,Lakers,0,0,24.066666666666663,14,7,3,7,12,0,2,7,14,0,0,1,1,2
+22600365,2026-12-14,Regular Season,1629008.0,Michael Porter Jr.,Pelicans,Lakers,0,0,33.3,13,2,1,2,5,3,10,5,15,0,0,1,1,2
+22600365,2026-12-14,Regular Season,1631117.0,Walker Kessler,Lakers,Pelicans,1,1,34.38333333333333,10,10,2,5,6,0,0,5,6,0,2,2,6,0
+22600365,2026-12-14,Regular Season,1629680.0,Matisse Thybulle,Lakers,Pelicans,1,1,26.73333333333333,9,2,0,3,3,1,5,4,8,0,0,4,0,0
+22600365,2026-12-14,Regular Season,1630572.0,Sandro Mamukelashvili,Lakers,Pelicans,1,1,22.1,9,3,1,4,6,0,3,4,9,1,1,0,1,1
+22600365,2026-12-14,Regular Season,1629012.0,Collin Sexton,Lakers,Pelicans,1,1,18.28333333333333,9,1,4,0,0,3,5,3,5,0,0,1,0,5
+22600365,2026-12-14,Regular Season,1642274.0,Yves Missi,Pelicans,Lakers,0,0,16.583333333333332,6,8,1,3,5,0,0,3,5,0,0,0,0,3
+22600365,2026-12-14,Regular Season,1630180.0,Saddiq Bey,Pelicans,Lakers,0,0,22.666666666666668,5,3,1,1,3,1,3,2,6,0,0,1,0,1
+22600365,2026-12-14,Regular Season,1630533.0,Ziaire Williams,Lakers,Pelicans,1,1,17.483333333333334,4,3,3,2,4,0,2,2,6,0,0,2,0,1
+22600365,2026-12-14,Regular Season,1630570.0,Trendon Watford,Pelicans,Lakers,0,0,15.6,4,4,2,1,2,0,0,1,2,2,2,0,0,1
+22600365,2026-12-14,Regular Season,1642876.0,Adou Thiero,Lakers,Pelicans,1,1,11.233333333333333,3,1,1,1,1,0,0,1,1,1,2,1,1,0
+22600365,2026-12-14,Regular Season,1629020.0,Jarred Vanderbilt,Lakers,Pelicans,1,1,3.8166666666666655,2,3,0,1,2,0,0,1,2,0,0,1,0,1
+22600365,2026-12-14,Regular Season,1631121.0,Bryce McGowens,Pelicans,Lakers,0,0,16.7,2,1,0,0,0,0,0,0,0,2,2,0,0,0
+22600365,2026-12-14,Regular Season,1643418.0,Cameron Carr,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1643738.0,Malik Dia,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1630702.0,Jaden Hardy,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1631097.0,Bennedict Mathurin,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1643555.0,Jaron Pierre Jr.,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1642355.0,Bronny James,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1643721.0,Carson Cooper,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1631255.0,Karlo Matkovic,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1643024.0,Chris Manon,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1641751.0,Arthur Kaluma,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,201599.0,DeAndre Jordan,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1629611.0,Terance Mann,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1630529.0,Herbert Jones,Pelicans,Lakers,0,0,17.833333333333332,0,1,1,0,3,0,2,0,5,0,0,3,0,2
+22600365,2026-12-14,Regular Season,1642882.0,Julian Reese,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1626172.0,Kevon Looney,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1629029.0,Luka Doncic,Lakers,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600365,2026-12-14,Regular Season,1642358.0,AJ Johnson,Pelicans,Lakers,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600364,2026-12-14,Regular Season,1630163.0,LaMelo Ball,Timberwolves,Jazz,0,1,29.98333333333333,29,4,7,3,6,7,12,10,18,2,2,0,0,1
+22600364,2026-12-14,Regular Season,1641718.0,Keyonte George,Jazz,Timberwolves,1,0,38.11666666666667,25,2,8,7,12,3,8,10,20,2,2,0,0,1
+22600364,2026-12-14,Regular Season,1630183.0,Jaden McDaniels,Timberwolves,Jazz,0,1,38.68333333333333,21,13,7,6,8,2,5,8,13,3,4,0,0,4
+22600364,2026-12-14,Regular Season,1630538.0,Bones Hyland,Timberwolves,Jazz,0,1,25.05,20,8,5,3,6,4,10,7,16,2,3,2,0,2
+22600364,2026-12-14,Regular Season,1628374.0,Lauri Markkanen,Jazz,Timberwolves,1,0,34.983333333333334,19,5,0,3,5,4,9,7,14,1,1,2,0,1
+22600364,2026-12-14,Regular Season,1630245.0,Ayo Dosunmu,Timberwolves,Jazz,0,1,36.35,18,4,2,5,11,2,6,7,17,2,2,1,0,0
+22600364,2026-12-14,Regular Season,1642846.0,Ace Bailey,Jazz,Timberwolves,1,0,33.36666666666667,17,3,2,3,4,3,4,6,8,2,2,1,0,0
+22600364,2026-12-14,Regular Season,1629637.0,Jaxson Hayes,Jazz,Timberwolves,1,0,21.05,16,3,2,6,8,0,0,6,8,4,4,1,3,1
+22600364,2026-12-14,Regular Season,1628991.0,Jaren Jackson Jr.,Jazz,Timberwolves,1,0,16.5,13,4,2,5,11,1,2,6,13,0,0,1,0,2
+22600364,2026-12-14,Regular Season,1626168.0,Trey Lyles,Timberwolves,Jazz,0,1,18.116666666666667,11,4,0,2,4,2,4,4,8,1,2,0,1,3
+22600364,2026-12-14,Regular Season,1630560.0,Cam Thomas,Jazz,Timberwolves,1,0,12.35,10,2,2,1,2,2,4,3,6,2,2,1,0,1
+22600364,2026-12-14,Regular Season,203497.0,Rudy Gobert,Timberwolves,Jazz,0,1,36.36666666666667,9,12,2,3,4,0,0,3,4,3,6,0,3,1
+22600364,2026-12-14,Regular Season,1630228.0,Jonathan Kuminga,Timberwolves,Jazz,0,1,29.166666666666668,7,3,1,2,6,1,7,3,13,0,2,1,1,4
+22600364,2026-12-14,Regular Season,1629004.0,Svi Mykhailiuk,Jazz,Timberwolves,1,0,25.133333333333333,6,1,2,1,2,0,3,1,5,4,4,2,1,0
+22600364,2026-12-14,Regular Season,1641729.0,Brice Sensabaugh,Jazz,Timberwolves,1,0,21.516666666666666,6,6,0,1,4,1,3,2,7,1,2,1,0,2
+22600364,2026-12-14,Regular Season,1642389.0,Zyon Pullin,Timberwolves,Jazz,0,1,14.65,4,1,3,1,2,0,0,1,2,2,2,1,0,0
+22600364,2026-12-14,Regular Season,203994.0,Jusuf Nurkic,Jazz,Timberwolves,1,0,20.9,2,9,6,1,3,0,2,1,5,0,0,2,3,4
+22600364,2026-12-14,Regular Season,1643408.0,Darryn Peterson,Jazz,Timberwolves,1,0,10.45,1,1,2,0,0,0,1,0,1,1,2,1,1,2
+22600364,2026-12-14,Regular Season,1641780.0,Johni Broome,Timberwolves,Jazz,0,1,4.033333333333333,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+22600364,2026-12-14,Regular Season,1642912.0,Isaiah Evans,Timberwolves,Jazz,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600364,2026-12-14,Regular Season,1642271.0,Kyle Filipowski,Jazz,Timberwolves,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600364,2026-12-14,Regular Season,1628964.0,Mo Bamba,Jazz,Timberwolves,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600364,2026-12-14,Regular Season,1642866.0,Joan Beringer,Timberwolves,Jazz,0,1,7.6,0,3,0,0,0,0,0,0,0,0,0,1,0,2
+22600364,2026-12-14,Regular Season,1642268.0,Isaiah Collier,Jazz,Timberwolves,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600364,2026-12-14,Regular Season,1629006.0,Josh Okogie,Jazz,Timberwolves,1,0,5.633333333333333,0,1,2,0,0,0,1,0,1,0,0,0,0,1
+22600364,2026-12-14,Regular Season,1642262.0,Cody Williams,Timberwolves,Jazz,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600363,2026-12-14,Regular Season,1626164.0,Devin Booker,Suns,Hawks,1,1,33.06666666666667,33,1,2,8,11,4,10,12,21,5,6,0,0,0
+22600363,2026-12-14,Regular Season,1631221.0,Collin Gillespie,Suns,Hawks,1,1,31.716666666666665,25,4,4,1,2,7,11,8,13,2,2,2,0,1
+22600363,2026-12-14,Regular Season,1628970.0,Miles Bridges,Suns,Hawks,1,1,32.9,19,8,2,5,8,2,5,7,13,3,5,1,0,3
+22600363,2026-12-14,Regular Season,1630598.0,Aaron Wiggins,Hawks,Suns,0,0,28.2,18,1,2,2,6,4,8,6,14,2,2,1,0,4
+22600363,2026-12-14,Regular Season,1630168.0,Onyeka Okongwu,Hawks,Suns,0,0,28.05,18,5,2,3,5,4,8,7,13,0,1,1,2,0
+22600363,2026-12-14,Regular Season,1643412.0,Kingston Flemings,Hawks,Suns,0,0,33.68333333333333,18,2,6,8,10,0,2,8,12,2,2,0,0,2
+22600363,2026-12-14,Regular Season,1628415.0,Dillon Brooks,Suns,Hawks,1,1,30.7,16,2,4,5,11,1,5,6,16,3,4,0,0,1
+22600363,2026-12-14,Regular Season,1629638.0,Nickeil Alexander-Walker,Hawks,Suns,0,0,31.416666666666668,15,1,3,2,4,3,9,5,13,2,2,2,1,2
+22600363,2026-12-14,Regular Season,1642863.0,Khaman Maluach,Suns,Hawks,1,1,24.366666666666667,12,10,3,4,6,0,0,4,6,4,4,0,0,2
+22600363,2026-12-14,Regular Season,1627749.0,Dejounte Murray,Suns,Hawks,1,1,17.633333333333333,11,2,1,4,5,1,4,5,9,0,2,0,0,4
+22600363,2026-12-14,Regular Season,1630700.0,Dyson Daniels,Hawks,Suns,0,0,30.4,7,15,11,2,5,0,0,2,5,3,4,1,1,2
+22600363,2026-12-14,Regular Season,1630557.0,Corey Kispert,Hawks,Suns,0,0,18.95,7,2,1,1,3,1,5,2,8,2,2,0,0,2
+22600363,2026-12-14,Regular Season,1629111.0,Jock Landale,Hawks,Suns,0,0,11.2,7,3,0,1,3,1,2,2,5,2,2,0,1,0
+22600363,2026-12-14,Regular Season,1643544.0,Zuby Ejiofor,Hawks,Suns,0,0,19.466666666666665,7,4,0,2,3,0,2,2,5,3,3,0,0,2
+22600363,2026-12-14,Regular Season,1629652.0,Luguentz Dort,Hawks,Suns,0,0,28.53333333333333,5,3,1,0,3,1,5,1,8,2,2,1,1,1
+22600363,2026-12-14,Regular Season,1642345.0,Oso Ighodaro,Suns,Hawks,1,1,20.65,4,7,2,2,5,0,0,2,5,0,0,1,3,0
+22600363,2026-12-14,Regular Season,1642346.0,Ryan Dunn,Suns,Hawks,1,1,23.7,4,3,0,2,3,0,0,2,3,0,0,1,0,0
+22600363,2026-12-14,Regular Season,1642484.0,RayJ Dennis,Hawks,Suns,0,0,3.65,4,1,0,2,2,0,0,2,2,0,0,0,0,0
+22600363,2026-12-14,Regular Season,1627827.0,Dorian Finney-Smith,Hawks,Suns,0,0,3.65,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+22600363,2026-12-14,Regular Season,1642853.0,Rasheer Fleming,Suns,Hawks,1,1,2.8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600363,2026-12-14,Regular Season,1631123.0,Jamaree Bouyea,Suns,Hawks,1,1,2.8,0,1,2,0,0,0,0,0,0,0,0,0,0,0
+22600363,2026-12-14,Regular Season,1631166.0,Drew Timme,Suns,Hawks,1,1,2.8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600363,2026-12-14,Regular Season,1630692.0,Jordan Goodwin,Suns,Hawks,1,1,16.866666666666667,0,3,3,0,1,0,3,0,4,0,0,2,2,0
+22600363,2026-12-14,Regular Season,1630592.0,Jalen Wilson,Hawks,Suns,0,0,2.8,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1628969.0,Mikal Bridges,Knicks,Rockets,0,1,41.05,30,3,3,6,10,6,10,12,20,0,0,0,0,2
+22600362,2026-12-14,Regular Season,201142.0,Kevin Durant,Rockets,Knicks,1,0,37.13333333333333,27,9,3,7,23,2,6,9,29,7,7,0,1,1
+22600362,2026-12-14,Regular Season,1641708.0,Amen Thompson,Rockets,Knicks,1,0,41.86666666666667,26,17,6,8,10,2,5,10,15,4,5,0,1,3
+22600362,2026-12-14,Regular Season,1629013.0,Landry Shamet,Knicks,Rockets,0,1,33.916666666666664,19,5,2,1,2,5,11,6,13,2,2,2,0,1
+22600362,2026-12-14,Regular Season,1628973.0,Jalen Brunson,Knicks,Rockets,0,1,35.53333333333333,17,3,3,5,13,1,4,6,17,4,5,0,2,2
+22600362,2026-12-14,Regular Season,1628384.0,OG Anunoby,Knicks,Rockets,0,1,30.916666666666668,17,5,3,2,2,4,10,6,12,1,2,1,0,0
+22600362,2026-12-14,Regular Season,1631095.0,Jabari Smith Jr.,Rockets,Knicks,1,0,38.15,17,8,4,4,5,1,11,5,16,6,6,0,0,0
+22600362,2026-12-14,Regular Season,1626157.0,Karl-Anthony Towns,Knicks,Rockets,0,1,27.83333333333333,17,13,2,6,7,0,1,6,8,5,6,0,0,1
+22600362,2026-12-14,Regular Season,1631106.0,Tari Eason,Rockets,Knicks,1,0,36.5,16,7,3,5,8,2,7,7,15,0,0,2,3,1
+22600362,2026-12-14,Regular Season,203935.0,Marcus Smart,Rockets,Knicks,1,0,33.11666666666667,9,5,4,0,4,1,8,1,12,6,8,0,0,5
+22600362,2026-12-14,Regular Season,203992.0,Bogdan Bogdanovic,Rockets,Knicks,1,0,9.8,6,0,0,0,0,2,4,2,4,0,0,0,0,0
+22600362,2026-12-14,Regular Season,203500.0,Steven Adams,Rockets,Knicks,1,0,18.466666666666665,6,13,2,2,2,0,0,2,2,2,2,1,0,1
+22600362,2026-12-14,Regular Season,1630164.0,James Wiseman,Knicks,Rockets,0,1,16.733333333333334,6,6,2,2,5,0,0,2,5,2,2,0,0,1
+22600362,2026-12-14,Regular Season,1628404.0,Josh Hart,Knicks,Rockets,0,1,27.366666666666667,4,7,9,2,3,0,5,2,8,0,0,1,0,1
+22600362,2026-12-14,Regular Season,1642278.0,Tyler Kolek,Knicks,Rockets,0,1,12.466666666666669,3,2,4,1,2,0,2,1,4,1,1,1,0,0
+22600362,2026-12-14,Regular Season,203991.0,Clint Capela,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1643570.0,Bruce Thornton,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1642261.0,Dalton Knecht,Knicks,Rockets,0,1,3.5166666666666666,0,0,1,0,1,0,1,0,2,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1642263.0,Reed Sheppard,Rockets,Knicks,1,0,19.2,0,1,0,0,1,0,4,0,5,0,0,0,0,0
+22600362,2026-12-14,Regular Season,203083.0,Andre Drummond,Knicks,Rockets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1630578.0,Alperen Sengun,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1630631.0,Jose Alvarado,Knicks,Rockets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1627832.0,Fred VanVleet,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1642359.0,Pacome Dadiet,Knicks,Rockets,0,1,2.25,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1642384.0,Isaiah Crawford,Rockets,Knicks,1,0,5.766666666666667,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1642885.0,Mohamed Diawara,Knicks,Rockets,0,1,8.416666666666666,0,2,0,0,0,0,3,0,3,0,0,0,0,1
+22600362,2026-12-14,Regular Season,1631131.0,Oscar Tshiebwe,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600362,2026-12-14,Regular Season,1630256.0,Jae'Sean Tate,Rockets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600361,2026-12-14,Regular Season,1642907.0,Cedric Coward,Grizzlies,Warriors,1,1,35.8,44,6,6,12,16,4,10,16,26,8,10,2,0,1
+22600361,2026-12-14,Regular Season,201939.0,Stephen Curry,Warriors,Grizzlies,0,0,32.55,40,4,3,5,9,8,14,13,23,6,6,0,1,0
+22600361,2026-12-14,Regular Season,1630314.0,Brandon Williams,Warriors,Grizzlies,0,0,15.45,22,1,0,5,6,3,7,8,13,3,3,0,1,1
+22600361,2026-12-14,Regular Season,1629001.0,De'Anthony Melton,Warriors,Grizzlies,0,0,24.6,19,2,2,1,1,5,8,6,9,2,2,1,2,1
+22600361,2026-12-14,Regular Season,203924.0,Jerami Grant,Grizzlies,Warriors,1,1,25.433333333333334,18,3,2,1,2,4,7,5,9,4,5,0,0,1
+22600361,2026-12-14,Regular Season,1630191.0,Isaiah Stewart,Grizzlies,Warriors,1,1,20.1,15,8,1,4,7,2,2,6,9,1,1,0,1,0
+22600361,2026-12-14,Regular Season,1642914.0,Javon Small,Grizzlies,Warriors,1,1,13.5,13,1,7,2,4,1,3,3,7,6,6,0,0,1
+22600361,2026-12-14,Regular Season,1642865.0,Yaxel Lendeborg,Warriors,Grizzlies,0,0,33.06666666666667,12,8,3,2,4,2,7,4,11,2,2,0,0,0
+22600361,2026-12-14,Regular Season,1642285.0,Cam Spencer,Grizzlies,Warriors,1,1,34.5,12,1,6,1,5,3,7,4,12,1,1,3,0,4
+22600361,2026-12-14,Regular Season,203110.0,Draymond Green,Warriors,Grizzlies,0,0,31.766666666666666,10,4,7,3,3,1,2,4,5,1,2,2,0,6
+22600361,2026-12-14,Regular Season,1641744.0,Zach Edey,Grizzlies,Warriors,1,1,25.666666666666668,10,6,2,4,6,0,0,4,6,2,2,1,0,0
+22600361,2026-12-14,Regular Season,1627777.0,Georges Niang,Warriors,Grizzlies,0,0,16.483333333333334,7,1,2,1,2,1,1,2,3,2,2,0,0,1
+22600361,2026-12-14,Regular Season,1630590.0,Scotty Pippen Jr.,Grizzlies,Warriors,1,1,10.416666666666666,6,0,1,0,1,2,4,2,5,0,0,0,0,1
+22600361,2026-12-14,Regular Season,1641707.0,Taylor Hendricks,Grizzlies,Warriors,1,1,13.916666666666666,6,2,0,1,2,1,4,2,6,1,2,1,0,0
+22600361,2026-12-14,Regular Season,1630611.0,Gui Santos,Warriors,Grizzlies,0,0,21.75,6,2,3,1,1,0,2,1,3,4,5,0,1,2
+22600361,2026-12-14,Regular Season,1642377.0,Jaylen Wells,Grizzlies,Warriors,1,1,23.416666666666668,6,0,2,1,1,1,2,2,3,1,2,2,0,1
+22600361,2026-12-14,Regular Season,1629646.0,Charles Bassey,Warriors,Grizzlies,0,0,15.116666666666667,5,2,1,2,2,0,0,2,2,1,2,0,0,1
+22600361,2026-12-14,Regular Season,1641764.0,Brandin Podziemski,Warriors,Grizzlies,0,0,30.266666666666666,4,6,5,0,3,1,4,1,7,1,2,0,0,5
+22600361,2026-12-14,Regular Season,1631200.0,Kris Murray,Grizzlies,Warriors,1,1,26.216666666666665,4,5,4,2,3,0,2,2,5,0,0,1,1,2
+22600361,2026-12-14,Regular Season,1627780.0,Gary Payton II,Warriors,Grizzlies,0,0,13.516666666666667,4,1,3,2,2,0,1,2,3,0,0,0,0,0
+22600361,2026-12-14,Regular Season,1642942.0,Jahmai Mashack,Grizzlies,Warriors,1,1,11.033333333333331,1,2,0,0,0,0,1,0,1,1,2,0,0,1
+22600361,2026-12-14,Regular Season,1642954.0,Will Richard,Warriors,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600361,2026-12-14,Regular Season,1642502.0,Malevy Leons,Warriors,Grizzlies,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600361,2026-12-14,Regular Season,1641765.0,Olivier-Maxence Prosper,Grizzlies,Warriors,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600361,2026-12-14,Regular Season,1642366.0,Quinten Post,Grizzlies,Warriors,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600361,2026-12-14,Regular Season,201143.0,Al Horford,Warriors,Grizzlies,0,0,5.45,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600360,2026-12-14,Regular Season,1642843.0,Cooper Flagg,Mavericks,Bucks,1,1,38.21666666666667,35,7,11,10,14,2,9,12,23,9,9,2,1,4
+22600360,2026-12-14,Regular Season,1631157.0,Ryan Rollins,Bucks,Mavericks,0,0,31.966666666666665,24,3,4,10,11,1,3,11,14,1,1,2,0,2
+22600360,2026-12-14,Regular Season,1643415.0,Brayden Burries,Bucks,Mavericks,0,0,24.55,21,6,4,5,10,3,6,8,16,2,2,0,0,1
+22600360,2026-12-14,Regular Season,1643417.0,Nate Ament,Bucks,Mavericks,0,0,31.75,19,4,0,3,9,3,4,6,13,4,4,1,0,1
+22600360,2026-12-14,Regular Season,1642258.0,Zaccharie Risacher,Mavericks,Bucks,1,1,27.65,18,2,0,6,7,2,5,8,12,0,0,0,1,1
+22600360,2026-12-14,Regular Season,1629655.0,Daniel Gafford,Mavericks,Bucks,1,1,28.83333333333333,16,11,1,6,8,1,2,7,10,1,2,3,1,1
+22600360,2026-12-14,Regular Season,1642383.0,Walter Clayton Jr.,Mavericks,Bucks,1,1,20.8,16,2,1,2,2,2,5,4,7,6,6,1,0,1
+22600360,2026-12-14,Regular Season,1629023.0,P.J. Washington,Mavericks,Bucks,1,1,26.78333333333333,14,7,1,3,3,2,6,5,9,2,2,2,1,2
+22600360,2026-12-14,Regular Season,1642276.0,Kel'el Ware,Bucks,Mavericks,0,0,32.35,12,8,3,3,8,2,2,5,10,0,0,1,0,3
+22600360,2026-12-14,Regular Season,1631260.0,AJ Green,Bucks,Mavericks,0,0,21.816666666666663,10,2,1,2,2,2,4,4,6,0,0,0,0,2
+22600360,2026-12-14,Regular Season,1629639.0,Tyler Herro,Bucks,Mavericks,0,0,27.433333333333334,8,2,5,1,6,2,5,3,11,0,0,0,0,4
+22600360,2026-12-14,Regular Season,1631108.0,Max Christie,Mavericks,Bucks,1,1,11.633333333333333,6,1,0,0,1,2,4,2,5,0,0,0,1,0
+22600360,2026-12-14,Regular Season,1628997.0,Caleb Martin,Mavericks,Bucks,1,1,27.616666666666667,4,2,5,2,3,0,4,2,7,0,0,2,0,0
+22600360,2026-12-14,Regular Season,1631172.0,Ousmane Dieng,Bucks,Mavericks,0,0,16.183333333333334,4,2,4,1,1,0,2,1,3,2,2,2,2,4
+22600360,2026-12-14,Regular Season,1630583.0,Santi Aldama,Mavericks,Bucks,1,1,15.033333333333331,3,1,3,1,2,0,2,1,4,1,3,1,1,0
+22600360,2026-12-14,Regular Season,1627747.0,Caris LeVert,Bucks,Mavericks,0,0,24.683333333333334,3,3,2,0,1,1,3,1,4,0,0,1,0,0
+22600360,2026-12-14,Regular Season,1630230.0,Naji Marshall,Mavericks,Bucks,1,1,19.03333333333333,3,3,2,0,1,0,1,0,2,3,4,0,0,2
+22600360,2026-12-14,Regular Season,1631250.0,Pete Nance,Bucks,Mavericks,0,0,25.83333333333333,3,1,2,0,1,1,3,1,4,0,0,2,0,1
+22600360,2026-12-14,Regular Season,1630619.0,Moussa Cisse,Mavericks,Bucks,1,1,1.25,2,0,0,1,1,0,0,1,1,0,0,0,0,0
+22600360,2026-12-14,Regular Season,1643516.0,Morez Johnson Jr.,Mavericks,Bucks,1,1,21.9,2,8,1,1,5,0,0,1,5,0,0,1,1,1
+22600360,2026-12-14,Regular Season,1642504.0,Cormac Ryan,Bucks,Mavericks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600360,2026-12-14,Regular Season,1630579.0,Jericho Sims,Bucks,Mavericks,0,0,3.466666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600360,2026-12-14,Regular Season,1629018.0,Gary Trent Jr.,Bucks,Mavericks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600360,2026-12-14,Regular Season,1631204.0,Marcus Sasser,Mavericks,Bucks,1,1,1.25,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1626181.0,Norman Powell,Bulls,Heat,1,0,34.25,34,3,2,8,13,5,11,13,24,3,4,0,0,3
+22600359,2026-12-14,Regular Season,1628389.0,Bam Adebayo,Heat,Bulls,0,1,35.46666666666667,30,7,1,10,12,2,6,12,18,4,4,0,1,1
+22600359,2026-12-14,Regular Season,203507.0,Giannis Antetokounmpo,Heat,Bulls,0,1,32.8,28,13,10,11,14,0,2,11,16,6,12,1,1,4
+22600359,2026-12-14,Regular Season,1631107.0,Nikola Jovic,Heat,Bulls,0,1,15.716666666666669,15,2,0,1,1,4,5,5,6,1,2,0,0,0
+22600359,2026-12-14,Regular Season,202691.0,Klay Thompson,Heat,Bulls,0,1,28.116666666666667,14,3,3,1,2,4,9,5,11,0,0,0,2,1
+22600359,2026-12-14,Regular Season,1630581.0,Josh Giddey,Bulls,Heat,1,0,30.366666666666667,14,8,7,3,5,2,6,5,11,2,2,1,0,3
+22600359,2026-12-14,Regular Season,1630200.0,Tre Jones,Bulls,Heat,1,0,17.7,13,3,4,5,9,0,0,5,9,3,3,0,1,1
+22600359,2026-12-14,Regular Season,1641824.0,Matas Buzelis,Bulls,Heat,1,0,21.566666666666663,12,5,0,4,5,0,3,4,8,4,4,0,3,2
+22600359,2026-12-14,Regular Season,1630171.0,Isaac Okoro,Bulls,Heat,1,0,27.2,12,4,2,4,6,0,3,4,9,4,6,1,0,1
+22600359,2026-12-14,Regular Season,1630172.0,Patrick Williams,Bulls,Heat,1,0,21.9,10,5,0,2,3,2,2,4,5,0,0,0,0,1
+22600359,2026-12-14,Regular Season,1630558.0,Davion Mitchell,Heat,Bulls,0,1,35.31666666666667,10,4,14,2,7,2,5,4,12,0,0,1,0,4
+22600359,2026-12-14,Regular Season,1643553.0,Ryan Conwell,Heat,Bulls,0,1,19.883333333333333,9,0,2,0,1,2,4,2,5,3,3,1,0,2
+22600359,2026-12-14,Regular Season,1642855.0,Noa Essengue,Bulls,Heat,1,0,20.166666666666668,9,2,2,3,5,1,3,4,8,0,0,2,0,0
+22600359,2026-12-14,Regular Season,1641796.0,Pelle Larsson,Heat,Bulls,0,1,27.6,7,2,3,3,4,0,1,3,5,1,1,3,0,1
+22600359,2026-12-14,Regular Season,1627741.0,Buddy Hield,Bulls,Heat,1,0,13.383333333333333,6,2,1,0,0,2,5,2,5,0,0,0,1,1
+22600359,2026-12-14,Regular Season,1629651.0,Nic Claxton,Bulls,Heat,1,0,24.933333333333334,6,6,3,3,5,0,0,3,5,0,0,1,1,0
+22600359,2026-12-14,Regular Season,203952.0,Andrew Wiggins,Heat,Bulls,0,1,17.866666666666667,6,3,0,0,1,0,4,0,5,6,6,1,0,2
+22600359,2026-12-14,Regular Season,1630188.0,Jalen Smith,Bulls,Heat,1,0,28.55,4,7,3,0,1,1,8,1,9,1,2,2,0,1
+22600359,2026-12-14,Regular Season,1626171.0,Bobby Portis Jr.,Heat,Bulls,0,1,14.55,3,4,0,0,2,1,5,1,7,0,0,0,1,0
+22600359,2026-12-14,Regular Season,1630696.0,Dru Smith,Heat,Bulls,0,1,12.683333333333334,3,2,0,0,3,1,2,1,5,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1628380.0,Zach Collins,Bulls,Heat,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1643517.0,Dailyn Swain,Bulls,Heat,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1643621.0,Tre Donaldson,Heat,Bulls,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,203501.0,Tim Hardaway Jr.,Heat,Bulls,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1631323.0,Simone Fontecchio,Heat,Bulls,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1642066.0,Myron Gardner,Heat,Bulls,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1641809.0,Drew Peterson,Bulls,Heat,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600359,2026-12-14,Regular Season,1630208.0,Nick Richards,Heat,Bulls,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,203076.0,Anthony Davis,Wizards,Celtics,0,0,33.1,25,13,1,7,14,0,1,7,15,11,11,0,0,1
+22600358,2026-12-14,Regular Season,1631248.0,Baylor Scheierman,Celtics,Wizards,1,1,26.266666666666666,25,14,5,4,5,5,7,9,12,2,2,2,0,2
+22600358,2026-12-14,Regular Season,1628401.0,Derrick White,Celtics,Wizards,1,1,31.433333333333334,23,4,9,5,10,3,8,8,18,4,5,1,0,2
+22600358,2026-12-14,Regular Season,1630568.0,Luka Garza,Celtics,Wizards,1,1,20.7,20,1,3,4,5,3,6,7,11,3,6,0,3,0
+22600358,2026-12-14,Regular Season,1629674.0,Neemias Queta,Celtics,Wizards,1,1,27.3,17,7,4,7,10,1,2,8,12,0,0,0,0,1
+22600358,2026-12-14,Regular Season,1629027.0,Trae Young,Wizards,Celtics,0,0,30.65,17,3,6,4,7,2,4,6,11,3,3,0,0,2
+22600358,2026-12-14,Regular Season,1642259.0,Alex Sarr,Wizards,Celtics,0,0,30.683333333333334,17,4,2,4,5,3,6,7,11,0,0,0,2,0
+22600358,2026-12-14,Regular Season,1643407.0,AJ Dybantsa,Wizards,Celtics,0,0,34.266666666666666,15,4,4,2,8,3,9,5,17,2,2,1,0,2
+22600358,2026-12-14,Regular Season,1630573.0,Sam Hauser,Celtics,Wizards,1,1,21.6,14,1,4,1,2,4,5,5,7,0,0,2,0,0
+22600358,2026-12-14,Regular Season,1641775.0,Jordan Walsh,Celtics,Wizards,1,1,18.183333333333334,11,5,0,1,2,3,6,4,8,0,0,0,0,0
+22600358,2026-12-14,Regular Season,202331.0,Paul George,Celtics,Wizards,1,1,25.466666666666665,10,3,6,1,5,2,6,3,11,2,2,1,0,5
+22600358,2026-12-14,Regular Season,1642848.0,Tre Johnson,Wizards,Celtics,0,0,19.0,8,2,1,1,3,2,6,3,9,0,0,1,0,2
+22600358,2026-12-14,Regular Season,1642864.0,Hugo Gonzalez,Celtics,Wizards,1,1,28.33333333333333,6,8,2,2,4,0,1,2,5,2,4,0,1,1
+22600358,2026-12-14,Regular Season,1631199.0,Ron Harper Jr.,Celtics,Wizards,1,1,20.166666666666668,6,2,1,0,0,2,3,2,3,0,0,1,0,0
+22600358,2026-12-14,Regular Season,1642860.0,Will Riley,Wizards,Celtics,0,0,18.08333333333333,5,1,2,1,1,1,4,2,5,0,0,1,0,0
+22600358,2026-12-14,Regular Season,1642267.0,Bub Carrington,Wizards,Celtics,0,0,16.516666666666666,5,0,0,0,1,1,3,1,4,2,2,0,1,2
+22600358,2026-12-14,Regular Season,1642273.0,Kyshawn George,Wizards,Celtics,0,0,30.766666666666666,5,9,4,2,3,0,3,2,6,1,2,1,0,3
+22600358,2026-12-14,Regular Season,1643590.0,Felix Okpara,Wizards,Celtics,0,0,3.183333333333333,4,0,0,2,2,0,0,2,2,0,0,0,0,0
+22600358,2026-12-14,Regular Season,1641759.0,Dillon Mitchell,Celtics,Wizards,1,1,6.183333333333334,2,0,1,1,1,0,0,1,1,0,0,0,0,0
+22600358,2026-12-14,Regular Season,203114.0,Khris Middleton,Wizards,Celtics,0,0,5.35,1,0,0,0,0,0,1,0,1,1,3,1,0,0
+22600358,2026-12-14,Regular Season,1642578.0,John Ukomadu,Wizards,Celtics,0,0,3.183333333333333,1,1,0,0,0,0,0,0,0,1,2,0,0,0
+22600358,2026-12-14,Regular Season,1642873.0,Amari Williams,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,1641731.0,Bilal Coulibaly,Wizards,Celtics,0,0,12.033333333333331,0,1,1,0,0,0,4,0,4,0,0,0,0,2
+22600358,2026-12-14,Regular Season,1630544.0,Tre Mann,Wizards,Celtics,0,0,3.183333333333333,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,1629028.0,Deandre Ayton,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,1630264.0,Anthony Gill,Wizards,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,1642269.0,Devin Carter,Celtics,Wizards,1,1,4.0,0,2,3,0,0,0,0,0,0,0,0,1,0,1
+22600358,2026-12-14,Regular Season,1643416.0,Chris Cenac Jr.,Celtics,Wizards,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600358,2026-12-14,Regular Season,201144.0,Mike Conley,Celtics,Wizards,1,1,10.383333333333333,0,1,5,0,0,0,3,0,3,0,0,1,0,0
+22600357,2026-12-14,Regular Season,1630591.0,Jalen Suggs,Magic,76ers,1,1,30.85,26,10,7,7,10,3,7,10,17,3,5,3,1,4
+22600357,2026-12-14,Regular Season,203954.0,Joel Embiid,76ers,Magic,0,0,28.9,26,9,4,8,13,0,1,8,14,10,10,1,1,4
+22600357,2026-12-14,Regular Season,1641710.0,Anthony Black,Magic,76ers,1,1,31.2,26,3,8,5,7,5,6,10,13,1,2,1,0,2
+22600357,2026-12-14,Regular Season,1630217.0,Desmond Bane,Magic,76ers,1,1,28.416666666666668,18,3,4,2,5,4,8,6,13,2,2,2,0,1
+22600357,2026-12-14,Regular Season,1641783.0,Tristan da Silva,Magic,76ers,1,1,32.95,17,5,5,3,4,3,8,6,12,2,2,0,0,4
+22600357,2026-12-14,Regular Season,1629048.0,Goga Bitadze,Magic,76ers,1,1,27.666666666666668,16,7,4,7,8,0,0,7,8,2,2,0,1,0
+22600357,2026-12-14,Regular Season,1630178.0,Tyrese Maxey,76ers,Magic,0,0,30.916666666666668,15,3,2,5,7,1,5,6,12,2,2,0,1,0
+22600357,2026-12-14,Regular Season,2544.0,LeBron James,76ers,Magic,0,0,29.016666666666666,14,1,6,4,7,2,7,6,14,0,0,3,1,3
+22600357,2026-12-14,Regular Season,1629645.0,Kevin Porter Jr.,Magic,76ers,1,1,20.566666666666663,10,5,0,1,2,2,4,3,6,2,2,1,0,3
+22600357,2026-12-14,Regular Season,1629014.0,Anfernee Simons,76ers,Magic,0,0,19.633333333333333,8,1,1,1,1,2,6,3,7,0,0,0,0,0
+22600357,2026-12-14,Regular Season,1642889.0,Labaron Philon Jr.,76ers,Magic,0,0,13.7,7,0,2,3,5,0,1,3,6,1,2,2,0,2
+22600357,2026-12-14,Regular Season,1628976.0,Wendell Carter Jr.,Magic,76ers,1,1,25.866666666666667,7,7,0,2,3,1,5,3,8,0,0,1,0,2
+22600357,2026-12-14,Regular Season,1642348.0,Justin Edwards,76ers,Magic,0,0,12.05,6,0,1,0,1,2,2,2,3,0,0,1,1,0
+22600357,2026-12-14,Regular Season,1631230.0,Dominick Barlow,76ers,Magic,0,0,14.166666666666666,6,2,0,1,2,1,2,2,4,1,2,1,0,0
+22600357,2026-12-14,Regular Season,203484.0,Kentavious Caldwell-Pope,76ers,Magic,0,0,24.75,6,2,1,2,5,0,1,2,6,2,2,1,0,1
+22600357,2026-12-14,Regular Season,1642845.0,VJ Edgecombe,76ers,Magic,0,0,33.5,5,3,4,1,5,1,4,2,9,0,0,1,0,2
+22600357,2026-12-14,Regular Season,202696.0,Nikola Vucevic,Magic,76ers,1,1,13.4,4,5,2,1,4,0,0,1,4,2,2,0,0,0
+22600357,2026-12-14,Regular Season,1642859.0,Jase Richardson,Magic,76ers,1,1,4.283333333333333,4,0,0,2,3,0,0,2,3,0,0,1,0,0
+22600357,2026-12-14,Regular Season,1631288.0,Jamal Cain,Magic,76ers,1,1,4.283333333333333,3,1,0,0,0,1,2,1,2,0,0,0,0,0
+22600357,2026-12-14,Regular Season,1631133.0,Jabari Walker,76ers,Magic,0,0,8.616666666666667,3,1,0,0,0,1,2,1,2,0,0,0,0,0
+22600357,2026-12-14,Regular Season,1631126.0,Caleb Love,76ers,Magic,0,0,8.616666666666667,3,0,1,1,1,0,1,1,2,1,1,0,0,0
+22600357,2026-12-14,Regular Season,1641737.0,Adem Bona,76ers,Magic,0,0,13.65,2,3,1,1,3,0,0,1,3,0,0,0,0,0
+22600357,2026-12-14,Regular Season,1628975.0,Jevon Carter,Magic,76ers,1,1,11.95,2,1,3,1,1,0,1,1,2,0,0,1,0,1
+22600357,2026-12-14,Regular Season,1631457.0,Alex Morales,Magic,76ers,1,1,4.283333333333333,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600357,2026-12-14,Regular Season,1629605.0,Tacko Fall,76ers,Magic,0,0,2.4833333333333334,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+22600357,2026-12-14,Regular Season,1630658.0,Colin Castleton,Magic,76ers,1,1,4.283333333333333,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600356,2026-12-14,Regular Season,203944.0,Julius Randle,Nets,Pistons,0,1,34.55,25,11,1,6,13,3,8,9,21,4,5,0,0,6
+22600356,2026-12-14,Regular Season,1643414.0,Mikel Brown Jr.,Nets,Pistons,0,1,30.616666666666667,22,2,8,5,9,3,7,8,16,3,3,2,0,0
+22600356,2026-12-14,Regular Season,1641730.0,Noah Clowney,Nets,Pistons,0,1,38.23333333333333,21,4,1,4,6,2,7,6,13,7,7,1,2,0
+22600356,2026-12-14,Regular Season,1642450.0,Daniss Jenkins,Pistons,Nets,1,0,34.766666666666666,21,2,3,3,6,5,8,8,14,0,0,0,0,4
+22600356,2026-12-14,Regular Season,1642856.0,Egor Demin,Nets,Pistons,0,1,26.55,19,4,3,2,5,2,4,4,9,9,9,1,1,2
+22600356,2026-12-14,Regular Season,1630198.0,Isaiah Joe,Pistons,Nets,1,0,34.55,15,4,7,1,4,3,6,4,10,4,4,2,0,2
+22600356,2026-12-14,Regular Season,1641709.0,Ausar Thompson,Pistons,Nets,1,0,31.58333333333333,12,9,6,5,8,0,0,5,8,2,2,2,1,3
+22600356,2026-12-14,Regular Season,1629130.0,Duncan Robinson,Pistons,Nets,1,0,31.6,10,3,2,2,3,1,4,3,7,3,3,0,1,2
+22600356,2026-12-14,Regular Season,1643536.0,Ebuka Okorie,Pistons,Nets,1,0,15.033333333333331,10,0,0,4,6,0,2,4,8,2,2,1,0,0
+22600356,2026-12-14,Regular Season,1629673.0,Jordan Poole,Nets,Pistons,0,1,23.266666666666666,10,1,2,2,4,2,4,4,8,0,1,2,0,4
+22600356,2026-12-14,Regular Season,1641842.0,Ronald Holland II,Pistons,Nets,1,0,16.083333333333332,9,3,0,3,3,0,1,3,4,3,4,1,0,0
+22600356,2026-12-14,Regular Season,1628381.0,John Collins,Pistons,Nets,1,0,17.616666666666667,8,1,2,3,7,0,2,3,9,2,4,0,1,4
+22600356,2026-12-14,Regular Season,1628989.0,Kevin Huerter,Pistons,Nets,1,0,18.716666666666665,8,1,3,3,4,0,2,3,6,2,2,1,0,1
+22600356,2026-12-14,Regular Season,1641761.0,Grant Nelson,Nets,Pistons,0,1,21.45,6,2,0,3,3,0,0,3,3,0,0,0,1,0
+22600356,2026-12-14,Regular Season,1630549.0,Day'Ron Sharpe,Nets,Pistons,0,1,26.55,5,8,4,0,4,0,0,0,4,5,6,1,2,1
+22600356,2026-12-14,Regular Season,1642404.0,Chaz Lanier,Pistons,Nets,1,0,9.65,5,0,0,1,2,1,1,2,3,0,0,0,0,1
+22600356,2026-12-14,Regular Season,1642449.0,Tolu Smith,Pistons,Nets,1,0,25.2,4,9,3,2,3,0,0,2,3,0,0,0,2,2
+22600356,2026-12-14,Regular Season,1642403.0,Isaac Jones,Pistons,Nets,1,0,5.216666666666667,4,1,0,1,1,0,0,1,1,2,2,0,0,1
+22600356,2026-12-14,Regular Season,1631165.0,Keon Ellis,Nets,Pistons,0,1,22.95,0,2,2,0,2,0,2,0,4,0,0,3,0,0
+22600356,2026-12-14,Regular Season,1643052.0,Chaney Johnson,Nets,Pistons,0,1,0.8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600356,2026-12-14,Regular Season,1641989.0,Elijah Harkless,Pistons,Nets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600356,2026-12-14,Regular Season,1643548.0,Tyler Bilodeau,Nets,Pistons,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600356,2026-12-14,Regular Season,1631169.0,Josh Minott,Nets,Pistons,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600356,2026-12-14,Regular Season,1642874.0,Danny Wolf,Nets,Pistons,0,1,15.033333333333331,0,3,0,0,0,0,1,0,1,0,0,1,0,2
+22600355,2026-12-14,Regular Season,1630567.0,Scottie Barnes,Raptors,Hornets,0,0,35.7,29,6,6,10,18,0,2,10,20,9,12,1,1,1
+22600355,2026-12-14,Regular Season,1641706.0,Brandon Miller,Hornets,Raptors,1,1,33.25,23,4,4,8,10,2,10,10,20,1,1,2,1,3
+22600355,2026-12-14,Regular Season,1629632.0,Coby White,Hornets,Raptors,1,1,30.316666666666663,21,2,6,3,8,1,4,4,12,12,12,2,0,7
+22600355,2026-12-14,Regular Season,1630193.0,Immanuel Quickley,Raptors,Hornets,0,0,32.28333333333333,17,5,2,4,10,0,5,4,15,9,11,0,0,2
+22600355,2026-12-14,Regular Season,1628960.0,Grayson Allen,Hornets,Raptors,1,1,29.133333333333333,16,0,2,2,2,4,7,6,9,0,0,0,0,0
+22600355,2026-12-14,Regular Season,1642419.0,Jamison Battle,Raptors,Hornets,0,0,30.48333333333333,15,11,2,3,4,2,5,5,9,3,4,2,0,1
+22600355,2026-12-14,Regular Season,1643515.0,Christian Anderson,Hornets,Raptors,1,1,16.016666666666666,12,3,2,0,1,4,5,4,6,0,0,2,1,1
+22600355,2026-12-14,Regular Season,1627751.0,Jakob Poeltl,Raptors,Hornets,0,0,29.2,10,1,0,5,7,0,0,5,7,0,2,1,0,2
+22600355,2026-12-14,Regular Season,1631217.0,Moussa Diabate,Hornets,Raptors,1,1,26.183333333333334,10,16,2,3,6,0,0,3,6,4,5,0,2,1
+22600355,2026-12-14,Regular Season,1642275.0,Tidjane Salaun,Hornets,Raptors,1,1,15.05,9,2,0,0,0,3,4,3,4,0,0,0,1,0
+22600355,2026-12-14,Regular Season,1641869.0,Malachi Smith,Raptors,Hornets,0,0,14.566666666666666,8,2,1,0,1,2,3,2,4,2,2,1,1,0
+22600355,2026-12-14,Regular Season,1629684.0,Grant Williams,Hornets,Raptors,1,1,22.433333333333334,8,0,0,1,2,2,3,3,5,0,0,1,2,1
+22600355,2026-12-14,Regular Season,1643512.0,Allen Graves,Raptors,Hornets,0,0,15.166666666666666,7,2,0,0,1,1,1,1,2,4,4,0,0,0
+22600355,2026-12-14,Regular Season,1641750.0,Ryan Kalkbrenner,Hornets,Raptors,1,1,18.05,5,3,3,2,2,0,0,2,2,1,2,0,2,0
+22600355,2026-12-14,Regular Season,1629675.0,Naz Reid,Hornets,Raptors,1,1,32.983333333333334,4,9,3,2,2,0,6,2,8,0,0,0,0,2
+22600355,2026-12-14,Regular Season,1642918.0,Alijah Martin,Raptors,Hornets,0,0,15.883333333333333,3,3,1,0,0,1,3,1,3,0,0,0,0,2
+22600355,2026-12-14,Regular Season,1642927.0,Nate Bittle,Raptors,Hornets,0,0,11.2,3,0,1,0,1,1,2,1,3,0,0,0,1,1
+22600355,2026-12-14,Regular Season,1642347.0,Jamal Shead,Raptors,Hornets,0,0,18.133333333333333,3,0,0,0,2,1,2,1,4,0,0,1,0,1
+22600355,2026-12-14,Regular Season,203471.0,Dennis Schroder,Hornets,Raptors,1,1,12.25,2,2,4,1,4,0,0,1,4,0,0,1,0,0
+22600355,2026-12-14,Regular Season,203937.0,Kyle Anderson,Raptors,Hornets,0,0,5.25,2,1,1,1,2,0,0,1,2,0,0,0,0,0
+22600355,2026-12-14,Regular Season,1642266.0,Ja'Kobe Walter,Raptors,Hornets,0,0,30.1,2,3,2,0,1,0,6,0,7,2,2,2,0,0
+22600355,2026-12-14,Regular Season,1626220.0,Royce O'Neale,Hornets,Raptors,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600355,2026-12-14,Regular Season,1642883.0,Sion James,Hornets,Raptors,1,1,4.333333333333333,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600355,2026-12-14,Regular Season,1643558.0,Jaden Bradley,Raptors,Hornets,0,0,2.033333333333333,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+22600354,2026-12-13,Regular Season,1643411.0,Darius Acuff Jr.,Kings,Pelicans,1,0,38.38333333333333,36,5,5,4,13,7,10,11,23,7,8,2,0,3
+22600354,2026-12-13,Regular Season,1629008.0,Michael Porter Jr.,Pelicans,Kings,0,1,33.68333333333333,28,7,1,7,11,3,6,10,17,5,7,1,0,1
+22600354,2026-12-13,Regular Season,1629627.0,Zion Williamson,Pelicans,Kings,0,1,35.483333333333334,23,3,3,11,19,0,0,11,19,1,2,0,3,4
+22600354,2026-12-13,Regular Season,203897.0,Zach LaVine,Kings,Pelicans,1,0,32.28333333333333,20,8,3,3,4,3,8,6,12,5,7,1,1,2
+22600354,2026-12-13,Regular Season,1642875.0,Maxime Raynaud,Kings,Pelicans,1,0,24.266666666666666,16,6,5,4,5,2,2,6,7,2,2,0,1,2
+22600354,2026-12-13,Regular Season,1642852.0,Derik Queen,Pelicans,Kings,0,1,28.48333333333333,14,10,5,4,6,0,0,4,6,6,8,1,2,2
+22600354,2026-12-13,Regular Season,1629631.0,De'Andre Hunter,Kings,Pelicans,1,0,34.233333333333334,14,2,1,1,6,3,6,4,12,3,4,1,0,2
+22600354,2026-12-13,Regular Season,1631121.0,Bryce McGowens,Pelicans,Kings,0,1,23.2,13,2,3,2,3,2,3,4,6,3,4,3,0,1
+22600354,2026-12-13,Regular Season,1642847.0,Jeremiah Fears,Pelicans,Kings,0,1,22.866666666666667,12,5,4,1,5,2,4,3,9,4,4,0,1,2
+22600354,2026-12-13,Regular Season,1642274.0,Yves Missi,Pelicans,Kings,0,1,19.383333333333333,8,10,2,3,6,0,0,3,6,2,3,0,2,0
+22600354,2026-12-13,Regular Season,1630173.0,Precious Achiuwa,Kings,Pelicans,1,0,24.633333333333333,8,6,0,3,10,0,1,3,11,2,2,0,0,1
+22600354,2026-12-13,Regular Season,1630529.0,Herbert Jones,Pelicans,Kings,0,1,24.016666666666666,8,3,1,2,4,1,3,3,7,1,1,2,0,1
+22600354,2026-12-13,Regular Season,1630180.0,Saddiq Bey,Pelicans,Kings,0,1,15.966666666666669,7,3,2,0,1,1,2,1,3,4,4,0,0,0
+22600354,2026-12-13,Regular Season,1627734.0,Domantas Sabonis,Kings,Pelicans,1,0,18.633333333333333,6,7,1,3,7,0,0,3,7,0,0,0,2,2
+22600354,2026-12-13,Regular Season,1631342.0,Daeqwon Plowden,Kings,Pelicans,1,0,1.85,5,1,0,1,1,0,0,1,1,3,4,0,0,0
+22600354,2026-12-13,Regular Season,1630570.0,Trendon Watford,Pelicans,Kings,0,1,10.866666666666667,5,3,1,1,2,1,1,2,3,0,0,0,1,1
+22600354,2026-12-13,Regular Season,1630224.0,Jalen Green,Pelicans,Kings,0,1,26.05,4,3,2,2,8,0,3,2,11,0,1,2,1,2
+22600354,2026-12-13,Regular Season,1643567.0,Emanuel Sharp,Kings,Pelicans,1,0,18.916666666666668,2,1,1,1,1,0,3,1,4,0,0,1,1,1
+22600354,2026-12-13,Regular Season,1642928.0,Dylan Cardwell,Kings,Pelicans,1,0,5.1,2,0,0,1,1,0,0,1,1,0,0,1,0,1
+22600354,2026-12-13,Regular Season,1641778.0,Leaky Black,Kings,Pelicans,1,0,18.633333333333333,1,4,4,0,3,0,1,0,4,1,2,0,3,0
+22600354,2026-12-13,Regular Season,1629216.0,Gabe Vincent,Kings,Pelicans,1,0,15.283333333333331,0,4,1,0,0,0,2,0,2,0,0,0,1,3
+22600354,2026-12-13,Regular Season,1629611.0,Terance Mann,Pelicans,Kings,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600354,2026-12-13,Regular Season,1642284.0,Alex Karaban,Kings,Pelicans,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600354,2026-12-13,Regular Season,201599.0,DeAndre Jordan,Pelicans,Kings,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600354,2026-12-13,Regular Season,1628370.0,Malik Monk,Kings,Pelicans,1,0,7.783333333333333,0,0,0,0,2,0,0,0,2,0,0,0,0,1
+22600353,2026-12-13,Regular Season,1641705.0,Victor Wembanyama,Spurs,Clippers,1,1,38.7,46,15,8,16,29,2,6,18,35,8,9,3,3,2
+22600353,2026-12-13,Regular Season,1629636.0,Darius Garland,Clippers,Spurs,0,0,38.266666666666666,28,4,7,11,16,1,5,12,21,3,5,1,0,8
+22600353,2026-12-13,Regular Season,1627742.0,Brandon Ingram,Clippers,Spurs,0,0,40.8,22,6,6,7,14,1,5,8,19,5,6,0,1,3
+22600353,2026-12-13,Regular Season,1642264.0,Stephon Castle,Spurs,Clippers,1,1,39.86666666666667,17,6,6,5,9,1,6,6,15,4,8,2,1,4
+22600353,2026-12-13,Regular Season,1643551.0,Ja'Kobi Gillespie,Spurs,Clippers,1,1,23.566666666666663,17,1,2,1,1,5,7,6,8,0,0,5,1,1
+22600353,2026-12-13,Regular Season,1627884.0,Derrick Jones Jr.,Clippers,Spurs,0,0,31.933333333333334,16,3,0,2,3,4,5,6,8,0,2,1,0,1
+22600353,2026-12-13,Regular Season,1629060.0,Rui Hachimura,Clippers,Spurs,0,0,32.983333333333334,14,8,1,4,5,2,6,6,11,0,0,1,1,1
+22600353,2026-12-13,Regular Season,1630170.0,Devin Vassell,Spurs,Clippers,1,1,37.88333333333333,12,5,1,2,5,2,5,4,10,2,3,3,0,2
+22600353,2026-12-13,Regular Season,1643413.0,Keaton Wagler,Clippers,Spurs,0,0,16.6,7,2,3,1,4,1,4,2,8,2,2,1,0,1
+22600353,2026-12-13,Regular Season,1630543.0,Isaiah Jackson,Clippers,Spurs,0,0,25.28333333333333,6,6,2,2,3,0,1,2,4,2,4,2,0,1
+22600353,2026-12-13,Regular Season,1642868.0,Carter Bryant,Spurs,Clippers,1,1,31.116666666666667,6,6,2,1,2,1,1,2,3,1,4,1,0,1
+22600353,2026-12-13,Regular Season,202699.0,Tobias Harris,Spurs,Clippers,1,1,15.483333333333333,6,4,1,1,4,1,1,2,5,1,2,1,1,2
+22600353,2026-12-13,Regular Season,1642920.0,Kobe Sanders,Clippers,Spurs,0,0,14.216666666666669,6,3,1,0,1,2,3,2,4,0,0,1,0,1
+22600353,2026-12-13,Regular Season,1627739.0,Kris Dunn,Clippers,Spurs,0,0,13.733333333333333,4,0,1,2,3,0,1,2,4,0,0,0,0,1
+22600353,2026-12-13,Regular Season,203084.0,Harrison Barnes,Spurs,Clippers,1,1,19.28333333333333,4,2,1,2,2,0,2,2,4,0,0,1,0,1
+22600353,2026-12-13,Regular Season,1629622.0,Max Strus,Clippers,Spurs,0,0,24.08333333333333,3,9,1,0,1,1,4,1,5,0,1,1,0,2
+22600353,2026-12-13,Regular Season,1630577.0,Julian Champagnie,Spurs,Clippers,1,1,29.75,2,4,0,1,2,0,6,1,8,0,0,0,0,0
+22600353,2026-12-13,Regular Season,1629162.0,Jordan McLaughlin,Spurs,Clippers,1,1,15.05,1,2,3,0,0,0,1,0,1,1,2,0,0,2
+22600353,2026-12-13,Regular Season,1628436.0,Luke Kornet,Spurs,Clippers,1,1,11.316666666666666,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+22600353,2026-12-13,Regular Season,1642357.0,David Jones Garcia,Spurs,Clippers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600353,2026-12-13,Regular Season,1643542.0,Tarris Reed Jr.,Spurs,Clippers,1,1,2.9833333333333334,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600353,2026-12-13,Regular Season,201572.0,Brook Lopez,Clippers,Spurs,0,0,26.7,0,2,2,0,0,0,2,0,2,0,0,1,0,0
+22600353,2026-12-13,Regular Season,1642394.0,Baba Miller,Clippers,Spurs,0,0,0.4166666666666667,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+22600353,2026-12-13,Regular Season,1629618.0,Jalen Pickett,Clippers,Spurs,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600353,2026-12-13,Regular Season,1641711.0,Gradey Dick,Clippers,Spurs,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1641708.0,Amen Thompson,Rockets,Bulls,0,0,38.016666666666666,31,7,1,11,16,2,3,13,19,3,3,0,1,0
+22600352,2026-12-13,Regular Season,201142.0,Kevin Durant,Rockets,Bulls,0,0,37.95,26,3,6,9,12,1,7,10,19,5,7,1,1,2
+22600352,2026-12-13,Regular Season,1641722.0,Jordan Hawkins,Bulls,Rockets,1,1,28.3,19,1,0,5,8,3,7,8,15,0,0,3,0,0
+22600352,2026-12-13,Regular Season,1641824.0,Matas Buzelis,Bulls,Rockets,1,1,37.03333333333333,18,8,2,4,5,3,10,7,15,1,1,0,2,4
+22600352,2026-12-13,Regular Season,1630171.0,Isaac Okoro,Bulls,Rockets,1,1,27.85,18,7,2,4,6,3,3,7,9,1,1,0,0,1
+22600352,2026-12-13,Regular Season,1630578.0,Alperen Sengun,Rockets,Bulls,0,0,33.31666666666667,18,8,11,9,15,0,0,9,15,0,0,1,0,6
+22600352,2026-12-13,Regular Season,1629651.0,Nic Claxton,Bulls,Rockets,1,1,23.516666666666666,15,5,0,6,6,0,0,6,6,3,4,1,1,1
+22600352,2026-12-13,Regular Season,1627741.0,Buddy Hield,Bulls,Rockets,1,1,17.833333333333332,14,3,1,1,2,4,7,5,9,0,0,0,0,1
+22600352,2026-12-13,Regular Season,1630200.0,Tre Jones,Bulls,Rockets,1,1,24.966666666666665,11,0,5,4,7,0,0,4,7,3,3,1,0,5
+22600352,2026-12-13,Regular Season,203935.0,Marcus Smart,Rockets,Bulls,0,0,23.05,10,3,3,3,4,1,5,4,9,1,1,1,0,1
+22600352,2026-12-13,Regular Season,1631106.0,Tari Eason,Rockets,Bulls,0,0,23.066666666666663,10,4,1,5,6,0,1,5,7,0,0,0,0,2
+22600352,2026-12-13,Regular Season,1631095.0,Jabari Smith Jr.,Rockets,Bulls,0,0,33.5,9,9,1,3,8,0,2,3,10,3,3,1,0,1
+22600352,2026-12-13,Regular Season,1630581.0,Josh Giddey,Bulls,Rockets,1,1,25.58333333333333,9,3,11,2,5,1,5,3,10,2,2,0,0,3
+22600352,2026-12-13,Regular Season,1630188.0,Jalen Smith,Bulls,Rockets,1,1,24.48333333333333,4,10,4,2,3,0,3,2,6,0,0,1,0,0
+22600352,2026-12-13,Regular Season,1642855.0,Noa Essengue,Bulls,Rockets,1,1,14.616666666666667,4,3,1,1,1,0,3,1,4,2,2,1,0,1
+22600352,2026-12-13,Regular Season,1630172.0,Patrick Williams,Bulls,Rockets,1,1,15.816666666666666,3,0,2,0,0,1,2,1,2,0,0,1,0,1
+22600352,2026-12-13,Regular Season,1627832.0,Fred VanVleet,Rockets,Bulls,0,0,34.21666666666667,3,1,7,0,0,1,6,1,6,0,0,5,0,1
+22600352,2026-12-13,Regular Season,1643570.0,Bruce Thornton,Rockets,Bulls,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,203991.0,Clint Capela,Rockets,Bulls,0,0,4.083333333333333,0,0,0,0,1,0,0,0,1,0,0,0,2,0
+22600352,2026-12-13,Regular Season,203500.0,Steven Adams,Rockets,Bulls,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1642384.0,Isaiah Crawford,Rockets,Bulls,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1642263.0,Reed Sheppard,Rockets,Bulls,0,0,12.8,0,0,2,0,0,0,5,0,5,0,0,0,1,0
+22600352,2026-12-13,Regular Season,1630256.0,Jae'Sean Tate,Rockets,Bulls,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1643517.0,Dailyn Swain,Bulls,Rockets,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,203992.0,Bogdan Bogdanovic,Rockets,Bulls,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1628380.0,Zach Collins,Bulls,Rockets,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600352,2026-12-13,Regular Season,1641809.0,Drew Peterson,Bulls,Rockets,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1630174.0,Aaron Nesmith,Pacers,Pistons,1,1,34.46666666666667,32,6,3,2,6,6,8,8,14,10,11,0,0,0
+22600351,2026-12-13,Regular Season,1627826.0,Ivica Zubac,Pacers,Pistons,1,1,35.766666666666666,28,16,3,13,20,0,0,13,20,2,2,0,0,1
+22600351,2026-12-13,Regular Season,1642450.0,Daniss Jenkins,Pistons,Pacers,0,0,32.68333333333333,23,2,4,1,4,5,9,6,13,6,6,1,0,2
+22600351,2026-12-13,Regular Season,1628381.0,John Collins,Pistons,Pacers,0,0,32.6,19,9,2,6,9,2,4,8,13,1,2,2,2,1
+22600351,2026-12-13,Regular Season,1627783.0,Pascal Siakam,Pacers,Pistons,1,1,30.25,19,5,3,4,12,2,5,6,17,5,5,2,2,1
+22600351,2026-12-13,Regular Season,1629130.0,Duncan Robinson,Pistons,Pacers,0,0,31.7,18,3,2,1,2,3,11,4,13,7,8,1,0,2
+22600351,2026-12-13,Regular Season,1643536.0,Ebuka Okorie,Pistons,Pacers,0,0,15.316666666666666,13,1,1,5,6,0,1,5,7,3,5,1,0,0
+22600351,2026-12-13,Regular Season,1629614.0,Andrew Nembhard,Pacers,Pistons,1,1,37.56666666666667,11,3,10,1,4,3,7,4,11,0,0,1,0,4
+22600351,2026-12-13,Regular Season,1628989.0,Kevin Huerter,Pistons,Pacers,0,0,24.6,10,1,2,2,4,2,5,4,9,0,0,0,2,3
+22600351,2026-12-13,Regular Season,1641709.0,Ausar Thompson,Pistons,Pacers,0,0,30.15,9,8,2,4,10,0,0,4,10,1,2,0,5,4
+22600351,2026-12-13,Regular Season,1630167.0,Obi Toppin,Pacers,Pistons,1,1,17.75,9,4,3,3,5,1,3,4,8,0,0,3,0,1
+22600351,2026-12-13,Regular Season,1626162.0,Kelly Oubre Jr.,Pacers,Pistons,1,1,30.966666666666665,8,4,2,0,3,2,8,2,11,2,2,2,3,1
+22600351,2026-12-13,Regular Season,204456.0,T.J. McConnell,Pacers,Pistons,1,1,18.133333333333333,8,3,2,3,7,0,0,3,7,2,2,2,0,2
+22600351,2026-12-13,Regular Season,1642449.0,Tolu Smith,Pistons,Pacers,0,0,21.25,6,8,4,1,3,0,0,1,3,4,6,0,1,0
+22600351,2026-12-13,Regular Season,1641771.0,Jalen Slawson,Pacers,Pistons,1,1,14.25,5,2,0,1,2,1,1,2,3,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1641842.0,Ronald Holland II,Pistons,Pacers,0,0,18.85,5,5,2,1,2,0,0,1,2,3,4,1,0,1
+22600351,2026-12-13,Regular Season,1630198.0,Isaiah Joe,Pistons,Pacers,0,0,32.1,5,3,4,1,2,1,6,2,8,0,2,0,1,3
+22600351,2026-12-13,Regular Season,1643552.0,Braden Smith,Pacers,Pistons,1,1,8.616666666666667,2,3,1,0,1,0,0,0,1,2,2,1,1,1
+22600351,2026-12-13,Regular Season,1630643.0,Jay Huff,Pacers,Pistons,1,1,2.3666666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1642404.0,Chaz Lanier,Pistons,Pacers,0,0,0.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1641989.0,Elijah Harkless,Pistons,Pacers,0,0,0.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1642403.0,Isaac Jones,Pistons,Pacers,0,0,0.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1626204.0,Larry Nance Jr.,Pacers,Pistons,1,1,9.883333333333333,0,0,2,0,0,0,1,0,1,0,0,1,0,0
+22600351,2026-12-13,Regular Season,1630169.0,Tyrese Haliburton,Pacers,Pistons,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600351,2026-12-13,Regular Season,1641716.0,Jarace Walker,Pacers,Pistons,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1628983.0,Shai Gilgeous-Alexander,Thunder,Raptors,1,1,36.15,32,1,4,13,18,0,1,13,19,6,7,2,0,2
+22600350,2026-12-13,Regular Season,1630567.0,Scottie Barnes,Raptors,Thunder,0,0,34.7,24,14,6,9,21,0,1,9,22,6,7,2,0,2
+22600350,2026-12-13,Regular Season,1642266.0,Ja'Kobe Walter,Raptors,Thunder,0,0,35.8,21,6,1,3,4,3,5,6,9,6,7,0,0,1
+22600350,2026-12-13,Regular Season,1643530.0,Aday Mara,Thunder,Raptors,1,1,32.78333333333333,17,12,4,5,9,0,0,5,9,7,12,0,4,1
+22600350,2026-12-13,Regular Season,1642272.0,Jared McCain,Thunder,Raptors,1,1,29.716666666666665,17,2,3,2,7,4,6,6,13,1,1,1,0,1
+22600350,2026-12-13,Regular Season,1629628.0,RJ Barrett,Raptors,Thunder,0,0,29.433333333333334,16,2,5,3,8,2,5,5,13,4,6,1,0,3
+22600350,2026-12-13,Regular Season,1642349.0,Ajay Mitchell,Thunder,Raptors,1,1,34.833333333333336,14,5,3,4,12,1,2,5,14,3,4,2,1,1
+22600350,2026-12-13,Regular Season,1627751.0,Jakob Poeltl,Raptors,Thunder,0,0,33.21666666666667,14,13,1,7,14,0,0,7,14,0,0,1,2,1
+22600350,2026-12-13,Regular Season,1630193.0,Immanuel Quickley,Raptors,Thunder,0,0,33.1,12,5,11,2,6,1,5,3,11,5,5,0,0,1
+22600350,2026-12-13,Regular Season,1642892.0,Bennett Stirtz,Thunder,Raptors,1,1,23.966666666666665,11,3,1,1,2,3,6,4,8,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1627936.0,Alex Caruso,Thunder,Raptors,1,1,29.883333333333333,11,7,4,1,2,1,6,2,8,6,8,1,0,1
+22600350,2026-12-13,Regular Season,1642347.0,Jamal Shead,Raptors,Thunder,0,0,19.85,9,1,3,1,3,1,4,2,7,4,4,1,0,2
+22600350,2026-12-13,Regular Season,1642419.0,Jamison Battle,Raptors,Thunder,0,0,17.266666666666666,7,4,1,1,1,1,6,2,7,2,2,0,0,0
+22600350,2026-12-13,Regular Season,1629026.0,Kenrich Williams,Thunder,Raptors,1,1,25.25,6,6,2,1,4,1,4,2,8,1,2,0,0,0
+22600350,2026-12-13,Regular Season,1642918.0,Alijah Martin,Raptors,Thunder,0,0,17.2,5,4,1,1,2,1,1,2,3,0,0,1,0,0
+22600350,2026-12-13,Regular Season,1642260.0,Nikola Topic,Thunder,Raptors,1,1,9.133333333333333,4,1,0,2,2,0,0,2,2,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1631119.0,Jaylin Williams,Thunder,Raptors,1,1,15.016666666666667,4,5,1,0,0,0,2,0,2,4,5,1,0,3
+22600350,2026-12-13,Regular Season,1642927.0,Nate Bittle,Raptors,Thunder,0,0,6.5,2,1,0,1,1,0,3,1,4,0,0,0,0,2
+22600350,2026-12-13,Regular Season,1628392.0,Isaiah Hartenstein,Thunder,Raptors,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1642867.0,Collin Murray-Boyles,Raptors,Thunder,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1642964.0,Brooks Barnhizer,Thunder,Raptors,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1642363.0,Nique Clifford,Thunder,Raptors,1,1,3.2666666666666666,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600350,2026-12-13,Regular Season,1643512.0,Allen Graves,Raptors,Thunder,0,0,12.95,0,3,0,0,2,0,2,0,4,0,0,0,0,0
+22600350,2026-12-13,Regular Season,203937.0,Kyle Anderson,Raptors,Thunder,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1628369.0,Jayson Tatum,Celtics,Nets,0,1,37.96666666666667,36,6,11,5,11,5,13,10,24,11,13,1,0,6
+22600349,2026-12-13,Regular Season,203944.0,Julius Randle,Nets,Celtics,1,0,32.416666666666664,26,8,4,6,9,2,3,8,12,8,10,0,0,6
+22600349,2026-12-13,Regular Season,1628401.0,Derrick White,Celtics,Nets,0,1,35.85,22,0,4,5,8,3,10,8,18,3,3,1,0,2
+22600349,2026-12-13,Regular Season,1643414.0,Mikel Brown Jr.,Nets,Celtics,1,0,29.9,18,5,4,2,6,4,11,6,17,2,2,0,0,3
+22600349,2026-12-13,Regular Season,1630573.0,Sam Hauser,Celtics,Nets,0,1,30.066666666666663,16,3,3,1,2,4,6,5,8,2,2,0,1,0
+22600349,2026-12-13,Regular Season,1630549.0,Day'Ron Sharpe,Nets,Celtics,1,0,27.05,13,9,1,5,8,1,1,6,9,0,0,2,1,0
+22600349,2026-12-13,Regular Season,1631248.0,Baylor Scheierman,Celtics,Nets,0,1,29.883333333333333,12,5,3,0,4,4,7,4,11,0,0,1,0,3
+22600349,2026-12-13,Regular Season,1630530.0,Trey Murphy III,Nets,Celtics,1,0,34.4,12,4,3,1,2,2,7,3,9,4,4,0,0,2
+22600349,2026-12-13,Regular Season,1642856.0,Egor Demin,Nets,Celtics,1,0,17.166666666666668,10,0,4,1,4,2,4,3,8,2,2,1,0,2
+22600349,2026-12-13,Regular Season,1641730.0,Noah Clowney,Nets,Celtics,1,0,28.183333333333334,9,3,2,0,1,2,4,2,5,3,4,1,2,1
+22600349,2026-12-13,Regular Season,1642874.0,Danny Wolf,Nets,Celtics,1,0,32.31666666666667,8,6,4,1,2,2,6,3,8,0,0,0,0,3
+22600349,2026-12-13,Regular Season,1629011.0,Mitchell Robinson,Celtics,Nets,0,1,27.633333333333333,7,7,0,3,4,0,0,3,4,1,2,1,2,2
+22600349,2026-12-13,Regular Season,1631199.0,Ron Harper Jr.,Celtics,Nets,0,1,12.566666666666666,6,1,0,0,0,2,3,2,3,0,0,0,0,0
+22600349,2026-12-13,Regular Season,201144.0,Mike Conley,Celtics,Nets,0,1,15.466666666666669,6,1,5,0,1,2,3,2,4,0,0,0,0,1
+22600349,2026-12-13,Regular Season,1641775.0,Jordan Walsh,Celtics,Nets,0,1,13.466666666666669,5,3,1,1,1,1,2,2,3,0,0,1,0,0
+22600349,2026-12-13,Regular Season,1642864.0,Hugo Gonzalez,Celtics,Nets,0,1,16.95,3,6,0,1,2,0,1,1,3,1,1,0,0,0
+22600349,2026-12-13,Regular Season,1631169.0,Josh Minott,Nets,Celtics,1,0,7.55,3,0,0,0,0,1,3,1,3,0,0,1,0,0
+22600349,2026-12-13,Regular Season,1629673.0,Jordan Poole,Nets,Celtics,1,0,7.6,3,1,2,0,1,1,2,1,3,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1643052.0,Chaney Johnson,Nets,Celtics,1,0,8.733333333333333,3,1,1,0,0,1,1,1,1,0,0,0,0,1
+22600349,2026-12-13,Regular Season,1630568.0,Luka Garza,Celtics,Nets,0,1,17.15,2,3,1,1,3,0,1,1,4,0,0,0,0,1
+22600349,2026-12-13,Regular Season,1643416.0,Chris Cenac Jr.,Celtics,Nets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1643548.0,Tyler Bilodeau,Nets,Celtics,1,0,5.033333333333333,0,2,0,0,0,0,2,0,2,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1631165.0,Keon Ellis,Nets,Celtics,1,0,9.65,0,1,0,0,0,0,2,0,2,0,0,0,0,1
+22600349,2026-12-13,Regular Season,1641759.0,Dillon Mitchell,Celtics,Nets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1642269.0,Devin Carter,Celtics,Nets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600349,2026-12-13,Regular Season,1642873.0,Amari Williams,Celtics,Nets,0,1,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+22600348,2026-12-12,Regular Season,1630166.0,Deni Avdija,Trail Blazers,Hawks,1,0,34.63333333333333,25,8,11,7,14,3,7,10,21,2,5,3,1,2
+22600348,2026-12-12,Regular Season,1629638.0,Nickeil Alexander-Walker,Hawks,Trail Blazers,0,1,34.36666666666667,24,3,2,4,9,3,8,7,17,7,7,2,1,1
+22600348,2026-12-12,Regular Season,1630168.0,Onyeka Okongwu,Hawks,Trail Blazers,0,1,24.633333333333333,22,5,3,6,7,2,6,8,13,4,4,0,0,0
+22600348,2026-12-12,Regular Season,1629630.0,Ja Morant,Trail Blazers,Hawks,1,0,38.91666666666666,20,1,7,5,9,2,4,7,13,4,4,1,0,6
+22600348,2026-12-12,Regular Season,1641739.0,Toumani Camara,Trail Blazers,Hawks,1,0,37.13333333333333,20,4,2,4,9,4,11,8,20,0,0,2,1,1
+22600348,2026-12-12,Regular Season,1630703.0,Scoot Henderson,Trail Blazers,Hawks,1,0,25.35,19,3,2,2,3,5,9,7,12,0,0,1,0,2
+22600348,2026-12-12,Regular Season,1629111.0,Jock Landale,Hawks,Trail Blazers,0,1,23.366666666666667,19,8,2,2,3,5,5,7,8,0,0,1,0,2
+22600348,2026-12-12,Regular Season,1643412.0,Kingston Flemings,Hawks,Trail Blazers,0,1,39.2,16,4,17,5,10,0,1,5,11,6,6,1,0,2
+22600348,2026-12-12,Regular Season,1643257.0,Jayson Kent,Trail Blazers,Hawks,1,0,26.383333333333333,14,4,0,0,0,4,10,4,10,2,2,0,0,1
+22600348,2026-12-12,Regular Season,1643544.0,Zuby Ejiofor,Hawks,Trail Blazers,0,1,26.9,13,8,0,3,3,2,5,5,8,1,2,0,0,2
+22600348,2026-12-12,Regular Season,1630598.0,Aaron Wiggins,Hawks,Trail Blazers,0,1,34.5,12,7,1,3,9,2,7,5,16,0,0,2,1,2
+22600348,2026-12-12,Regular Season,1642270.0,Donovan Clingan,Trail Blazers,Hawks,1,0,30.866666666666667,10,12,3,5,7,0,2,5,9,0,0,0,0,2
+22600348,2026-12-12,Regular Season,1630557.0,Corey Kispert,Hawks,Trail Blazers,0,1,20.4,10,8,1,1,3,2,6,3,9,2,3,0,0,1
+22600348,2026-12-12,Regular Season,1630552.0,Jalen Johnson,Hawks,Trail Blazers,0,1,9.316666666666666,3,1,2,1,3,0,1,1,4,1,2,0,0,1
+22600348,2026-12-12,Regular Season,1631321.0,Sidy Cissoko,Trail Blazers,Hawks,1,0,29.383333333333333,3,7,5,1,2,0,1,1,3,1,2,1,0,1
+22600348,2026-12-12,Regular Season,1630695.0,Micah Potter,Trail Blazers,Hawks,1,0,4.783333333333333,3,1,0,0,0,1,2,1,2,0,0,0,0,1
+22600348,2026-12-12,Regular Season,1630700.0,Dyson Daniels,Hawks,Trail Blazers,0,1,27.33333333333333,2,4,3,1,6,0,1,1,7,0,2,5,0,1
+22600348,2026-12-12,Regular Season,1642484.0,RayJ Dennis,Hawks,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,1642382.0,Branden Carlson,Trail Blazers,Hawks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,1642905.0,Hansen Yang,Trail Blazers,Hawks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,203081.0,Damian Lillard,Trail Blazers,Hawks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,201950.0,Jrue Holiday,Trail Blazers,Hawks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,1629057.0,Robert Williams III,Trail Blazers,Hawks,1,0,12.55,0,2,1,0,0,0,0,0,0,0,0,0,1,1
+22600348,2026-12-12,Regular Season,1630592.0,Jalen Wilson,Hawks,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,1627827.0,Dorian Finney-Smith,Hawks,Trail Blazers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600348,2026-12-12,Regular Season,1642959.0,Chris Youngblood,Trail Blazers,Hawks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600347,2026-12-12,Regular Season,1641729.0,Brice Sensabaugh,Jazz,Nuggets,1,0,29.98333333333333,35,9,0,6,7,6,10,12,17,5,7,0,0,2
+22600347,2026-12-12,Regular Season,1627750.0,Jamal Murray,Nuggets,Jazz,0,1,32.28333333333333,31,5,4,6,10,5,8,11,18,4,5,2,1,0
+22600347,2026-12-12,Regular Season,203999.0,Nikola Jokic,Nuggets,Jazz,0,1,29.78333333333333,19,5,10,9,13,0,1,9,14,1,1,3,0,4
+22600347,2026-12-12,Regular Season,1631128.0,Christian Braun,Nuggets,Jazz,0,1,29.216666666666665,19,2,2,3,5,3,5,6,10,4,4,0,0,1
+22600347,2026-12-12,Regular Season,1631124.0,Julian Strawther,Nuggets,Jazz,0,1,15.7,17,5,1,4,5,2,5,6,10,3,3,0,0,2
+22600347,2026-12-12,Regular Season,203994.0,Jusuf Nurkic,Jazz,Nuggets,1,0,24.75,15,11,6,5,5,1,1,6,6,2,4,2,0,4
+22600347,2026-12-12,Regular Season,1629661.0,Cameron Johnson,Nuggets,Jazz,0,1,23.2,13,5,8,1,2,2,6,3,8,5,6,2,2,1
+22600347,2026-12-12,Regular Season,1641718.0,Keyonte George,Jazz,Nuggets,1,0,32.2,12,2,8,5,8,0,4,5,12,2,2,1,0,3
+22600347,2026-12-12,Regular Season,1643408.0,Darryn Peterson,Jazz,Nuggets,1,0,33.8,11,1,4,3,7,1,7,4,14,2,2,1,0,2
+22600347,2026-12-12,Regular Season,1628374.0,Lauri Markkanen,Jazz,Nuggets,1,0,23.23333333333333,9,4,2,3,5,0,6,3,11,3,3,1,0,3
+22600347,2026-12-12,Regular Season,1629004.0,Svi Mykhailiuk,Jazz,Nuggets,1,0,17.783333333333335,9,0,1,0,1,3,5,3,6,0,0,0,0,0
+22600347,2026-12-12,Regular Season,201942.0,DeMar DeRozan,Nuggets,Jazz,0,1,21.0,9,1,4,3,7,0,0,3,7,3,4,0,0,1
+22600347,2026-12-12,Regular Season,1642350.0,Trevon Brazile,Nuggets,Jazz,0,1,22.4,9,4,2,1,1,2,4,3,5,1,4,1,2,0
+22600347,2026-12-12,Regular Season,1628963.0,Marvin Bagley III,Nuggets,Jazz,0,1,14.783333333333331,8,2,0,4,6,0,2,4,8,0,0,2,0,0
+22600347,2026-12-12,Regular Season,1642846.0,Ace Bailey,Jazz,Nuggets,1,0,18.133333333333333,8,3,0,4,7,0,4,4,11,0,0,1,0,2
+22600347,2026-12-12,Regular Season,1642271.0,Kyle Filipowski,Jazz,Nuggets,1,0,4.516666666666667,7,1,1,2,4,1,1,3,5,0,0,0,0,1
+22600347,2026-12-12,Regular Season,1630560.0,Cam Thomas,Jazz,Nuggets,1,0,8.5,7,1,1,1,3,1,1,2,4,2,2,0,0,0
+22600347,2026-12-12,Regular Season,1629637.0,Jaxson Hayes,Jazz,Nuggets,1,0,18.73333333333333,5,9,1,1,2,0,0,1,2,3,4,0,0,1
+22600347,2026-12-12,Regular Season,1642948.0,Ryan Nembhard,Nuggets,Jazz,0,1,15.716666666666669,5,0,3,0,1,1,2,1,3,2,2,3,0,1
+22600347,2026-12-12,Regular Season,203932.0,Aaron Gordon,Nuggets,Jazz,0,1,25.6,5,4,3,1,1,1,2,2,3,0,0,1,1,0
+22600347,2026-12-12,Regular Season,1642268.0,Isaiah Collier,Jazz,Nuggets,1,0,10.266666666666667,3,1,5,0,1,1,1,1,2,0,0,0,0,0
+22600347,2026-12-12,Regular Season,1630192.0,Zeke Nnaji,Nuggets,Jazz,0,1,3.45,2,0,0,1,1,0,0,1,1,0,0,0,1,0
+22600347,2026-12-12,Regular Season,1628964.0,Mo Bamba,Jazz,Nuggets,1,0,4.516666666666667,2,1,1,1,1,0,0,1,1,0,0,0,0,0
+22600347,2026-12-12,Regular Season,1643813.0,Alpha Diallo,Nuggets,Jazz,0,1,3.45,0,1,0,0,0,0,1,0,1,0,0,0,0,0
+22600347,2026-12-12,Regular Season,1629006.0,Josh Okogie,Jazz,Nuggets,1,0,13.583333333333334,0,2,3,0,0,0,2,0,2,0,0,0,0,2
+22600347,2026-12-12,Regular Season,1626145.0,Tyus Jones,Nuggets,Jazz,0,1,3.45,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1630538.0,Bones Hyland,Timberwolves,Suns,0,1,33.78333333333333,28,5,6,3,4,7,14,10,18,1,1,1,0,4
+22600346,2026-12-12,Regular Season,1628415.0,Dillon Brooks,Suns,Timberwolves,1,0,30.95,28,4,1,8,13,3,6,11,19,3,3,1,0,3
+22600346,2026-12-12,Regular Season,1628970.0,Miles Bridges,Suns,Timberwolves,1,0,29.416666666666668,26,6,2,8,8,2,3,10,11,4,4,1,1,1
+22600346,2026-12-12,Regular Season,1630228.0,Jonathan Kuminga,Timberwolves,Suns,0,1,35.28333333333333,25,6,2,4,7,5,7,9,14,2,2,0,0,1
+22600346,2026-12-12,Regular Season,1642389.0,Zyon Pullin,Timberwolves,Suns,0,1,25.133333333333333,25,1,4,7,7,1,2,8,9,8,13,2,0,0
+22600346,2026-12-12,Regular Season,1630245.0,Ayo Dosunmu,Timberwolves,Suns,0,1,35.68333333333333,23,2,8,3,8,4,5,7,13,5,6,0,0,1
+22600346,2026-12-12,Regular Season,1626164.0,Devin Booker,Suns,Timberwolves,1,0,36.11666666666667,22,0,3,6,12,1,5,7,17,7,10,1,0,4
+22600346,2026-12-12,Regular Season,203497.0,Rudy Gobert,Timberwolves,Suns,0,1,35.1,12,9,6,5,10,0,0,5,10,2,5,1,3,0
+22600346,2026-12-12,Regular Season,1630183.0,Jaden McDaniels,Timberwolves,Suns,0,1,29.8,11,4,4,4,6,1,3,5,9,0,0,0,0,2
+22600346,2026-12-12,Regular Season,1630692.0,Jordan Goodwin,Suns,Timberwolves,1,0,22.466666666666665,10,2,2,2,3,2,3,4,6,0,0,0,1,0
+22600346,2026-12-12,Regular Season,1627749.0,Dejounte Murray,Suns,Timberwolves,1,0,19.7,8,6,4,2,8,0,0,2,8,4,5,0,0,1
+22600346,2026-12-12,Regular Season,1643520.0,Koa Peat,Suns,Timberwolves,1,0,14.233333333333333,8,2,1,3,5,0,0,3,5,2,2,0,0,0
+22600346,2026-12-12,Regular Season,1631123.0,Jamaree Bouyea,Suns,Timberwolves,1,0,3.2,7,0,1,3,3,0,0,3,3,1,1,0,0,0
+22600346,2026-12-12,Regular Season,1631221.0,Collin Gillespie,Suns,Timberwolves,1,0,26.58333333333333,6,3,8,0,2,2,5,2,7,0,0,1,0,2
+22600346,2026-12-12,Regular Season,1641780.0,Johni Broome,Timberwolves,Suns,0,1,12.9,5,3,0,2,3,0,0,2,3,1,1,1,0,2
+22600346,2026-12-12,Regular Season,1626168.0,Trey Lyles,Timberwolves,Suns,0,1,28.8,2,6,0,1,4,0,3,1,7,0,0,2,0,0
+22600346,2026-12-12,Regular Season,1642345.0,Oso Ighodaro,Suns,Timberwolves,1,0,13.65,2,2,1,1,2,0,0,1,2,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1642853.0,Rasheer Fleming,Suns,Timberwolves,1,0,3.2,2,0,0,1,2,0,0,1,2,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1642866.0,Joan Beringer,Timberwolves,Suns,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1642912.0,Isaiah Evans,Timberwolves,Suns,0,1,1.75,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1642863.0,Khaman Maluach,Suns,Timberwolves,1,0,18.8,0,5,0,0,1,0,1,0,2,0,0,0,2,0
+22600346,2026-12-12,Regular Season,1642346.0,Ryan Dunn,Suns,Timberwolves,1,0,18.5,0,2,2,0,0,0,1,0,1,0,0,1,1,1
+22600346,2026-12-12,Regular Season,1641740.0,Jaylen Clark,Timberwolves,Suns,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1642262.0,Cody Williams,Timberwolves,Suns,0,1,1.75,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600346,2026-12-12,Regular Season,1630311.0,Pat Spencer,Suns,Timberwolves,1,0,3.2,0,0,1,0,0,0,0,0,0,0,0,2,0,0
+22600345,2026-12-12,Regular Season,1628973.0,Jalen Brunson,Knicks,Heat,0,0,36.55,24,3,6,7,17,2,9,9,26,4,7,2,0,3
+22600345,2026-12-12,Regular Season,203507.0,Giannis Antetokounmpo,Heat,Knicks,1,1,32.733333333333334,23,17,7,9,17,1,2,10,19,2,7,1,1,6
+22600345,2026-12-12,Regular Season,1628384.0,OG Anunoby,Knicks,Heat,0,0,25.666666666666668,21,8,1,0,4,7,13,7,17,0,0,1,1,1
+22600345,2026-12-12,Regular Season,1643553.0,Ryan Conwell,Heat,Knicks,1,1,28.416666666666668,17,4,0,1,1,4,8,5,9,3,6,1,0,2
+22600345,2026-12-12,Regular Season,1628969.0,Mikal Bridges,Knicks,Heat,0,0,37.53333333333333,16,7,4,0,2,4,9,4,11,4,6,1,3,1
+22600345,2026-12-12,Regular Season,202691.0,Klay Thompson,Heat,Knicks,1,1,21.5,15,1,0,1,1,3,10,4,11,4,6,1,2,2
+22600345,2026-12-12,Regular Season,1630558.0,Davion Mitchell,Heat,Knicks,1,1,37.75,15,1,7,5,8,1,6,6,14,2,2,2,1,2
+22600345,2026-12-12,Regular Season,1626157.0,Karl-Anthony Towns,Knicks,Heat,0,0,30.683333333333334,15,15,1,6,9,0,2,6,11,3,3,0,1,2
+22600345,2026-12-12,Regular Season,1626171.0,Bobby Portis Jr.,Heat,Knicks,1,1,15.483333333333333,12,7,0,0,2,4,6,4,8,0,0,0,0,1
+22600345,2026-12-12,Regular Season,1642278.0,Tyler Kolek,Knicks,Heat,0,0,16.916666666666668,11,1,4,4,6,1,2,5,8,0,0,1,0,0
+22600345,2026-12-12,Regular Season,1628389.0,Bam Adebayo,Heat,Knicks,1,1,31.166666666666668,11,14,2,3,6,0,3,3,9,5,6,0,0,2
+22600345,2026-12-12,Regular Season,1631107.0,Nikola Jovic,Heat,Knicks,1,1,16.616666666666667,6,4,1,0,0,2,4,2,4,0,0,0,1,1
+22600345,2026-12-12,Regular Season,203952.0,Andrew Wiggins,Heat,Knicks,1,1,19.066666666666663,5,0,0,1,2,1,3,2,5,0,0,3,0,1
+22600345,2026-12-12,Regular Season,1642885.0,Mohamed Diawara,Knicks,Heat,0,0,11.35,3,0,2,0,0,1,2,1,2,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1629013.0,Landry Shamet,Knicks,Heat,0,0,25.95,3,2,1,0,2,1,7,1,9,0,0,1,0,1
+22600345,2026-12-12,Regular Season,203083.0,Andre Drummond,Knicks,Heat,0,0,11.783333333333331,2,5,0,1,4,0,0,1,4,0,0,0,2,1
+22600345,2026-12-12,Regular Season,1628404.0,Josh Hart,Knicks,Heat,0,0,32.35,2,5,1,1,3,0,2,1,5,0,0,1,0,0
+22600345,2026-12-12,Regular Season,1630164.0,James Wiseman,Knicks,Heat,0,0,5.633333333333333,1,3,0,0,1,0,0,0,1,1,2,0,0,1
+22600345,2026-12-12,Regular Season,1630208.0,Nick Richards,Heat,Knicks,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1642359.0,Pacome Dadiet,Knicks,Heat,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,203501.0,Tim Hardaway Jr.,Heat,Knicks,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1631323.0,Simone Fontecchio,Heat,Knicks,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1642066.0,Myron Gardner,Heat,Knicks,1,1,27.016666666666666,0,7,3,0,0,0,2,0,2,0,0,0,1,0
+22600345,2026-12-12,Regular Season,1642352.0,Keshad Johnson,Heat,Knicks,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1630631.0,Jose Alvarado,Knicks,Heat,0,0,5.583333333333333,0,0,0,0,1,0,2,0,3,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1643621.0,Tre Donaldson,Heat,Knicks,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1642261.0,Dalton Knecht,Knicks,Heat,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600345,2026-12-12,Regular Season,1630696.0,Dru Smith,Heat,Knicks,1,1,10.25,0,1,0,0,0,0,3,0,3,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1628378.0,Donovan Mitchell,Cavaliers,Warriors,1,0,37.18333333333333,38,4,4,9,15,6,10,15,25,2,3,1,0,4
+22600344,2026-12-12,Regular Season,1642865.0,Yaxel Lendeborg,Warriors,Cavaliers,0,1,35.75,27,7,9,9,13,3,7,12,20,0,0,2,2,3
+22600344,2026-12-12,Regular Season,1630596.0,Evan Mobley,Cavaliers,Warriors,1,0,35.55,25,10,4,10,12,1,4,11,16,2,8,2,0,2
+22600344,2026-12-12,Regular Season,201939.0,Stephen Curry,Warriors,Cavaliers,0,1,30.28333333333333,24,4,2,6,7,3,9,9,16,3,3,0,0,2
+22600344,2026-12-12,Regular Season,1641764.0,Brandin Podziemski,Warriors,Cavaliers,0,1,37.25,24,6,6,4,5,4,5,8,10,4,4,1,0,1
+22600344,2026-12-12,Regular Season,201935.0,James Harden,Cavaliers,Warriors,1,0,36.53333333333333,16,3,9,1,2,3,8,4,10,5,5,2,0,2
+22600344,2026-12-12,Regular Season,1629646.0,Charles Bassey,Warriors,Cavaliers,0,1,24.15,12,8,3,4,5,0,0,4,5,4,6,1,1,2
+22600344,2026-12-12,Regular Season,1629001.0,De'Anthony Melton,Warriors,Cavaliers,0,1,23.916666666666668,10,2,3,1,3,2,4,3,7,2,3,2,1,3
+22600344,2026-12-12,Regular Season,1631212.0,Peyton Watson,Cavaliers,Warriors,1,0,31.1,7,4,4,3,3,0,4,3,7,1,2,1,0,2
+22600344,2026-12-12,Regular Season,1643509.0,Meleek Thomas,Cavaliers,Warriors,1,0,21.05,6,3,2,3,5,0,3,3,8,0,0,1,0,0
+22600344,2026-12-12,Regular Season,1627777.0,Georges Niang,Warriors,Cavaliers,0,1,17.6,6,2,0,0,2,2,3,2,5,0,0,0,0,2
+22600344,2026-12-12,Regular Season,1630611.0,Gui Santos,Warriors,Cavaliers,0,1,24.683333333333334,6,1,4,1,2,0,4,1,6,4,6,0,0,2
+22600344,2026-12-12,Regular Season,1630241.0,Sam Merrill,Cavaliers,Warriors,1,0,27.816666666666663,6,4,2,2,3,0,5,2,8,2,2,4,2,2
+22600344,2026-12-12,Regular Season,201143.0,Al Horford,Warriors,Cavaliers,0,1,21.433333333333334,5,4,2,1,2,1,3,2,5,0,0,0,1,2
+22600344,2026-12-12,Regular Season,1628386.0,Jarrett Allen,Cavaliers,Warriors,1,0,24.2,4,3,0,2,3,0,0,2,3,0,0,0,0,1
+22600344,2026-12-12,Regular Season,1630314.0,Brandon Williams,Warriors,Cavaliers,0,1,12.933333333333334,2,0,0,0,1,0,0,0,1,2,4,0,0,1
+22600344,2026-12-12,Regular Season,1641807.0,Norchad Omier,Cavaliers,Warriors,1,0,15.333333333333334,2,5,2,1,2,0,2,1,4,0,0,1,0,1
+22600344,2026-12-12,Regular Season,1643113.0,Zack Austin,Cavaliers,Warriors,1,0,4.983333333333333,2,0,0,0,0,0,3,0,3,2,2,1,1,0
+22600344,2026-12-12,Regular Season,203110.0,Draymond Green,Warriors,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1643633.0,Graham Ike,Warriors,Cavaliers,0,1,2.183333333333333,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1641854.0,Craig Porter Jr.,Cavaliers,Warriors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1642878.0,Tyrese Proctor,Cavaliers,Warriors,1,0,6.25,0,0,0,0,0,0,2,0,2,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1642954.0,Will Richard,Warriors,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1642502.0,Malevy Leons,Warriors,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1627780.0,Gary Payton II,Warriors,Cavaliers,0,1,9.816666666666666,0,4,2,0,0,0,1,0,1,0,0,2,0,2
+22600344,2026-12-12,Regular Season,1628418.0,Thomas Bryant,Cavaliers,Warriors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1643018.0,LJ Cryer,Warriors,Cavaliers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1626209.0,Mario Hezonja,Cavaliers,Warriors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600344,2026-12-12,Regular Season,1642281.0,Jaylon Tyson,Cavaliers,Warriors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600343,2026-12-12,Regular Season,1630178.0,Tyrese Maxey,76ers,Magic,1,0,34.43333333333333,29,1,2,7,10,0,5,7,15,15,18,3,1,1
+22600343,2026-12-12,Regular Season,1630591.0,Jalen Suggs,Magic,76ers,0,1,27.35,22,5,4,3,7,5,12,8,19,1,2,1,1,4
+22600343,2026-12-12,Regular Season,1630217.0,Desmond Bane,Magic,76ers,0,1,36.3,20,4,4,1,3,4,6,5,9,6,7,1,1,3
+22600343,2026-12-12,Regular Season,1630532.0,Franz Wagner,Magic,76ers,0,1,18.366666666666667,18,2,6,7,11,0,0,7,11,4,4,1,0,2
+22600343,2026-12-12,Regular Season,2544.0,LeBron James,76ers,Magic,1,0,33.06666666666667,16,4,5,3,6,3,6,6,12,1,3,0,1,2
+22600343,2026-12-12,Regular Season,1641783.0,Tristan da Silva,Magic,76ers,0,1,31.916666666666668,15,3,2,0,2,5,10,5,12,0,0,1,0,1
+22600343,2026-12-12,Regular Season,1629645.0,Kevin Porter Jr.,Magic,76ers,0,1,16.916666666666668,14,1,2,3,5,0,0,3,5,8,9,1,0,4
+22600343,2026-12-12,Regular Season,203954.0,Joel Embiid,76ers,Magic,1,0,35.083333333333336,14,11,5,4,13,0,0,4,13,6,7,1,1,3
+22600343,2026-12-12,Regular Season,203484.0,Kentavious Caldwell-Pope,76ers,Magic,1,0,29.866666666666667,11,2,2,1,2,3,6,4,8,0,0,2,1,0
+22600343,2026-12-12,Regular Season,1641710.0,Anthony Black,Magic,76ers,0,1,29.683333333333334,10,8,6,2,5,2,5,4,10,0,0,1,0,0
+22600343,2026-12-12,Regular Season,1629014.0,Anfernee Simons,76ers,Magic,1,0,24.383333333333333,9,2,0,0,2,3,8,3,10,0,0,0,0,1
+22600343,2026-12-12,Regular Season,1642845.0,VJ Edgecombe,76ers,Magic,1,0,37.6,9,5,6,4,9,0,3,4,12,1,2,3,1,2
+22600343,2026-12-12,Regular Season,1631230.0,Dominick Barlow,76ers,Magic,1,0,13.55,6,2,1,3,5,0,1,3,6,0,2,0,1,0
+22600343,2026-12-12,Regular Season,1629048.0,Goga Bitadze,Magic,76ers,0,1,27.53333333333333,6,11,2,3,5,0,1,3,6,0,0,1,2,2
+22600343,2026-12-12,Regular Season,1628976.0,Wendell Carter Jr.,Magic,76ers,0,1,31.133333333333333,6,10,1,2,3,0,1,2,4,2,3,0,1,1
+22600343,2026-12-12,Regular Season,1642859.0,Jase Richardson,Magic,76ers,0,1,2.25,4,0,0,2,2,0,0,2,2,0,0,0,0,0
+22600343,2026-12-12,Regular Season,1628975.0,Jevon Carter,Magic,76ers,0,1,5.633333333333333,3,0,1,0,0,0,1,0,1,3,3,1,0,0
+22600343,2026-12-12,Regular Season,1641737.0,Adem Bona,76ers,Magic,1,0,8.35,2,6,0,0,1,0,0,0,1,2,2,0,0,0
+22600343,2026-12-12,Regular Season,1629605.0,Tacko Fall,76ers,Magic,1,0,4.566666666666666,2,2,0,1,1,0,0,1,1,0,0,0,1,2
+22600343,2026-12-12,Regular Season,1642889.0,Labaron Philon Jr.,76ers,Magic,1,0,3.15,2,0,0,1,1,0,0,1,1,0,0,0,0,0
+22600343,2026-12-12,Regular Season,1631288.0,Jamal Cain,Magic,76ers,0,1,2.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600343,2026-12-12,Regular Season,202696.0,Nikola Vucevic,Magic,76ers,0,1,10.683333333333334,0,5,1,0,0,0,3,0,3,0,0,0,0,0
+22600343,2026-12-12,Regular Season,1642348.0,Justin Edwards,76ers,Magic,1,0,8.583333333333334,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+22600343,2026-12-12,Regular Season,1631133.0,Jabari Walker,76ers,Magic,1,0,7.366666666666666,0,3,1,0,1,0,0,0,1,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1641706.0,Brandon Miller,Hornets,Wizards,0,1,36.13333333333333,25,9,1,5,7,4,10,9,17,3,3,1,2,1
+22600342,2026-12-12,Regular Season,1629632.0,Coby White,Hornets,Wizards,0,1,33.03333333333333,16,2,8,4,11,2,9,6,20,2,2,2,1,3
+22600342,2026-12-12,Regular Season,1629027.0,Trae Young,Wizards,Hornets,1,0,34.166666666666664,16,1,4,4,10,2,6,6,16,2,2,0,1,2
+22600342,2026-12-12,Regular Season,1642259.0,Alex Sarr,Wizards,Hornets,1,0,26.966666666666665,13,4,4,5,7,1,3,6,10,0,1,0,3,1
+22600342,2026-12-12,Regular Season,1642273.0,Kyshawn George,Wizards,Hornets,1,0,32.7,12,7,5,1,5,2,6,3,11,4,4,3,2,4
+22600342,2026-12-12,Regular Season,203471.0,Dennis Schroder,Hornets,Wizards,0,1,21.133333333333333,12,1,2,1,3,2,3,3,6,4,4,0,0,1
+22600342,2026-12-12,Regular Season,203076.0,Anthony Davis,Wizards,Hornets,1,0,32.3,12,11,2,5,12,0,0,5,12,2,3,3,3,1
+22600342,2026-12-12,Regular Season,1643407.0,AJ Dybantsa,Wizards,Hornets,1,0,35.18333333333333,12,10,1,4,10,0,3,4,13,4,4,0,1,4
+22600342,2026-12-12,Regular Season,1631217.0,Moussa Diabate,Hornets,Wizards,0,1,29.666666666666668,11,10,1,5,8,0,0,5,8,1,2,2,1,1
+22600342,2026-12-12,Regular Season,1643515.0,Christian Anderson,Hornets,Wizards,0,1,20.75,10,4,1,2,5,2,3,4,8,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1628960.0,Grayson Allen,Hornets,Wizards,0,1,26.883333333333333,10,5,1,1,4,2,6,3,10,2,3,0,1,1
+22600342,2026-12-12,Regular Season,1642848.0,Tre Johnson,Wizards,Hornets,1,0,15.366666666666667,10,1,1,2,2,2,4,4,6,0,0,0,0,1
+22600342,2026-12-12,Regular Season,1629675.0,Naz Reid,Hornets,Wizards,0,1,32.35,8,14,1,0,3,2,7,2,10,2,2,2,0,5
+22600342,2026-12-12,Regular Season,1641731.0,Bilal Coulibaly,Wizards,Hornets,1,0,21.58333333333333,7,2,0,1,4,1,3,2,7,2,2,0,0,1
+22600342,2026-12-12,Regular Season,1642860.0,Will Riley,Wizards,Hornets,1,0,20.33333333333333,6,1,0,0,0,2,3,2,3,0,0,0,1,0
+22600342,2026-12-12,Regular Season,1641750.0,Ryan Kalkbrenner,Hornets,Wizards,0,1,12.916666666666666,2,2,0,1,3,0,0,1,3,0,0,0,1,0
+22600342,2026-12-12,Regular Season,203114.0,Khris Middleton,Wizards,Hornets,1,0,21.4,2,6,3,1,3,0,0,1,3,0,0,3,0,2
+22600342,2026-12-12,Regular Season,1629684.0,Grant Williams,Hornets,Wizards,0,1,19.166666666666668,2,4,4,1,2,0,2,1,4,0,0,0,1,4
+22600342,2026-12-12,Regular Season,1642275.0,Tidjane Salaun,Hornets,Wizards,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1629028.0,Deandre Ayton,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1626220.0,Royce O'Neale,Hornets,Wizards,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1630544.0,Tre Mann,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1642883.0,Sion James,Hornets,Wizards,0,1,7.983333333333333,0,1,1,0,1,0,2,0,3,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1643590.0,Felix Okpara,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1642578.0,John Ukomadu,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1642267.0,Bub Carrington,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600342,2026-12-12,Regular Season,1630264.0,Anthony Gill,Wizards,Hornets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600341,2026-12-12,Regular Season,1642285.0,Cam Spencer,Grizzlies,Bucks,1,1,29.383333333333333,25,3,8,5,9,5,7,10,16,0,0,2,0,2
+22600341,2026-12-12,Regular Season,1642907.0,Cedric Coward,Grizzlies,Bucks,1,1,30.25,25,11,7,2,6,6,11,8,17,3,3,0,1,4
+22600341,2026-12-12,Regular Season,1631170.0,Jaime Jaquez Jr.,Bucks,Grizzlies,0,0,31.216666666666665,22,0,3,6,7,3,8,9,15,1,2,0,1,1
+22600341,2026-12-12,Regular Season,1641744.0,Zach Edey,Grizzlies,Bucks,1,1,23.383333333333333,19,8,2,7,8,0,0,7,8,5,5,0,0,1
+22600341,2026-12-12,Regular Season,1642914.0,Javon Small,Grizzlies,Bucks,1,1,18.616666666666667,17,5,9,3,5,3,5,6,10,2,2,1,0,2
+22600341,2026-12-12,Regular Season,1629639.0,Tyler Herro,Bucks,Grizzlies,0,0,31.75,17,1,4,3,7,3,10,6,17,2,2,1,0,3
+22600341,2026-12-12,Regular Season,1643415.0,Brayden Burries,Bucks,Grizzlies,0,0,24.916666666666668,14,1,4,3,9,2,4,5,13,2,3,5,0,1
+22600341,2026-12-12,Regular Season,1642276.0,Kel'el Ware,Bucks,Grizzlies,0,0,26.83333333333333,13,9,0,4,6,1,5,5,11,2,2,1,1,0
+22600341,2026-12-12,Regular Season,1631250.0,Pete Nance,Bucks,Grizzlies,0,0,28.85,12,3,3,0,1,4,5,4,6,0,0,2,1,0
+22600341,2026-12-12,Regular Season,1630191.0,Isaiah Stewart,Grizzlies,Bucks,1,1,19.216666666666665,10,4,0,3,6,1,2,4,8,1,2,1,1,1
+22600341,2026-12-12,Regular Season,1642377.0,Jaylen Wells,Grizzlies,Bucks,1,1,19.6,8,4,3,1,2,2,3,3,5,0,0,0,0,2
+22600341,2026-12-12,Regular Season,1631200.0,Kris Murray,Grizzlies,Bucks,1,1,28.216666666666665,8,9,3,2,2,1,1,3,3,1,2,1,1,2
+22600341,2026-12-12,Regular Season,203924.0,Jerami Grant,Grizzlies,Bucks,1,1,17.166666666666668,7,1,2,1,4,1,4,2,8,2,3,0,0,0
+22600341,2026-12-12,Regular Season,1642504.0,Cormac Ryan,Bucks,Grizzlies,0,0,5.35,6,2,1,0,1,2,2,2,3,0,0,0,0,1
+22600341,2026-12-12,Regular Season,1641707.0,Taylor Hendricks,Grizzlies,Bucks,1,1,21.48333333333333,6,2,0,3,5,0,3,3,8,0,1,0,1,0
+22600341,2026-12-12,Regular Season,1631260.0,AJ Green,Bucks,Grizzlies,0,0,15.3,6,1,2,0,0,2,5,2,5,0,0,0,0,1
+22600341,2026-12-12,Regular Season,1630590.0,Scotty Pippen Jr.,Grizzlies,Bucks,1,1,14.05,6,3,3,2,2,0,2,2,4,2,4,0,0,1
+22600341,2026-12-12,Regular Season,1631157.0,Ryan Rollins,Bucks,Grizzlies,0,0,19.73333333333333,5,2,2,1,5,1,2,2,7,0,0,1,1,2
+22600341,2026-12-12,Regular Season,1643417.0,Nate Ament,Bucks,Grizzlies,0,0,22.9,4,4,0,1,1,0,3,1,4,2,2,0,0,1
+22600341,2026-12-12,Regular Season,1641765.0,Olivier-Maxence Prosper,Grizzlies,Bucks,1,1,3.7,3,0,0,1,2,0,0,1,2,1,1,0,0,0
+22600341,2026-12-12,Regular Season,1631172.0,Ousmane Dieng,Bucks,Grizzlies,0,0,16.85,2,1,5,1,1,0,2,1,3,0,0,0,0,1
+22600341,2026-12-12,Regular Season,1630579.0,Jericho Sims,Bucks,Grizzlies,0,0,11.666666666666666,2,6,1,1,2,0,0,1,2,0,0,0,0,1
+22600341,2026-12-12,Regular Season,1642366.0,Quinten Post,Grizzlies,Bucks,1,1,3.7,2,1,0,1,1,0,0,1,1,0,0,0,0,0
+22600341,2026-12-12,Regular Season,1627747.0,Caris LeVert,Bucks,Grizzlies,0,0,4.633333333333333,0,0,1,0,1,0,0,0,1,0,0,0,0,1
+22600341,2026-12-12,Regular Season,1642942.0,Jahmai Mashack,Grizzlies,Bucks,1,1,11.233333333333333,0,2,1,0,0,0,0,0,0,0,0,1,0,1
+62600001,2026-12-11,Emirates NBA Cup,1641705.0,Victor Wembanyama,Spurs,Celtics,0,0,0.0,30,14,1,10,13,2,9,12,22,4,6,1,0,1
+62600001,2026-12-11,Emirates NBA Cup,202331.0,Paul George,Celtics,Spurs,1,1,0.0,22,6,5,4,8,4,9,8,17,2,2,1,0,1
+62600001,2026-12-11,Emirates NBA Cup,1628401.0,Derrick White,Celtics,Spurs,1,1,0.0,19,4,2,1,5,4,8,5,13,5,5,1,0,0
+62600001,2026-12-11,Emirates NBA Cup,1642264.0,Stephon Castle,Spurs,Celtics,0,0,0.0,15,5,5,2,5,3,10,5,15,2,4,0,0,1
+62600001,2026-12-11,Emirates NBA Cup,1631248.0,Baylor Scheierman,Celtics,Spurs,1,1,0.0,14,10,2,1,4,4,7,5,11,0,0,1,1,0
+62600001,2026-12-11,Emirates NBA Cup,1628369.0,Jayson Tatum,Celtics,Spurs,1,1,0.0,14,18,7,5,14,0,7,5,21,4,5,0,0,1
+62600001,2026-12-11,Emirates NBA Cup,1630170.0,Devin Vassell,Spurs,Celtics,0,0,0.0,13,6,3,1,3,3,6,4,9,2,3,0,0,1
+62600001,2026-12-11,Emirates NBA Cup,1642844.0,Dylan Harper,Spurs,Celtics,0,0,0.0,11,4,7,5,11,0,3,5,14,1,1,0,0,3
+62600001,2026-12-11,Emirates NBA Cup,1642868.0,Carter Bryant,Spurs,Celtics,0,0,0.0,7,3,0,2,2,1,2,3,4,0,0,0,2,0
+62600001,2026-12-11,Emirates NBA Cup,1629674.0,Neemias Queta,Celtics,Spurs,1,1,0.0,7,5,3,2,8,1,1,3,9,0,2,0,0,1
+62600001,2026-12-11,Emirates NBA Cup,1630202.0,Payton Pritchard,Celtics,Spurs,1,1,0.0,7,1,2,2,6,1,7,3,13,0,0,1,1,1
+62600001,2026-12-11,Emirates NBA Cup,1629011.0,Mitchell Robinson,Celtics,Spurs,1,1,0.0,6,6,0,3,4,0,0,3,4,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1630577.0,Julian Champagnie,Spurs,Celtics,0,0,0.0,5,5,3,1,1,1,4,2,5,0,0,0,1,1
+62600001,2026-12-11,Emirates NBA Cup,1628368.0,De'Aaron Fox,Spurs,Celtics,0,0,0.0,3,5,5,0,6,1,2,1,8,0,0,0,0,2
+62600001,2026-12-11,Emirates NBA Cup,1641775.0,Jordan Walsh,Celtics,Spurs,1,1,0.0,3,0,1,0,0,1,4,1,4,0,0,0,1,0
+62600001,2026-12-11,Emirates NBA Cup,1630573.0,Sam Hauser,Celtics,Spurs,1,1,0.0,2,3,0,1,2,0,4,1,6,0,0,1,0,1
+62600001,2026-12-11,Emirates NBA Cup,203084.0,Harrison Barnes,Spurs,Celtics,0,0,0.0,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1631199.0,Ron Harper Jr.,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1643551.0,Ja'Kobi Gillespie,Spurs,Celtics,0,0,0.0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1642357.0,David Jones Garcia,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1643416.0,Chris Cenac Jr.,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1641759.0,Dillon Mitchell,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1629640.0,Keldon Johnson,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1643542.0,Tarris Reed Jr.,Spurs,Celtics,0,0,0.0,0,2,0,0,0,0,0,0,0,0,0,0,0,2
+62600001,2026-12-11,Emirates NBA Cup,1630568.0,Luka Garza,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,202699.0,Tobias Harris,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1628436.0,Luke Kornet,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1629162.0,Jordan McLaughlin,Spurs,Celtics,0,0,0.0,0,1,0,0,1,0,0,0,1,0,0,0,1,0
+62600001,2026-12-11,Emirates NBA Cup,201144.0,Mike Conley,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1642269.0,Devin Carter,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1642864.0,Hugo Gonzalez,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1643576.0,Maliq Brown,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1643519.0,Jayden Quaintance,Spurs,Celtics,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+62600001,2026-12-11,Emirates NBA Cup,1642873.0,Amari Williams,Celtics,Spurs,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,201142.0,Kevin Durant,Rockets,Clippers,0,1,33.86666666666667,33,3,8,6,10,5,10,11,20,6,6,1,1,1
+22601226,2026-12-10,Regular Season,1629636.0,Darius Garland,Clippers,Rockets,1,0,34.43333333333333,22,1,7,6,9,3,6,9,15,1,2,0,0,1
+22601226,2026-12-10,Regular Season,1630578.0,Alperen Sengun,Rockets,Clippers,0,1,32.86666666666667,21,10,11,8,11,0,2,8,13,5,7,0,0,6
+22601226,2026-12-10,Regular Season,1627742.0,Brandon Ingram,Clippers,Rockets,1,0,35.0,18,4,8,3,6,2,4,5,10,6,6,0,0,5
+22601226,2026-12-10,Regular Season,1631095.0,Jabari Smith Jr.,Rockets,Clippers,0,1,30.366666666666667,17,5,1,0,4,5,10,5,14,2,3,0,1,0
+22601226,2026-12-10,Regular Season,1642394.0,Baba Miller,Clippers,Rockets,1,0,13.8,16,2,0,6,6,0,1,6,7,4,6,0,0,1
+22601226,2026-12-10,Regular Season,1629060.0,Rui Hachimura,Clippers,Rockets,1,0,30.48333333333333,16,11,0,2,6,3,5,5,11,3,4,1,0,1
+22601226,2026-12-10,Regular Season,1642263.0,Reed Sheppard,Rockets,Clippers,0,1,17.783333333333335,14,2,1,1,2,4,7,5,9,0,0,1,0,1
+22601226,2026-12-10,Regular Season,1641708.0,Amen Thompson,Rockets,Clippers,0,1,27.466666666666665,12,8,1,4,8,0,1,4,9,4,6,2,0,1
+22601226,2026-12-10,Regular Season,1631106.0,Tari Eason,Rockets,Clippers,0,1,22.866666666666667,11,6,0,1,2,3,4,4,6,0,0,2,2,1
+22601226,2026-12-10,Regular Season,1643413.0,Keaton Wagler,Clippers,Rockets,1,0,16.416666666666668,10,8,1,1,5,1,4,2,9,5,6,1,0,2
+22601226,2026-12-10,Regular Season,1627832.0,Fred VanVleet,Rockets,Clippers,0,1,28.883333333333333,8,3,6,0,0,2,6,2,6,2,2,0,0,2
+22601226,2026-12-10,Regular Season,201572.0,Brook Lopez,Clippers,Rockets,1,0,22.933333333333334,7,2,1,2,4,0,1,2,5,3,4,1,1,0
+22601226,2026-12-10,Regular Season,1630543.0,Isaiah Jackson,Clippers,Rockets,1,0,11.266666666666667,7,3,0,3,4,0,0,3,4,1,1,0,1,1
+22601226,2026-12-10,Regular Season,203500.0,Steven Adams,Rockets,Clippers,0,1,14.516666666666667,6,6,0,3,5,0,0,3,5,0,3,0,0,0
+22601226,2026-12-10,Regular Season,1642920.0,Kobe Sanders,Clippers,Rockets,1,0,14.2,6,1,0,0,0,2,4,2,4,0,0,0,0,0
+22601226,2026-12-10,Regular Season,1627884.0,Derrick Jones Jr.,Clippers,Rockets,1,0,25.466666666666665,6,6,3,3,7,0,2,3,9,0,0,1,0,1
+22601226,2026-12-10,Regular Season,1629622.0,Max Strus,Clippers,Rockets,1,0,21.016666666666666,5,4,1,1,3,1,6,2,9,0,0,0,0,0
+22601226,2026-12-10,Regular Season,203935.0,Marcus Smart,Rockets,Clippers,0,1,18.883333333333333,3,3,3,1,3,0,3,1,6,1,2,1,2,1
+22601226,2026-12-10,Regular Season,203992.0,Bogdan Bogdanovic,Rockets,Clippers,0,1,10.05,2,2,2,0,0,0,2,0,2,2,2,1,0,0
+22601226,2026-12-10,Regular Season,1630256.0,Jae'Sean Tate,Rockets,Clippers,0,1,0.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,1629618.0,Jalen Pickett,Clippers,Rockets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,1643570.0,Bruce Thornton,Rockets,Clippers,0,1,0.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,1641711.0,Gradey Dick,Clippers,Rockets,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,203991.0,Clint Capela,Rockets,Clippers,0,1,0.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601226,2026-12-10,Regular Season,1627739.0,Kris Dunn,Clippers,Rockets,1,0,14.983333333333333,0,3,4,0,3,0,3,0,6,0,0,2,0,1
+22601226,2026-12-10,Regular Season,1642384.0,Isaiah Crawford,Rockets,Clippers,0,1,0.6166666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1643411.0,Darius Acuff Jr.,Kings,Timberwolves,1,1,40.55,29,8,7,5,17,4,10,9,27,7,7,1,0,4
+22601225,2026-12-10,Regular Season,1629631.0,De'Andre Hunter,Kings,Timberwolves,1,1,37.43333333333333,25,4,1,6,8,3,7,9,15,4,5,1,0,3
+22601225,2026-12-10,Regular Season,1630245.0,Ayo Dosunmu,Timberwolves,Kings,0,0,34.983333333333334,21,5,2,8,11,1,7,9,18,2,2,1,2,2
+22601225,2026-12-10,Regular Season,1630538.0,Bones Hyland,Timberwolves,Kings,0,0,24.933333333333334,21,3,1,0,3,6,12,6,15,3,4,0,0,2
+22601225,2026-12-10,Regular Season,1631099.0,Keegan Murray,Kings,Timberwolves,1,1,37.71666666666667,15,9,2,4,8,2,6,6,14,1,1,2,1,1
+22601225,2026-12-10,Regular Season,1630545.0,Terrence Shannon Jr,Timberwolves,Kings,0,0,24.23333333333333,13,0,2,0,2,3,7,3,9,4,4,0,0,4
+22601225,2026-12-10,Regular Season,1642389.0,Zyon Pullin,Timberwolves,Kings,0,0,16.8,12,3,1,4,6,0,0,4,6,4,5,2,0,1
+22601225,2026-12-10,Regular Season,1642875.0,Maxime Raynaud,Kings,Timberwolves,1,1,18.6,11,3,2,5,8,0,0,5,8,1,2,1,0,1
+22601225,2026-12-10,Regular Season,203497.0,Rudy Gobert,Timberwolves,Kings,0,0,36.03333333333333,11,13,1,3,8,0,0,3,8,5,9,1,1,1
+22601225,2026-12-10,Regular Season,1626168.0,Trey Lyles,Timberwolves,Kings,0,0,23.28333333333333,10,7,1,2,2,2,6,4,8,0,0,1,2,3
+22601225,2026-12-10,Regular Season,1630228.0,Jonathan Kuminga,Timberwolves,Kings,0,0,28.433333333333334,9,4,2,1,3,1,5,2,8,4,6,0,1,0
+22601225,2026-12-10,Regular Season,1643567.0,Emanuel Sharp,Kings,Timberwolves,1,1,11.433333333333334,9,1,0,1,2,1,2,2,4,4,4,1,0,0
+22601225,2026-12-10,Regular Season,1630173.0,Precious Achiuwa,Kings,Timberwolves,1,1,20.366666666666667,9,7,1,3,7,0,0,3,7,3,4,1,0,1
+22601225,2026-12-10,Regular Season,1630183.0,Jaden McDaniels,Timberwolves,Kings,0,0,39.333333333333336,7,5,7,3,9,0,2,3,11,1,2,6,1,4
+22601225,2026-12-10,Regular Season,1627734.0,Domantas Sabonis,Kings,Timberwolves,1,1,29.08333333333333,5,13,1,2,5,0,0,2,5,1,2,0,1,3
+22601225,2026-12-10,Regular Season,1628370.0,Malik Monk,Kings,Timberwolves,1,1,12.133333333333333,4,1,1,2,2,0,3,2,5,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1641778.0,Leaky Black,Kings,Timberwolves,1,1,15.416666666666666,2,2,0,0,0,0,1,0,1,2,2,3,1,0
+22601225,2026-12-10,Regular Season,1641780.0,Johni Broome,Timberwolves,Kings,0,0,11.966666666666669,2,5,0,1,2,0,1,1,3,0,1,0,0,0
+22601225,2026-12-10,Regular Season,1642928.0,Dylan Cardwell,Kings,Timberwolves,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1631342.0,Daeqwon Plowden,Kings,Timberwolves,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1642912.0,Isaiah Evans,Timberwolves,Kings,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1642284.0,Alex Karaban,Kings,Timberwolves,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1642866.0,Joan Beringer,Timberwolves,Kings,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601225,2026-12-10,Regular Season,1629216.0,Gabe Vincent,Kings,Timberwolves,1,1,17.266666666666666,0,0,3,0,1,0,3,0,4,0,0,0,0,2
+22601225,2026-12-10,Regular Season,1642262.0,Cody Williams,Timberwolves,Kings,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1630559.0,Austin Reaves,Lakers,Jazz,1,0,35.333333333333336,34,3,7,14,21,0,5,14,26,6,8,4,0,5
+22601224,2026-12-10,Regular Season,1641718.0,Keyonte George,Jazz,Lakers,0,1,35.55,26,4,13,6,8,4,8,10,16,2,2,2,0,6
+22601224,2026-12-10,Regular Season,1628374.0,Lauri Markkanen,Jazz,Lakers,0,1,29.28333333333333,24,5,0,4,7,3,7,7,14,7,7,0,0,1
+22601224,2026-12-10,Regular Season,1629656.0,Quentin Grimes,Lakers,Jazz,1,0,39.333333333333336,24,2,3,5,9,2,8,7,17,8,11,1,0,3
+22601224,2026-12-10,Regular Season,1629637.0,Jaxson Hayes,Jazz,Lakers,0,1,26.0,19,2,4,8,8,0,0,8,8,3,6,0,1,3
+22601224,2026-12-10,Regular Season,1629012.0,Collin Sexton,Lakers,Jazz,1,0,19.866666666666667,16,3,2,4,4,1,7,5,11,5,6,0,0,1
+22601224,2026-12-10,Regular Season,1642846.0,Ace Bailey,Jazz,Lakers,0,1,36.16666666666666,14,2,1,4,7,2,4,6,11,0,0,1,1,1
+22601224,2026-12-10,Regular Season,1641729.0,Brice Sensabaugh,Jazz,Lakers,0,1,24.1,13,3,3,2,5,3,9,5,14,0,0,0,1,1
+22601224,2026-12-10,Regular Season,1631117.0,Walker Kessler,Lakers,Jazz,1,0,34.916666666666664,12,12,4,4,4,0,0,4,4,4,12,2,1,1
+22601224,2026-12-10,Regular Season,1630572.0,Sandro Mamukelashvili,Lakers,Jazz,1,0,17.166666666666668,10,1,0,2,3,2,4,4,7,0,0,1,0,0
+22601224,2026-12-10,Regular Season,1629680.0,Matisse Thybulle,Lakers,Jazz,1,0,26.166666666666668,10,5,3,2,2,1,5,3,7,3,3,4,0,2
+22601224,2026-12-10,Regular Season,203994.0,Jusuf Nurkic,Jazz,Lakers,0,1,22.0,8,11,6,4,4,0,1,4,5,0,0,2,0,6
+22601224,2026-12-10,Regular Season,1630560.0,Cam Thomas,Jazz,Lakers,0,1,18.3,8,4,3,4,5,0,1,4,6,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1643408.0,Darryn Peterson,Jazz,Lakers,0,1,34.016666666666666,6,5,5,2,8,0,0,2,8,2,2,3,0,4
+22601224,2026-12-10,Regular Season,1630533.0,Ziaire Williams,Lakers,Jazz,1,0,20.55,5,2,0,1,1,1,5,2,6,0,0,0,1,3
+22601224,2026-12-10,Regular Season,1643721.0,Carson Cooper,Lakers,Jazz,1,0,12.983333333333333,4,4,4,1,2,0,0,1,2,2,2,1,0,1
+22601224,2026-12-10,Regular Season,1642271.0,Kyle Filipowski,Jazz,Lakers,0,1,8.3,2,2,0,1,1,0,0,1,1,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1642876.0,Adou Thiero,Lakers,Jazz,1,0,9.416666666666666,2,2,0,1,2,0,1,1,3,0,0,0,1,0
+22601224,2026-12-10,Regular Season,1631222.0,Jake LaRavia,Lakers,Jazz,1,0,24.266666666666666,2,4,3,1,3,0,0,1,3,0,0,6,0,0
+22601224,2026-12-10,Regular Season,1628964.0,Mo Bamba,Jazz,Lakers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1642355.0,Bronny James,Lakers,Jazz,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1629020.0,Jarred Vanderbilt,Lakers,Jazz,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1629006.0,Josh Okogie,Jazz,Lakers,0,1,6.283333333333333,0,0,0,0,1,0,1,0,2,0,0,1,1,3
+22601224,2026-12-10,Regular Season,1630702.0,Jaden Hardy,Lakers,Jazz,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1642268.0,Isaiah Collier,Jazz,Lakers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1626172.0,Kevon Looney,Lakers,Jazz,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601224,2026-12-10,Regular Season,1643418.0,Cameron Carr,Lakers,Jazz,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1642865.0,Yaxel Lendeborg,Warriors,Nuggets,1,1,32.88333333333333,25,9,8,11,11,0,2,11,13,3,3,1,0,3
+22601223,2026-12-10,Regular Season,201939.0,Stephen Curry,Warriors,Nuggets,1,1,26.9,23,1,6,1,3,6,12,7,15,3,3,2,1,5
+22601223,2026-12-10,Regular Season,1641764.0,Brandin Podziemski,Warriors,Nuggets,1,1,33.31666666666667,23,7,7,6,6,3,3,9,9,2,4,1,0,2
+22601223,2026-12-10,Regular Season,203999.0,Nikola Jokic,Nuggets,Warriors,0,0,31.58333333333333,18,4,7,4,6,2,7,6,13,4,4,0,1,5
+22601223,2026-12-10,Regular Season,1631124.0,Julian Strawther,Nuggets,Warriors,0,0,22.75,17,5,2,4,5,3,6,7,11,0,0,0,0,1
+22601223,2026-12-10,Regular Season,1627750.0,Jamal Murray,Nuggets,Warriors,0,0,37.48333333333333,17,2,7,5,9,1,6,6,15,4,4,2,2,1
+22601223,2026-12-10,Regular Season,1630611.0,Gui Santos,Warriors,Nuggets,1,1,24.05,16,1,6,1,1,4,6,5,7,2,2,1,0,1
+22601223,2026-12-10,Regular Season,1642350.0,Trevon Brazile,Nuggets,Warriors,0,0,20.216666666666665,15,1,0,4,4,1,2,5,6,4,5,1,0,0
+22601223,2026-12-10,Regular Season,201942.0,DeMar DeRozan,Nuggets,Warriors,0,0,23.316666666666663,15,2,3,4,6,0,0,4,6,7,7,1,0,0
+22601223,2026-12-10,Regular Season,1629646.0,Charles Bassey,Warriors,Nuggets,1,1,21.066666666666663,14,9,0,7,11,0,0,7,11,0,0,0,0,3
+22601223,2026-12-10,Regular Season,1629661.0,Cameron Johnson,Nuggets,Warriors,0,0,20.53333333333333,13,1,0,2,3,3,8,5,11,0,0,0,0,2
+22601223,2026-12-10,Regular Season,201143.0,Al Horford,Warriors,Nuggets,1,1,22.116666666666667,12,4,4,0,1,4,6,4,7,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1630314.0,Brandon Williams,Warriors,Nuggets,1,1,17.916666666666668,12,3,2,4,9,1,3,5,12,1,1,1,0,1
+22601223,2026-12-10,Regular Season,1631128.0,Christian Braun,Nuggets,Warriors,0,0,30.23333333333333,10,4,4,3,4,1,6,4,10,1,2,1,0,2
+22601223,2026-12-10,Regular Season,1627777.0,Georges Niang,Warriors,Nuggets,1,1,24.216666666666665,9,3,4,3,6,1,4,4,10,0,2,0,0,1
+22601223,2026-12-10,Regular Season,1643018.0,LJ Cryer,Warriors,Nuggets,1,1,2.7,6,0,0,0,0,2,3,2,3,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1628963.0,Marvin Bagley III,Nuggets,Warriors,0,0,12.45,5,3,0,1,2,1,1,2,3,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1630192.0,Zeke Nnaji,Nuggets,Warriors,0,0,3.966666666666667,3,0,0,0,0,0,0,0,0,3,6,0,0,0
+22601223,2026-12-10,Regular Season,1643813.0,Alpha Diallo,Nuggets,Warriors,0,0,3.966666666666667,2,1,0,1,1,0,0,1,1,0,1,0,1,0
+22601223,2026-12-10,Regular Season,1642954.0,Will Richard,Warriors,Nuggets,1,1,17.733333333333334,2,4,0,1,1,0,1,1,2,0,0,0,1,0
+22601223,2026-12-10,Regular Season,203932.0,Aaron Gordon,Nuggets,Warriors,0,0,18.116666666666667,2,3,5,1,3,0,0,1,3,0,0,1,0,1
+22601223,2026-12-10,Regular Season,1642502.0,Malevy Leons,Warriors,Nuggets,1,1,2.7,0,2,2,0,1,0,1,0,2,0,0,0,0,0
+22601223,2026-12-10,Regular Season,203110.0,Draymond Green,Warriors,Nuggets,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1627780.0,Gary Payton II,Warriors,Nuggets,1,1,14.4,0,3,1,0,1,0,1,0,2,0,0,0,1,1
+22601223,2026-12-10,Regular Season,1626145.0,Tyus Jones,Nuggets,Warriors,0,0,3.966666666666667,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1629001.0,De'Anthony Melton,Warriors,Nuggets,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601223,2026-12-10,Regular Season,1642948.0,Ryan Nembhard,Nuggets,Warriors,0,0,11.416666666666666,0,2,2,0,1,0,2,0,3,0,0,1,0,1
+22601222,2026-12-10,Regular Season,1628415.0,Dillon Brooks,Suns,Thunder,1,0,36.46666666666667,33,3,2,6,11,5,6,11,17,6,6,0,0,3
+22601222,2026-12-10,Regular Season,1628983.0,Shai Gilgeous-Alexander,Thunder,Suns,0,1,33.266666666666666,25,9,2,5,18,3,6,8,24,6,6,0,1,2
+22601222,2026-12-10,Regular Season,1642349.0,Ajay Mitchell,Thunder,Suns,0,1,31.95,25,3,4,8,15,1,2,9,17,6,6,0,0,3
+22601222,2026-12-10,Regular Season,1642892.0,Bennett Stirtz,Thunder,Suns,0,1,22.816666666666663,20,3,1,5,7,3,5,8,12,1,2,2,0,0
+22601222,2026-12-10,Regular Season,1642272.0,Jared McCain,Thunder,Suns,0,1,33.916666666666664,20,1,1,6,8,2,5,8,13,2,2,1,0,0
+22601222,2026-12-10,Regular Season,1626164.0,Devin Booker,Suns,Thunder,1,0,39.0,19,3,7,4,10,1,4,5,14,8,9,1,0,2
+22601222,2026-12-10,Regular Season,1630692.0,Jordan Goodwin,Suns,Thunder,1,0,24.266666666666666,14,8,0,4,8,2,7,6,15,0,0,1,0,1
+22601222,2026-12-10,Regular Season,1627749.0,Dejounte Murray,Suns,Thunder,1,0,17.866666666666667,12,2,2,3,6,1,2,4,8,3,3,2,0,1
+22601222,2026-12-10,Regular Season,1628970.0,Miles Bridges,Suns,Thunder,1,0,24.683333333333334,11,3,2,4,6,1,6,5,12,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1628392.0,Isaiah Hartenstein,Thunder,Suns,0,1,29.03333333333333,10,12,2,5,7,0,1,5,8,0,0,0,2,2
+22601222,2026-12-10,Regular Season,1643530.0,Aday Mara,Thunder,Suns,0,1,24.5,10,12,2,4,7,0,0,4,7,2,4,0,0,1
+22601222,2026-12-10,Regular Season,1629026.0,Kenrich Williams,Thunder,Suns,0,1,24.33333333333333,8,5,1,1,3,2,6,3,9,0,0,1,0,1
+22601222,2026-12-10,Regular Season,1642346.0,Ryan Dunn,Suns,Thunder,1,0,19.683333333333334,5,6,1,1,1,1,3,2,4,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1627936.0,Alex Caruso,Thunder,Suns,0,1,28.133333333333333,5,4,2,0,1,1,4,1,5,2,2,0,1,2
+22601222,2026-12-10,Regular Season,1642863.0,Khaman Maluach,Suns,Thunder,1,0,27.516666666666666,4,9,0,1,7,0,0,1,7,2,4,2,0,1
+22601222,2026-12-10,Regular Season,1631221.0,Collin Gillespie,Suns,Thunder,1,0,26.716666666666665,3,0,3,0,1,1,2,1,3,0,0,1,0,3
+22601222,2026-12-10,Regular Season,1642345.0,Oso Ighodaro,Suns,Thunder,1,0,18.666666666666668,3,4,2,1,4,0,0,1,4,1,2,0,0,1
+22601222,2026-12-10,Regular Season,1642964.0,Brooks Barnhizer,Thunder,Suns,0,1,1.2833333333333332,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1630311.0,Pat Spencer,Suns,Thunder,1,0,1.2833333333333332,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1642877.0,Micah Peavy,Thunder,Suns,0,1,1.2833333333333332,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1631123.0,Jamaree Bouyea,Suns,Thunder,1,0,1.2833333333333332,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1643520.0,Koa Peat,Suns,Thunder,1,0,1.2833333333333332,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1642260.0,Nikola Topic,Thunder,Suns,0,1,1.2833333333333332,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1642363.0,Nique Clifford,Thunder,Suns,0,1,8.2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22601222,2026-12-10,Regular Season,1642853.0,Rasheer Fleming,Suns,Thunder,1,0,1.2833333333333332,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1630166.0,Deni Avdija,Trail Blazers,Mavericks,0,0,32.583333333333336,27,9,4,6,10,3,10,9,20,6,8,2,0,11
+22601228,2026-12-10,Regular Season,1642843.0,Cooper Flagg,Mavericks,Trail Blazers,1,1,37.05,25,8,10,8,12,0,3,8,15,9,10,3,0,5
+22601228,2026-12-10,Regular Season,1629655.0,Daniel Gafford,Mavericks,Trail Blazers,1,1,31.2,22,9,1,7,9,2,2,9,11,2,3,4,4,2
+22601228,2026-12-10,Regular Season,202681.0,Kyrie Irving,Mavericks,Trail Blazers,1,1,34.63333333333333,18,4,6,6,11,0,5,6,16,6,7,0,1,0
+22601228,2026-12-10,Regular Season,1641739.0,Toumani Camara,Trail Blazers,Mavericks,0,0,31.83333333333333,17,4,3,2,5,4,10,6,15,1,2,0,3,1
+22601228,2026-12-10,Regular Season,1629023.0,P.J. Washington,Mavericks,Trail Blazers,1,1,28.316666666666663,15,5,0,1,1,3,5,4,6,4,4,1,1,2
+22601228,2026-12-10,Regular Season,1631321.0,Sidy Cissoko,Trail Blazers,Mavericks,0,0,26.9,14,2,3,1,4,4,7,5,11,0,0,2,1,2
+22601228,2026-12-10,Regular Season,1629630.0,Ja Morant,Trail Blazers,Mavericks,0,0,32.21666666666667,12,3,0,4,10,0,6,4,16,4,5,2,0,3
+22601228,2026-12-10,Regular Season,1630583.0,Santi Aldama,Mavericks,Trail Blazers,1,1,20.78333333333333,10,3,1,2,4,2,2,4,6,0,0,2,0,2
+22601228,2026-12-10,Regular Season,1643516.0,Morez Johnson Jr.,Mavericks,Trail Blazers,1,1,18.016666666666666,9,2,2,3,7,0,1,3,8,3,4,1,0,1
+22601228,2026-12-10,Regular Season,1630230.0,Naji Marshall,Mavericks,Trail Blazers,1,1,19.03333333333333,9,1,1,3,3,1,2,4,5,0,0,2,0,0
+22601228,2026-12-10,Regular Season,1630703.0,Scoot Henderson,Trail Blazers,Mavericks,0,0,21.1,9,3,3,2,4,1,6,3,10,2,2,1,0,1
+22601228,2026-12-10,Regular Season,1642383.0,Walter Clayton Jr.,Mavericks,Trail Blazers,1,1,3.5,8,0,0,1,1,2,2,3,3,0,0,0,1,1
+22601228,2026-12-10,Regular Season,1628997.0,Caleb Martin,Mavericks,Trail Blazers,1,1,15.9,7,3,2,1,3,1,3,2,6,2,2,0,0,1
+22601228,2026-12-10,Regular Season,1642270.0,Donovan Clingan,Trail Blazers,Mavericks,0,0,27.383333333333333,6,10,3,3,6,0,2,3,8,0,0,0,1,1
+22601228,2026-12-10,Regular Season,1642258.0,Zaccharie Risacher,Mavericks,Trail Blazers,1,1,15.266666666666667,3,1,1,0,1,1,2,1,3,0,0,3,0,1
+22601228,2026-12-10,Regular Season,1643257.0,Jayson Kent,Trail Blazers,Mavericks,0,0,8.466666666666667,3,1,0,0,0,1,2,1,2,0,0,0,0,1
+22601228,2026-12-10,Regular Season,1631108.0,Max Christie,Mavericks,Trail Blazers,1,1,13.866666666666667,3,1,1,0,1,1,4,1,5,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1629057.0,Robert Williams III,Trail Blazers,Mavericks,0,0,18.95,3,10,0,1,3,0,0,1,3,1,2,0,2,0
+22601228,2026-12-10,Regular Season,1642910.0,John Tonje,Trail Blazers,Mavericks,0,0,4.933333333333334,2,1,0,1,2,0,3,1,5,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1630695.0,Micah Potter,Trail Blazers,Mavericks,0,0,16.45,2,5,2,1,2,0,2,1,4,0,0,0,0,2
+22601228,2026-12-10,Regular Season,1642382.0,Branden Carlson,Trail Blazers,Mavericks,0,0,4.933333333333334,0,2,1,0,0,0,2,0,2,0,0,0,1,1
+22601228,2026-12-10,Regular Season,203081.0,Damian Lillard,Trail Blazers,Mavericks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1641724.0,Jett Howard,Mavericks,Trail Blazers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1630619.0,Moussa Cisse,Mavericks,Trail Blazers,1,1,2.45,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1643588.0,Tobi Lawal,Mavericks,Trail Blazers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1631204.0,Marcus Sasser,Mavericks,Trail Blazers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,201950.0,Jrue Holiday,Trail Blazers,Mavericks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601228,2026-12-10,Regular Season,1642959.0,Chris Youngblood,Trail Blazers,Mavericks,0,0,14.266666666666667,0,2,0,0,1,0,4,0,5,0,0,0,0,3
+22601221,2026-12-10,Regular Season,1630567.0,Scottie Barnes,Raptors,Bucks,0,1,37.766666666666666,27,6,11,12,23,0,2,12,25,3,5,2,3,2
+22601221,2026-12-10,Regular Season,1629639.0,Tyler Herro,Bucks,Raptors,1,0,38.18333333333333,25,5,7,3,8,5,8,8,16,4,4,0,0,5
+22601221,2026-12-10,Regular Season,1642419.0,Jamison Battle,Raptors,Bucks,0,1,21.8,23,2,0,1,1,7,12,8,13,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1631170.0,Jaime Jaquez Jr.,Bucks,Raptors,1,0,32.1,20,7,5,5,6,2,4,7,10,4,6,1,0,2
+22601221,2026-12-10,Regular Season,1643417.0,Nate Ament,Bucks,Raptors,1,0,24.616666666666667,19,5,2,4,4,1,1,5,5,8,10,0,1,3
+22601221,2026-12-10,Regular Season,1629628.0,RJ Barrett,Raptors,Bucks,0,1,22.8,17,3,3,5,8,2,5,7,13,1,4,0,0,1
+22601221,2026-12-10,Regular Season,1630193.0,Immanuel Quickley,Raptors,Bucks,0,1,34.766666666666666,16,7,11,2,3,3,9,5,12,3,3,1,0,2
+22601221,2026-12-10,Regular Season,1642867.0,Collin Murray-Boyles,Raptors,Bucks,0,1,25.1,15,5,1,4,7,1,1,5,8,4,4,0,1,1
+22601221,2026-12-10,Regular Season,1643415.0,Brayden Burries,Bucks,Raptors,1,0,25.95,13,8,2,3,4,1,3,4,7,4,4,1,0,2
+22601221,2026-12-10,Regular Season,1642347.0,Jamal Shead,Raptors,Bucks,0,1,21.05,10,2,4,3,4,1,2,4,6,1,2,0,0,1
+22601221,2026-12-10,Regular Season,1627751.0,Jakob Poeltl,Raptors,Bucks,0,1,22.716666666666665,10,9,0,4,8,0,0,4,8,2,2,2,0,0
+22601221,2026-12-10,Regular Season,1631250.0,Pete Nance,Bucks,Raptors,1,0,22.066666666666663,10,3,1,2,2,2,5,4,7,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1628398.0,Kyle Kuzma,Bucks,Raptors,1,0,26.416666666666668,10,2,2,2,4,1,2,3,6,3,6,0,0,1
+22601221,2026-12-10,Regular Season,1642276.0,Kel'el Ware,Bucks,Raptors,1,0,27.83333333333333,9,10,1,0,7,3,5,3,12,0,0,0,2,1
+22601221,2026-12-10,Regular Season,1631260.0,AJ Green,Bucks,Raptors,1,0,14.883333333333333,5,1,1,0,0,1,2,1,2,2,2,0,0,0
+22601221,2026-12-10,Regular Season,1642266.0,Ja'Kobe Walter,Raptors,Bucks,0,1,32.85,5,3,3,0,3,1,4,1,7,2,2,1,0,0
+22601221,2026-12-10,Regular Season,1642918.0,Alijah Martin,Raptors,Bucks,0,1,5.166666666666667,5,1,0,0,0,1,1,1,1,2,2,0,0,0
+22601221,2026-12-10,Regular Season,1631172.0,Ousmane Dieng,Bucks,Raptors,1,0,11.366666666666667,4,1,1,0,2,1,2,1,4,1,2,0,0,1
+22601221,2026-12-10,Regular Season,1631157.0,Ryan Rollins,Bucks,Raptors,1,0,16.583333333333332,4,1,2,2,4,0,3,2,7,0,0,1,0,1
+22601221,2026-12-10,Regular Season,1643512.0,Allen Graves,Raptors,Bucks,0,1,15.983333333333333,2,3,1,1,2,0,2,1,4,0,0,0,1,0
+22601221,2026-12-10,Regular Season,1630579.0,Jericho Sims,Bucks,Raptors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1642881.0,Bogoljub Markovic,Bucks,Raptors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601221,2026-12-10,Regular Season,203937.0,Kyle Anderson,Raptors,Bucks,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1642857.0,Kasparas Jakucionis,Bucks,Raptors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1627747.0,Caris LeVert,Bucks,Raptors,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601221,2026-12-10,Regular Season,1642927.0,Nate Bittle,Raptors,Bucks,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601220,2026-12-10,Regular Season,203507.0,Giannis Antetokounmpo,Heat,Cavaliers,1,1,27.383333333333333,21,4,7,8,11,0,2,8,13,5,8,2,2,2
+22601220,2026-12-10,Regular Season,1628389.0,Bam Adebayo,Heat,Cavaliers,1,1,23.166666666666668,20,11,6,3,5,3,3,6,8,5,6,1,1,0
+22601220,2026-12-10,Regular Season,201935.0,James Harden,Cavaliers,Heat,0,0,25.866666666666667,20,5,4,6,11,2,3,8,14,2,2,2,0,5
+22601220,2026-12-10,Regular Season,1628378.0,Donovan Mitchell,Cavaliers,Heat,0,0,28.966666666666665,20,5,3,7,10,2,6,9,16,0,0,1,0,1
+22601220,2026-12-10,Regular Season,1643553.0,Ryan Conwell,Heat,Cavaliers,1,1,19.4,19,0,1,2,3,5,9,7,12,0,0,0,0,2
+22601220,2026-12-10,Regular Season,202691.0,Klay Thompson,Heat,Cavaliers,1,1,22.666666666666668,12,4,5,0,3,4,8,4,11,0,0,1,0,0
+22601220,2026-12-10,Regular Season,203952.0,Andrew Wiggins,Heat,Cavaliers,1,1,21.65,12,3,3,1,2,2,3,3,5,4,4,1,1,0
+22601220,2026-12-10,Regular Season,1642281.0,Jaylon Tyson,Cavaliers,Heat,0,0,29.216666666666665,10,3,2,1,5,2,7,3,12,2,2,2,1,4
+22601220,2026-12-10,Regular Season,1626171.0,Bobby Portis Jr.,Heat,Cavaliers,1,1,20.95,10,5,0,2,5,2,3,4,8,0,0,0,0,3
+22601220,2026-12-10,Regular Season,1641796.0,Pelle Larsson,Heat,Cavaliers,1,1,22.666666666666668,10,1,1,4,4,0,2,4,6,2,2,1,1,0
+22601220,2026-12-10,Regular Season,1641807.0,Norchad Omier,Cavaliers,Heat,0,0,16.916666666666668,8,9,1,1,3,1,1,2,4,3,3,0,0,2
+22601220,2026-12-10,Regular Season,1630208.0,Nick Richards,Heat,Cavaliers,1,1,6.783333333333333,8,3,1,3,4,0,0,3,4,2,2,0,0,2
+22601220,2026-12-10,Regular Season,1631107.0,Nikola Jovic,Heat,Cavaliers,1,1,12.683333333333334,8,2,3,1,1,2,3,3,4,0,0,0,0,0
+22601220,2026-12-10,Regular Season,1630558.0,Davion Mitchell,Heat,Cavaliers,1,1,23.55,7,3,5,2,2,1,6,3,8,0,0,0,0,2
+22601220,2026-12-10,Regular Season,1628386.0,Jarrett Allen,Cavaliers,Heat,0,0,23.633333333333333,7,4,1,3,5,0,0,3,5,1,2,0,1,1
+22601220,2026-12-10,Regular Season,1631323.0,Simone Fontecchio,Heat,Cavaliers,1,1,7.75,6,0,1,0,0,2,3,2,3,0,0,0,1,0
+22601220,2026-12-10,Regular Season,1630696.0,Dru Smith,Heat,Cavaliers,1,1,22.633333333333333,6,4,6,1,3,0,0,1,3,4,4,5,1,1
+22601220,2026-12-10,Regular Season,1643113.0,Zack Austin,Cavaliers,Heat,0,0,9.266666666666667,6,0,0,0,1,1,1,1,2,3,3,0,0,0
+22601220,2026-12-10,Regular Season,1642878.0,Tyrese Proctor,Cavaliers,Heat,0,0,26.9,6,4,1,3,7,0,2,3,9,0,0,0,0,3
+22601220,2026-12-10,Regular Season,1626209.0,Mario Hezonja,Cavaliers,Heat,0,0,14.683333333333334,4,5,1,2,6,0,4,2,10,0,0,0,0,2
+22601220,2026-12-10,Regular Season,1630241.0,Sam Merrill,Cavaliers,Heat,0,0,18.35,4,1,1,2,2,0,3,2,5,0,0,0,0,1
+22601220,2026-12-10,Regular Season,1631212.0,Peyton Watson,Cavaliers,Heat,0,0,21.516666666666666,2,4,1,1,5,0,4,1,9,0,0,1,0,1
+22601220,2026-12-10,Regular Season,1630596.0,Evan Mobley,Cavaliers,Heat,0,0,24.683333333333334,2,6,1,1,7,0,1,1,8,0,0,0,1,2
+22601220,2026-12-10,Regular Season,1628418.0,Thomas Bryant,Cavaliers,Heat,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601220,2026-12-10,Regular Season,1642066.0,Myron Gardner,Heat,Cavaliers,1,1,2.783333333333333,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601220,2026-12-10,Regular Season,1642352.0,Keshad Johnson,Heat,Cavaliers,1,1,5.933333333333334,0,2,0,0,0,0,1,0,1,0,0,0,0,1
+22601220,2026-12-10,Regular Season,203501.0,Tim Hardaway Jr.,Heat,Cavaliers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601219,2026-12-10,Regular Season,203944.0,Julius Randle,Nets,Pelicans,1,1,42.0,32,6,4,12,16,1,8,13,24,5,5,3,0,5
+22601219,2026-12-10,Regular Season,1629627.0,Zion Williamson,Pelicans,Nets,0,0,39.06666666666667,31,5,6,9,15,1,3,10,18,10,11,4,1,4
+22601219,2026-12-10,Regular Season,1643414.0,Mikel Brown Jr.,Nets,Pelicans,1,1,33.71666666666667,29,1,5,5,8,5,9,10,17,4,5,0,0,4
+22601219,2026-12-10,Regular Season,1630530.0,Trey Murphy III,Pelicans,Nets,0,0,38.85,22,5,2,2,5,5,9,7,14,3,4,1,0,1
+22601219,2026-12-10,Regular Season,1642874.0,Danny Wolf,Nets,Pelicans,1,1,33.266666666666666,21,12,5,0,1,6,10,6,11,3,4,1,1,1
+22601219,2026-12-10,Regular Season,1629008.0,Michael Porter Jr.,Nets,Pelicans,1,1,42.083333333333336,21,13,2,6,8,3,8,9,16,0,0,1,1,3
+22601219,2026-12-10,Regular Season,1642852.0,Derik Queen,Pelicans,Nets,0,0,24.48333333333333,14,5,1,7,10,0,0,7,10,0,0,2,1,3
+22601219,2026-12-10,Regular Season,1630224.0,Jalen Green,Pelicans,Nets,0,0,36.38333333333333,12,4,4,3,8,2,6,5,14,0,2,1,0,1
+22601219,2026-12-10,Regular Season,1630180.0,Saddiq Bey,Pelicans,Nets,0,0,32.416666666666664,11,5,2,1,1,3,8,4,9,0,0,4,1,3
+22601219,2026-12-10,Regular Season,1641730.0,Noah Clowney,Nets,Pelicans,1,1,30.65,9,3,1,1,2,2,3,3,5,1,1,0,1,0
+22601219,2026-12-10,Regular Season,1629673.0,Jordan Poole,Pelicans,Nets,0,0,16.6,8,3,3,0,0,1,5,1,5,5,5,0,0,0
+22601219,2026-12-10,Regular Season,1642274.0,Yves Missi,Pelicans,Nets,0,0,14.9,7,5,0,3,4,0,0,3,4,1,2,0,1,0
+22601219,2026-12-10,Regular Season,1642856.0,Egor Demin,Nets,Pelicans,1,1,16.916666666666668,5,0,2,1,3,0,4,1,7,3,3,1,0,3
+22601219,2026-12-10,Regular Season,1642847.0,Jeremiah Fears,Pelicans,Nets,0,0,24.33333333333333,4,2,2,1,6,0,2,1,8,2,2,0,0,0
+22601219,2026-12-10,Regular Season,1630570.0,Trendon Watford,Pelicans,Nets,0,0,8.983333333333333,4,0,0,1,1,0,1,1,2,2,2,1,0,1
+22601219,2026-12-10,Regular Season,1630529.0,Herbert Jones,Pelicans,Nets,0,0,28.98333333333333,3,3,1,0,2,1,2,1,4,0,0,0,0,1
+22601219,2026-12-10,Regular Season,1641761.0,Grant Nelson,Nets,Pelicans,1,1,15.683333333333334,2,3,5,1,2,0,0,1,2,0,0,0,1,2
+22601219,2026-12-10,Regular Season,1630549.0,Day'Ron Sharpe,Nets,Pelicans,1,1,33.95,2,13,3,1,4,0,1,1,5,0,0,3,1,3
+22601219,2026-12-10,Regular Season,1631165.0,Keon Ellis,Nets,Pelicans,1,1,15.633333333333333,0,4,1,0,0,0,5,0,5,0,0,0,0,1
+22601219,2026-12-10,Regular Season,1643548.0,Tyler Bilodeau,Nets,Pelicans,1,1,0.7666666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601219,2026-12-10,Regular Season,1631169.0,Josh Minott,Nets,Pelicans,1,1,0.3333333333333333,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+22601219,2026-12-10,Regular Season,1631121.0,Bryce McGowens,Pelicans,Nets,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601219,2026-12-10,Regular Season,201599.0,DeAndre Jordan,Pelicans,Nets,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601219,2026-12-10,Regular Season,1629611.0,Terance Mann,Nets,Pelicans,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601227,2026-12-10,Regular Season,1642450.0,Daniss Jenkins,Pistons,76ers,0,1,28.3,20,1,6,4,8,4,9,8,17,0,0,1,0,1
+22601227,2026-12-10,Regular Season,1630178.0,Tyrese Maxey,76ers,Pistons,1,0,33.483333333333334,19,4,4,6,11,0,4,6,15,7,8,0,2,3
+22601227,2026-12-10,Regular Season,1628381.0,John Collins,Pistons,76ers,0,1,23.75,18,4,1,2,2,4,6,6,8,2,2,3,0,2
+22601227,2026-12-10,Regular Season,1629130.0,Duncan Robinson,Pistons,76ers,0,1,30.08333333333333,15,2,2,3,6,3,12,6,18,0,0,1,0,0
+22601227,2026-12-10,Regular Season,203954.0,Joel Embiid,76ers,Pistons,1,0,26.933333333333334,14,8,2,3,6,0,3,3,9,8,8,1,1,1
+22601227,2026-12-10,Regular Season,1641709.0,Ausar Thompson,Pistons,76ers,0,1,29.25,12,11,7,6,9,0,0,6,9,0,2,1,1,0
+22601227,2026-12-10,Regular Season,2544.0,LeBron James,76ers,Pistons,1,0,31.75,12,8,4,4,9,1,2,5,11,1,2,0,0,5
+22601227,2026-12-10,Regular Season,1630198.0,Isaiah Joe,Pistons,76ers,0,1,30.666666666666668,12,5,8,2,3,2,8,4,11,2,2,2,0,1
+22601227,2026-12-10,Regular Season,1631230.0,Dominick Barlow,76ers,Pistons,1,0,23.433333333333334,12,5,2,6,7,0,0,6,7,0,0,1,1,2
+22601227,2026-12-10,Regular Season,1642449.0,Tolu Smith,Pistons,76ers,0,1,24.15,11,10,0,5,6,0,0,5,6,1,3,0,2,1
+22601227,2026-12-10,Regular Season,1642889.0,Labaron Philon Jr.,76ers,Pistons,1,0,8.966666666666667,10,1,0,3,3,0,1,3,4,4,4,0,1,0
+22601227,2026-12-10,Regular Season,1628989.0,Kevin Huerter,Pistons,76ers,0,1,30.933333333333334,9,7,3,3,5,1,6,4,11,0,0,1,0,3
+22601227,2026-12-10,Regular Season,1641842.0,Ronald Holland II,Pistons,76ers,0,1,18.85,8,1,2,2,3,0,3,2,6,4,4,3,0,0
+22601227,2026-12-10,Regular Season,1642845.0,VJ Edgecombe,76ers,Pistons,1,0,29.683333333333334,7,3,3,1,4,1,2,2,6,2,2,1,1,2
+22601227,2026-12-10,Regular Season,1641737.0,Adem Bona,76ers,Pistons,1,0,12.966666666666669,6,3,1,3,3,0,0,3,3,0,0,1,0,0
+22601227,2026-12-10,Regular Season,1629014.0,Anfernee Simons,76ers,Pistons,1,0,28.45,6,3,1,3,6,0,5,3,11,0,0,1,0,0
+22601227,2026-12-10,Regular Season,1643536.0,Ebuka Okorie,Pistons,76ers,0,1,19.8,5,1,2,1,3,0,3,1,6,3,5,1,0,2
+22601227,2026-12-10,Regular Season,203484.0,Kentavious Caldwell-Pope,76ers,Pistons,1,0,24.5,3,1,1,0,2,1,2,1,4,0,0,0,0,3
+22601227,2026-12-10,Regular Season,1629605.0,Tacko Fall,76ers,Pistons,1,0,6.616666666666667,2,3,0,1,1,0,0,1,1,0,2,0,0,1
+22601227,2026-12-10,Regular Season,1642348.0,Justin Edwards,76ers,Pistons,1,0,4.633333333333333,2,1,0,1,1,0,1,1,2,0,0,0,0,0
+22601227,2026-12-10,Regular Season,1642404.0,Chaz Lanier,Pistons,76ers,0,1,4.216666666666667,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22601227,2026-12-10,Regular Season,1642403.0,Isaac Jones,Pistons,76ers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601227,2026-12-10,Regular Season,1641989.0,Elijah Harkless,Pistons,76ers,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601227,2026-12-10,Regular Season,1631133.0,Jabari Walker,76ers,Pistons,1,0,8.583333333333334,0,2,0,0,2,0,0,0,2,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1629027.0,Trae Young,Wizards,Pacers,1,1,33.25,26,5,12,3,4,5,11,8,15,5,6,0,2,0
+22601218,2026-12-10,Regular Season,1627783.0,Pascal Siakam,Pacers,Wizards,0,0,28.25,20,6,3,3,10,4,6,7,16,2,2,1,1,1
+22601218,2026-12-10,Regular Season,1642273.0,Kyshawn George,Wizards,Pacers,1,1,35.766666666666666,17,8,3,4,7,3,7,7,14,0,1,3,6,4
+22601218,2026-12-10,Regular Season,1643407.0,AJ Dybantsa,Wizards,Pacers,1,1,34.96666666666667,16,10,2,6,13,0,2,6,15,4,4,0,1,1
+22601218,2026-12-10,Regular Season,203076.0,Anthony Davis,Wizards,Pacers,1,1,33.18333333333333,15,14,6,7,14,0,0,7,14,1,1,1,5,4
+22601218,2026-12-10,Regular Season,1626162.0,Kelly Oubre Jr.,Pacers,Wizards,0,0,32.5,14,7,0,2,7,2,3,4,10,4,6,2,1,1
+22601218,2026-12-10,Regular Season,1630169.0,Tyrese Haliburton,Pacers,Wizards,0,0,25.53333333333333,14,2,8,3,10,2,8,5,18,2,2,0,1,2
+22601218,2026-12-10,Regular Season,1627826.0,Ivica Zubac,Pacers,Wizards,0,0,32.18333333333333,14,13,1,6,11,0,0,6,11,2,2,0,0,2
+22601218,2026-12-10,Regular Season,1630643.0,Jay Huff,Pacers,Wizards,0,0,15.6,13,5,1,1,3,3,3,4,6,2,2,0,0,0
+22601218,2026-12-10,Regular Season,1642848.0,Tre Johnson,Wizards,Pacers,1,1,19.95,11,1,0,1,3,3,8,4,11,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1630174.0,Aaron Nesmith,Pacers,Wizards,0,0,33.03333333333333,10,6,4,2,5,2,7,4,12,0,0,1,1,0
+22601218,2026-12-10,Regular Season,1630167.0,Obi Toppin,Pacers,Wizards,0,0,19.866666666666667,9,5,0,3,4,1,3,4,7,0,0,1,0,1
+22601218,2026-12-10,Regular Season,1642259.0,Alex Sarr,Wizards,Pacers,1,1,28.7,6,5,2,3,5,0,5,3,10,0,0,0,4,2
+22601218,2026-12-10,Regular Season,1642860.0,Will Riley,Wizards,Pacers,1,1,15.05,5,2,1,1,2,1,2,2,4,0,1,0,0,1
+22601218,2026-12-10,Regular Season,1641731.0,Bilal Coulibaly,Wizards,Pacers,1,1,23.366666666666667,5,2,1,1,1,1,1,2,2,0,0,1,2,0
+22601218,2026-12-10,Regular Season,203114.0,Khris Middleton,Wizards,Pacers,1,1,15.766666666666667,5,3,2,2,2,0,0,2,2,1,2,0,0,2
+22601218,2026-12-10,Regular Season,1629614.0,Andrew Nembhard,Pacers,Wizards,0,0,28.4,4,4,4,2,8,0,2,2,10,0,0,1,0,1
+22601218,2026-12-10,Regular Season,204456.0,T.J. McConnell,Pacers,Wizards,0,0,15.416666666666666,4,1,4,2,6,0,1,2,7,0,0,1,0,1
+22601218,2026-12-10,Regular Season,1641771.0,Jalen Slawson,Pacers,Wizards,0,0,9.216666666666669,3,0,2,0,2,1,1,1,3,0,0,2,0,0
+22601218,2026-12-10,Regular Season,1642267.0,Bub Carrington,Wizards,Pacers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1626204.0,Larry Nance Jr.,Pacers,Wizards,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1630544.0,Tre Mann,Wizards,Pacers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1629028.0,Deandre Ayton,Wizards,Pacers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1642578.0,John Ukomadu,Wizards,Pacers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1643552.0,Braden Smith,Pacers,Wizards,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1630264.0,Anthony Gill,Wizards,Pacers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601218,2026-12-10,Regular Season,1641716.0,Jarace Walker,Pacers,Wizards,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601217,2026-12-10,Regular Season,1629645.0,Kevin Porter Jr.,Magic,Bulls,1,0,21.55,24,5,3,5,9,3,5,8,14,5,6,2,0,0
+22601217,2026-12-10,Regular Season,1630532.0,Franz Wagner,Magic,Bulls,1,0,37.63333333333333,21,5,7,8,14,0,6,8,20,5,5,1,1,7
+22601217,2026-12-10,Regular Season,1630217.0,Desmond Bane,Magic,Bulls,1,0,34.36666666666667,19,2,2,1,4,5,11,6,15,2,2,0,0,1
+22601217,2026-12-10,Regular Season,1630581.0,Josh Giddey,Bulls,Magic,0,1,31.98333333333333,18,8,4,4,9,3,7,7,16,1,1,1,0,2
+22601217,2026-12-10,Regular Season,1628976.0,Wendell Carter Jr.,Magic,Bulls,1,0,31.316666666666663,18,11,0,7,10,0,1,7,11,4,5,0,1,2
+22601217,2026-12-10,Regular Season,1630200.0,Tre Jones,Bulls,Magic,0,1,20.25,17,3,1,5,7,1,3,6,10,4,6,1,0,1
+22601217,2026-12-10,Regular Season,1626181.0,Norman Powell,Bulls,Magic,0,1,26.48333333333333,14,1,2,5,9,1,4,6,13,1,1,0,0,2
+22601217,2026-12-10,Regular Season,1630188.0,Jalen Smith,Bulls,Magic,0,1,23.98333333333333,14,9,1,1,2,3,6,4,8,3,4,0,1,3
+22601217,2026-12-10,Regular Season,1627741.0,Buddy Hield,Bulls,Magic,0,1,21.75,10,5,1,1,1,1,3,2,4,5,5,2,0,0
+22601217,2026-12-10,Regular Season,1641824.0,Matas Buzelis,Bulls,Magic,0,1,26.08333333333333,10,2,5,2,4,2,4,4,8,0,0,0,2,1
+22601217,2026-12-10,Regular Season,1642855.0,Noa Essengue,Bulls,Magic,0,1,13.333333333333334,9,2,0,1,2,1,4,2,6,4,4,0,0,1
+22601217,2026-12-10,Regular Season,1630171.0,Isaac Okoro,Bulls,Magic,0,1,34.016666666666666,9,3,2,3,4,1,5,4,9,0,0,2,2,1
+22601217,2026-12-10,Regular Season,1629048.0,Goga Bitadze,Magic,Bulls,1,0,25.53333333333333,6,9,0,3,8,0,1,3,9,0,0,1,1,3
+22601217,2026-12-10,Regular Season,1641783.0,Tristan da Silva,Magic,Bulls,1,0,27.85,5,1,0,1,2,1,4,2,6,0,0,1,0,0
+22601217,2026-12-10,Regular Season,1629651.0,Nic Claxton,Bulls,Magic,0,1,23.78333333333333,5,6,2,1,2,0,0,1,2,3,4,0,1,1
+22601217,2026-12-10,Regular Season,1641710.0,Anthony Black,Magic,Bulls,1,0,24.8,5,4,6,1,2,1,2,2,4,0,0,1,0,2
+22601217,2026-12-10,Regular Season,1630591.0,Jalen Suggs,Magic,Bulls,1,0,21.016666666666666,3,6,3,0,2,1,2,1,4,0,0,0,0,2
+22601217,2026-12-10,Regular Season,1630172.0,Patrick Williams,Bulls,Magic,0,1,18.366666666666667,0,1,3,0,2,0,2,0,4,0,0,1,1,0
+22601217,2026-12-10,Regular Season,1642859.0,Jase Richardson,Magic,Bulls,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601217,2026-12-10,Regular Season,1628975.0,Jevon Carter,Magic,Bulls,1,0,5.65,0,0,0,0,1,0,0,0,1,0,0,0,1,0
+22601217,2026-12-10,Regular Season,1628380.0,Zach Collins,Bulls,Magic,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601217,2026-12-10,Regular Season,1631159.0,Leonard Miller,Bulls,Magic,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601217,2026-12-10,Regular Season,1631288.0,Jamal Cain,Magic,Bulls,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601217,2026-12-10,Regular Season,202696.0,Nikola Vucevic,Magic,Bulls,1,0,10.283333333333331,0,3,0,0,1,0,1,0,2,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1626157.0,Karl-Anthony Towns,Knicks,Hornets,0,1,37.583333333333336,33,10,6,5,11,3,5,8,16,14,15,3,2,2
+22601216,2026-12-10,Regular Season,1628973.0,Jalen Brunson,Knicks,Hornets,0,1,36.6,22,1,5,7,16,1,5,8,21,5,5,2,0,1
+22601216,2026-12-10,Regular Season,1629675.0,Naz Reid,Hornets,Knicks,1,0,35.733333333333334,22,8,2,3,5,4,11,7,16,4,6,0,0,4
+22601216,2026-12-10,Regular Season,1629632.0,Coby White,Hornets,Knicks,1,0,32.85,21,5,9,2,6,4,8,6,14,5,5,1,0,2
+22601216,2026-12-10,Regular Season,1628969.0,Mikal Bridges,Knicks,Hornets,0,1,33.25,20,4,2,8,10,1,4,9,14,1,2,1,0,0
+22601216,2026-12-10,Regular Season,1631217.0,Moussa Diabate,Hornets,Knicks,1,0,35.56666666666667,15,9,3,6,6,0,0,6,6,3,4,1,0,2
+22601216,2026-12-10,Regular Season,1629013.0,Landry Shamet,Knicks,Hornets,0,1,34.88333333333333,15,7,1,1,3,4,7,5,10,1,2,1,0,2
+22601216,2026-12-10,Regular Season,1628960.0,Grayson Allen,Hornets,Knicks,1,0,33.96666666666667,15,2,3,2,2,2,6,4,8,5,6,1,0,1
+22601216,2026-12-10,Regular Season,1641706.0,Brandon Miller,Hornets,Knicks,1,0,32.35,11,5,3,1,6,3,7,4,13,0,2,0,1,3
+22601216,2026-12-10,Regular Season,1628404.0,Josh Hart,Knicks,Hornets,0,1,26.85,11,2,5,4,4,1,2,5,6,0,0,1,0,1
+22601216,2026-12-10,Regular Season,1629684.0,Grant Williams,Hornets,Knicks,1,0,19.3,11,0,0,1,1,3,6,4,7,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1630631.0,Jose Alvarado,Knicks,Hornets,0,1,11.4,5,0,2,1,1,1,2,2,3,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1630540.0,Miles McBride,Knicks,Hornets,0,1,30.183333333333334,5,6,0,1,2,1,6,2,8,0,0,2,1,0
+22601216,2026-12-10,Regular Season,1642883.0,Sion James,Hornets,Knicks,1,0,14.766666666666667,3,4,0,0,0,1,3,1,3,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1642885.0,Mohamed Diawara,Knicks,Hornets,0,1,12.033333333333331,3,4,1,0,0,1,4,1,4,0,0,0,0,1
+22601216,2026-12-10,Regular Season,1643515.0,Christian Anderson,Hornets,Knicks,1,0,7.066666666666666,2,0,0,1,1,0,2,1,3,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1641750.0,Ryan Kalkbrenner,Hornets,Knicks,1,0,13.266666666666667,2,5,1,0,0,0,0,0,0,2,2,0,0,4
+22601216,2026-12-10,Regular Season,203471.0,Dennis Schroder,Hornets,Knicks,1,0,15.166666666666666,1,0,2,0,1,0,2,0,3,1,2,0,0,1
+22601216,2026-12-10,Regular Season,1642359.0,Pacome Dadiet,Knicks,Hornets,0,1,3.733333333333333,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1642275.0,Tidjane Salaun,Hornets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1630164.0,James Wiseman,Knicks,Hornets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1642261.0,Dalton Knecht,Knicks,Hornets,0,1,3.066666666666667,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601216,2026-12-10,Regular Season,1626220.0,Royce O'Neale,Hornets,Knicks,1,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22601216,2026-12-10,Regular Season,203083.0,Andre Drummond,Knicks,Hornets,0,1,10.416666666666666,0,1,0,0,0,0,0,0,0,0,0,0,1,0
+22601216,2026-12-10,Regular Season,1642278.0,Tyler Kolek,Knicks,Hornets,0,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1630168.0,Onyeka Okongwu,Hawks,Cavaliers,1,1,0.0,29,12,2,7,11,4,6,11,17,3,4,1,1,1
+22600144,2026-10-29,Regular Season,1629638.0,Nickeil Alexander-Walker,Hawks,Cavaliers,1,1,0.0,25,3,1,4,5,4,12,8,17,5,5,0,1,0
+22600144,2026-10-29,Regular Season,201935.0,James Harden,Cavaliers,Hawks,0,0,0.0,24,5,4,4,6,3,8,7,14,7,9,0,0,3
+22600144,2026-10-29,Regular Season,1628378.0,Donovan Mitchell,Cavaliers,Hawks,0,0,0.0,22,3,3,6,10,1,9,7,19,7,8,1,0,0
+22600144,2026-10-29,Regular Season,1630598.0,Aaron Wiggins,Hawks,Cavaliers,1,1,0.0,20,7,3,4,7,4,7,8,14,0,0,0,1,1
+22600144,2026-10-29,Regular Season,1630552.0,Jalen Johnson,Hawks,Cavaliers,1,1,0.0,17,8,7,5,11,2,5,7,16,1,1,0,0,4
+22600144,2026-10-29,Regular Season,1630241.0,Sam Merrill,Cavaliers,Hawks,0,0,0.0,16,2,3,2,3,4,8,6,11,0,0,1,0,2
+22600144,2026-10-29,Regular Season,1628386.0,Jarrett Allen,Cavaliers,Hawks,0,0,0.0,14,8,1,4,7,1,1,5,8,3,4,0,2,1
+22600144,2026-10-29,Regular Season,1630596.0,Evan Mobley,Cavaliers,Hawks,0,0,0.0,11,4,7,4,6,0,3,4,9,3,4,0,1,1
+22600144,2026-10-29,Regular Season,1626209.0,Mario Hezonja,Cavaliers,Hawks,0,0,0.0,10,6,2,2,3,2,3,4,6,0,0,1,0,0
+22600144,2026-10-29,Regular Season,1642878.0,Tyrese Proctor,Cavaliers,Hawks,0,0,0.0,7,6,2,2,3,1,2,3,5,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1629652.0,Luguentz Dort,Hawks,Cavaliers,1,1,0.0,6,3,2,1,2,1,3,2,5,1,2,0,0,1
+22600144,2026-10-29,Regular Season,1629111.0,Jock Landale,Hawks,Cavaliers,1,1,0.0,6,10,1,0,2,2,4,2,6,0,2,0,0,0
+22600144,2026-10-29,Regular Season,203468.0,CJ McCollum,Hawks,Cavaliers,1,1,0.0,5,3,8,1,4,0,4,1,8,3,4,2,0,4
+22600144,2026-10-29,Regular Season,1630700.0,Dyson Daniels,Hawks,Cavaliers,1,1,0.0,4,6,5,2,7,0,1,2,8,0,0,1,0,0
+22600144,2026-10-29,Regular Season,1631212.0,Peyton Watson,Cavaliers,Hawks,0,0,0.0,4,4,3,1,5,0,3,1,8,2,4,0,2,2
+22600144,2026-10-29,Regular Season,1642281.0,Jaylon Tyson,Cavaliers,Hawks,0,0,0.0,3,6,1,0,2,1,5,1,7,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1643412.0,Kingston Flemings,Hawks,Cavaliers,1,1,0.0,2,1,5,1,3,0,1,1,4,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1628418.0,Thomas Bryant,Cavaliers,Hawks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1627827.0,Dorian Finney-Smith,Hawks,Cavaliers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1630557.0,Corey Kispert,Hawks,Cavaliers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1641854.0,Craig Porter Jr.,Cavaliers,Hawks,0,0,0.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1643544.0,Zuby Ejiofor,Hawks,Cavaliers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1642434.0,Riley Minix,Cavaliers,Hawks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1642854.0,Asa Newell,Hawks,Cavaliers,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600144,2026-10-29,Regular Season,1643640.0,"Ernest Udeh, Jr.",Cavaliers,Hawks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1642349.0,Ajay Mitchell,Thunder,Mavericks,0,0,0.0,29,4,3,10,15,2,5,12,20,3,3,2,1,2
+22600142,2026-10-28,Regular Season,1642843.0,Cooper Flagg,Mavericks,Thunder,1,1,0.0,26,5,8,8,15,2,8,10,23,4,4,0,0,0
+22600142,2026-10-28,Regular Season,1628983.0,Shai Gilgeous-Alexander,Thunder,Mavericks,0,0,0.0,21,6,2,6,13,1,6,7,19,6,6,1,0,1
+22600142,2026-10-28,Regular Season,1629023.0,P.J. Washington,Mavericks,Thunder,1,1,0.0,18,9,0,5,9,2,7,7,16,2,2,0,1,1
+22600142,2026-10-28,Regular Season,202681.0,Kyrie Irving,Mavericks,Thunder,1,1,0.0,15,2,4,3,6,3,8,6,14,0,0,2,2,1
+22600142,2026-10-28,Regular Season,1642258.0,Zaccharie Risacher,Mavericks,Thunder,1,1,0.0,13,6,1,3,3,2,3,5,6,1,2,1,1,1
+22600142,2026-10-28,Regular Season,1631108.0,Max Christie,Mavericks,Thunder,1,1,0.0,11,5,2,0,1,3,7,3,8,2,2,0,0,1
+22600142,2026-10-28,Regular Season,1642272.0,Jared McCain,Thunder,Mavericks,0,0,0.0,10,4,4,3,7,0,6,3,13,4,5,0,0,3
+22600142,2026-10-28,Regular Season,1628997.0,Caleb Martin,Mavericks,Thunder,1,1,0.0,10,2,0,2,2,2,4,4,6,0,0,1,0,1
+22600142,2026-10-28,Regular Season,1628392.0,Isaiah Hartenstein,Thunder,Mavericks,0,0,0.0,10,14,3,4,6,0,0,4,6,2,2,0,0,2
+22600142,2026-10-28,Regular Season,1643516.0,Morez Johnson Jr.,Mavericks,Thunder,1,1,0.0,10,6,3,4,6,0,0,4,6,2,2,0,0,1
+22600142,2026-10-28,Regular Season,1631204.0,Marcus Sasser,Mavericks,Thunder,1,1,0.0,10,1,4,3,6,1,3,4,9,1,1,0,0,1
+22600142,2026-10-28,Regular Season,1642892.0,Bennett Stirtz,Thunder,Mavericks,0,0,0.0,8,0,3,2,2,1,3,3,5,1,2,0,0,0
+22600142,2026-10-28,Regular Season,1629026.0,Kenrich Williams,Thunder,Mavericks,0,0,0.0,7,3,0,2,4,1,3,3,7,0,0,0,0,1
+22600142,2026-10-28,Regular Season,1629655.0,Daniel Gafford,Mavericks,Thunder,1,1,0.0,7,11,2,2,3,1,1,3,4,0,0,0,2,2
+22600142,2026-10-28,Regular Season,1643530.0,Aday Mara,Thunder,Mavericks,0,0,0.0,6,3,1,2,4,0,0,2,4,2,2,0,2,3
+22600142,2026-10-28,Regular Season,1642964.0,Brooks Barnhizer,Thunder,Mavericks,0,0,0.0,3,2,0,1,2,0,1,1,3,1,3,0,0,0
+22600142,2026-10-28,Regular Season,1643717.0,Josh Dix,Thunder,Mavericks,0,0,0.0,2,2,0,1,2,0,6,1,8,0,0,1,0,1
+22600142,2026-10-28,Regular Season,1630619.0,Moussa Cisse,Mavericks,Thunder,1,1,0.0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1642877.0,Micah Peavy,Thunder,Mavericks,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1643588.0,Tobi Lawal,Mavericks,Thunder,1,1,0.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1641724.0,Jett Howard,Mavericks,Thunder,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1631119.0,Jaylin Williams,Thunder,Mavericks,0,0,0.0,0,5,1,0,0,0,2,0,2,0,0,0,0,0
+22600142,2026-10-28,Regular Season,1642383.0,Walter Clayton Jr.,Mavericks,Thunder,1,1,0.0,0,2,5,0,0,0,4,0,4,0,2,0,0,0
+22600124,2026-10-26,Regular Season,1642349.0,Ajay Mitchell,Thunder,Suns,1,1,0.0,30,2,5,9,13,1,3,10,16,9,10,0,1,1
+22600124,2026-10-26,Regular Season,1628983.0,Shai Gilgeous-Alexander,Thunder,Suns,1,1,0.0,26,3,3,10,13,1,5,11,18,3,4,0,2,4
+22600124,2026-10-26,Regular Season,1630224.0,Jalen Green,Suns,Thunder,0,0,0.0,20,4,4,7,10,1,3,8,13,3,4,0,1,1
+22600124,2026-10-26,Regular Season,1628415.0,Dillon Brooks,Suns,Thunder,0,0,0.0,19,5,5,1,4,3,10,4,14,8,12,3,1,0
+22600124,2026-10-26,Regular Season,1642272.0,Jared McCain,Thunder,Suns,1,1,0.0,18,3,4,2,7,4,7,6,14,2,3,1,1,2
+22600124,2026-10-26,Regular Season,1628970.0,Miles Bridges,Suns,Thunder,0,0,0.0,17,8,4,5,7,2,10,7,17,1,2,1,0,3
+22600124,2026-10-26,Regular Season,1628392.0,Isaiah Hartenstein,Thunder,Suns,1,1,0.0,15,13,3,6,7,0,0,6,7,3,3,0,0,1
+22600124,2026-10-26,Regular Season,1630692.0,Jordan Goodwin,Suns,Thunder,0,0,0.0,12,4,2,0,1,4,8,4,9,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1642863.0,Khaman Maluach,Suns,Thunder,0,0,0.0,12,7,1,5,9,0,1,5,10,2,2,1,1,4
+22600124,2026-10-26,Regular Season,1643530.0,Aday Mara,Thunder,Suns,1,1,0.0,11,10,2,4,6,0,0,4,6,3,4,0,2,4
+22600124,2026-10-26,Regular Season,1627936.0,Alex Caruso,Thunder,Suns,1,1,0.0,9,2,3,0,0,3,5,3,5,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1628379.0,Luke Kennard,Suns,Thunder,0,0,0.0,9,1,2,0,0,3,5,3,5,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1631221.0,Collin Gillespie,Suns,Thunder,0,0,0.0,9,1,2,0,1,3,8,3,9,0,0,2,0,2
+22600124,2026-10-26,Regular Season,1642892.0,Bennett Stirtz,Thunder,Suns,1,1,0.0,7,1,1,0,2,1,4,1,6,4,4,0,0,2
+22600124,2026-10-26,Regular Season,1631119.0,Jaylin Williams,Thunder,Suns,1,1,0.0,6,6,3,0,1,2,4,2,5,0,0,1,0,1
+22600124,2026-10-26,Regular Season,1642346.0,Ryan Dunn,Suns,Thunder,0,0,0.0,6,2,1,1,2,1,2,2,4,1,2,0,1,1
+22600124,2026-10-26,Regular Season,1641871.0,Duop Reath,Suns,Thunder,0,0,0.0,5,3,0,0,0,1,1,1,1,2,2,0,1,1
+22600124,2026-10-26,Regular Season,1629026.0,Kenrich Williams,Thunder,Suns,1,1,0.0,3,7,0,1,4,0,2,1,6,1,1,1,1,0
+22600124,2026-10-26,Regular Season,1626164.0,Devin Booker,Suns,Thunder,0,0,0.0,3,2,7,1,5,0,2,1,7,1,1,0,0,0
+22600124,2026-10-26,Regular Season,1631123.0,Jamaree Bouyea,Suns,Thunder,0,0,0.0,2,0,1,1,1,0,0,1,1,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1642964.0,Brooks Barnhizer,Thunder,Suns,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1642853.0,Rasheer Fleming,Suns,Thunder,0,0,0.0,0,1,0,0,1,0,0,0,1,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1643520.0,Koa Peat,Suns,Thunder,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600124,2026-10-26,Regular Season,1643717.0,Josh Dix,Thunder,Suns,1,1,0.0,0,1,0,0,1,0,2,0,3,0,0,0,0,1
+22600088,2026-10-21,Regular Season,1630567.0,Scottie Barnes,Raptors,Bulls,1,1,0.0,23,6,5,7,16,1,3,8,19,6,6,0,0,1
+22600088,2026-10-21,Regular Season,1630193.0,Immanuel Quickley,Raptors,Bulls,1,1,0.0,23,4,7,2,4,4,9,6,13,7,8,2,0,0
+22600088,2026-10-21,Regular Season,202695.0,Kawhi Leonard,Raptors,Bulls,1,1,0.0,23,6,2,3,11,2,6,5,17,11,11,4,1,0
+22600088,2026-10-21,Regular Season,1629628.0,RJ Barrett,Raptors,Bulls,1,1,0.0,20,4,3,8,11,0,3,8,14,4,7,0,0,1
+22600088,2026-10-21,Regular Season,1641824.0,Matas Buzelis,Bulls,Raptors,0,0,0.0,17,6,0,2,4,0,4,2,8,13,16,0,2,3
+22600088,2026-10-21,Regular Season,1643410.0,Caleb Wilson,Bulls,Raptors,0,0,0.0,16,4,0,6,13,1,8,7,21,1,2,3,1,9
+22600088,2026-10-21,Regular Season,1630188.0,Jalen Smith,Bulls,Raptors,0,0,0.0,15,8,1,5,7,0,3,5,10,5,6,0,1,0
+22600088,2026-10-21,Regular Season,1626181.0,Norman Powell,Bulls,Raptors,0,0,0.0,15,5,1,1,3,2,6,3,9,7,11,1,0,1
+22600088,2026-10-21,Regular Season,1630200.0,Tre Jones,Bulls,Raptors,0,0,0.0,13,3,0,5,7,0,1,5,8,3,4,0,0,0
+22600088,2026-10-21,Regular Season,1642266.0,Ja'Kobe Walter,Raptors,Bulls,1,1,0.0,10,3,4,3,3,1,5,4,8,1,2,3,0,1
+22600088,2026-10-21,Regular Season,1631218.0,Trayce Jackson-Davis,Raptors,Bulls,1,1,0.0,9,1,0,4,5,0,0,4,5,1,1,0,0,0
+22600088,2026-10-21,Regular Season,1642419.0,Jamison Battle,Raptors,Bulls,1,1,0.0,8,5,0,1,2,2,2,3,4,0,0,1,0,0
+22600088,2026-10-21,Regular Season,1642867.0,Collin Murray-Boyles,Raptors,Bulls,1,1,0.0,6,8,3,2,6,0,1,2,7,2,2,1,1,0
+22600088,2026-10-21,Regular Season,1643512.0,Allen Graves,Raptors,Bulls,1,1,0.0,5,5,0,2,3,0,2,2,5,1,2,1,3,0
+22600088,2026-10-21,Regular Season,1630171.0,Isaac Okoro,Bulls,Raptors,0,0,0.0,4,0,1,0,0,0,1,0,1,4,4,0,0,0
+22600088,2026-10-21,Regular Season,1631159.0,Leonard Miller,Bulls,Raptors,0,0,0.0,4,6,1,2,5,0,4,2,9,0,0,1,0,5
+22600088,2026-10-21,Regular Season,1642918.0,Alijah Martin,Raptors,Bulls,1,1,0.0,3,0,0,1,1,0,0,1,1,1,2,0,0,2
+22600088,2026-10-21,Regular Season,1643637.0,Jaylin Sellers,Bulls,Raptors,0,0,0.0,3,1,2,0,2,1,2,1,4,0,0,0,0,1
+22600088,2026-10-21,Regular Season,1627751.0,Jakob Poeltl,Raptors,Bulls,1,1,0.0,3,6,0,1,1,0,0,1,1,1,3,1,1,0
+22600088,2026-10-21,Regular Season,1630581.0,Josh Giddey,Bulls,Raptors,0,0,0.0,2,7,6,1,6,0,4,1,10,0,2,0,0,5
+22600088,2026-10-21,Regular Season,1643591.0,Tobe Awaka,Bulls,Raptors,0,0,0.0,2,7,2,1,1,0,0,1,1,0,0,1,1,0
+22600088,2026-10-21,Regular Season,1642347.0,Jamal Shead,Raptors,Bulls,1,1,0.0,2,2,5,0,2,0,0,0,2,2,2,1,0,4
+22600088,2026-10-21,Regular Season,1642855.0,Noa Essengue,Bulls,Raptors,0,0,0.0,1,3,0,0,0,0,0,0,0,1,2,0,0,1
+22600088,2026-10-21,Regular Season,1641722.0,Jordan Hawkins,Bulls,Raptors,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1643517.0,Dailyn Swain,Bulls,Raptors,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1630172.0,Patrick Williams,Bulls,Raptors,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1629651.0,Nic Claxton,Bulls,Raptors,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1627741.0,Buddy Hield,Bulls,Raptors,0,0,0.0,0,2,2,0,1,0,3,0,4,0,0,0,0,2
+22600088,2026-10-21,Regular Season,1642927.0,Nate Bittle,Raptors,Bulls,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1628380.0,Zach Collins,Bulls,Raptors,0,0,0.0,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1641869.0,Malachi Smith,Raptors,Bulls,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22600088,2026-10-21,Regular Season,1643558.0,Jaden Bradley,Raptors,Bulls,1,1,0.0,0,0,0,0,1,0,0,0,1,0,0,0,0,1
+22600088,2026-10-21,Regular Season,203937.0,Kyle Anderson,Raptors,Bulls,1,1,0.0,0,1,2,0,1,0,0,0,1,0,0,1,0,0
 22601230,2026-12-08,Regular Season,1642285.0,Cam Spencer,Grizzlies,Spurs,1,0,37.3,15,6,6,4,10,1,3,5,13,4,4,2,0,1
 22601230,2026-12-08,Regular Season,1642907.0,Cedric Coward,Grizzlies,Spurs,1,0,33.6,17,8,4,4,7,3,10,7,17,0,0,1,1,3
 22601230,2026-12-08,Regular Season,1641707.0,Taylor Hendricks,Grizzlies,Spurs,1,0,28.3,10,7,2,4,5,0,5,4,10,2,2,0,0,1
