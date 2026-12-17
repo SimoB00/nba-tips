@@ -480,7 +480,9 @@ def analizza_match_nba(df_sub, sq_casa, sq_trasf, min_prob_bb=70.0):
     }
 
 
-def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, min_minuti=22.0):
+def genera_consigli_giocatori_match(
+    df_players, sq_casa, sq_trasf, n_ultime=15, min_minuti=22.0, min_prob=50.0, min_hit=50.0
+):
     if df_players.empty:
         return pd.DataFrame(), []
 
@@ -524,7 +526,7 @@ def genera_consigli_giocatori_match(df_players, sq_casa, sq_trasf, n_ultime=15, 
             prob_mod = (1.0 - norm_cdf(linea_ov, media_v, max(std_v, 0.7))) * 100.0
             prob_stim = 0.65 * hit_emp + 0.35 * prob_mod
 
-            if prob_stim >= 66.0 and hit_emp >= 60.0:
+            if prob_stim >= min_prob and hit_emp >= min_hit:
                 righe_prop.append({
                     "Giocatore": pl,
                     "Squadra": sq_pl,
@@ -747,6 +749,14 @@ with st.sidebar:
         step=2,
         help="Filtra solo i giocatori con almeno questi minuti medi per i consigli Prop."
     )
+    min_prob_pl = st.slider(
+        "📊 Soglia min. prob. giocatori (%)",
+        min_value=45,
+        max_value=75,
+        value=50,
+        step=5,
+        help="Probabilità minima stimata e Hit Rate per mostrare le giocate dei giocatori (inclusi gli Over Punti)."
+    )
 
 
 df_all, df_players = carica_dati_nba()
@@ -911,7 +921,13 @@ with sezione_singola:
             )
 
         df_props, top_player_badges = genera_consigli_giocatori_match(
-            df_players, sq_casa, sq_trasf, n_ultime=n_ultime_pl, min_minuti=float(min_minuti_pl)
+            df_players,
+            sq_casa,
+            sq_trasf,
+            n_ultime=n_ultime_pl,
+            min_minuti=float(min_minuti_pl),
+            min_prob=float(min_prob_pl),
+            min_hit=float(min_prob_pl)
         )
 
         if not df_props.empty and mercati_filtro:
@@ -939,7 +955,7 @@ with sezione_singola:
                     use_container_width=True
                 )
         else:
-            st.info("Nessun giocatore supera le soglie selezionate per questo incontro. Prova ad abbassare i minuti medi nella barra laterale.")
+            st.info("Nessun giocatore supera le soglie selezionate per questo incontro. Prova ad abbassare i minuti medi o la soglia % nella barra laterale.")
 
     st.divider()
 
